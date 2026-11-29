@@ -7225,31 +7225,31 @@
 		"bundled": false,
 		"implementationName": "*.bpmn",
 		"pluginId": "com.github.shlaikov.intellijbpmn2plugin",
-		"pluginName": "BPMN Viewer - Free and OpenSource"
+		"pluginName": "BPMN & DMN Viewer - Free and OpenSource"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.bpmn.xml",
 		"pluginId": "com.github.shlaikov.intellijbpmn2plugin",
-		"pluginName": "BPMN Viewer - Free and OpenSource"
+		"pluginName": "BPMN & DMN Viewer - Free and OpenSource"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.bpmn2",
 		"pluginId": "com.github.shlaikov.intellijbpmn2plugin",
-		"pluginName": "BPMN Viewer - Free and OpenSource"
+		"pluginName": "BPMN & DMN Viewer - Free and OpenSource"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.bpmn20",
 		"pluginId": "com.github.shlaikov.intellijbpmn2plugin",
-		"pluginName": "BPMN Viewer - Free and OpenSource"
+		"pluginName": "BPMN & DMN Viewer - Free and OpenSource"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.bpmn20.xml",
 		"pluginId": "com.github.shlaikov.intellijbpmn2plugin",
-		"pluginName": "BPMN Viewer - Free and OpenSource"
+		"pluginName": "BPMN & DMN Viewer - Free and OpenSource"
 	},
 	{
 		"bundled": false,
@@ -14209,6 +14209,102 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.bat",
+		"pluginId": "com.lakesidedigital.batch",
+		"pluginName": "Batch & CMD Scripts"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.cmd",
+		"pluginId": "com.lakesidedigital.batch",
+		"pluginName": "Batch & CMD Scripts"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.bks",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.cer",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.crl",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.crt",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.csr",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.der",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.jceks",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.jks",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.keystore",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.p12",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.p7b",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.p7c",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.pem",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.pfx",
+		"pluginId": "com.lakesidedigital.keystore-viewer",
+		"pluginName": "Certificate & Keystore Viewer"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.ejs",
 		"pluginId": "com.langheroes.ejs",
 		"pluginName": "EJS Hero"
@@ -14985,229 +15081,229 @@
 		"bundled": false,
 		"implementationName": "*.asn",
 		"pluginId": "com.npcoding.asn1support",
-		"pluginName": "NPCoding Support for ASN.1"
+		"pluginName": "ASN.1 Modules"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.asn1",
 		"pluginId": "com.npcoding.asn1support",
-		"pluginName": "NPCoding Support for ASN.1"
+		"pluginName": "ASN.1 Modules"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.dbc",
 		"pluginId": "com.npcoding.candatabases",
-		"pluginName": "NPCoding CAN Database Files"
+		"pluginName": "CAN Database Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.textfsm",
 		"pluginId": "com.npcoding.cliparsetemplates",
-		"pluginName": "NPCoding CLI Parse Templates"
+		"pluginName": "CLI Parse Templates"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.ll",
 		"pluginId": "com.npcoding.compilerirfiles",
-		"pluginName": "NPCoding Compiler IR Files"
+		"pluginName": "Compiler IR Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.mcfunction",
 		"pluginId": "com.npcoding.datapackfunctions",
-		"pluginName": "NPCoding Datapack Functions"
+		"pluginName": "Datapack Functions"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.mcmeta",
 		"pluginId": "com.npcoding.datapackfunctions",
-		"pluginName": "NPCoding Datapack Functions"
+		"pluginName": "Datapack Functions"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.snbt",
 		"pluginId": "com.npcoding.datapackfunctions",
-		"pluginName": "NPCoding Datapack Functions"
+		"pluginName": "Datapack Functions"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.geojson",
 		"pluginId": "com.npcoding.geojsonfiles",
-		"pluginName": "NPCoding GeoJSON Files"
+		"pluginName": "GeoJSON Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.hl7",
 		"pluginId": "com.npcoding.healthmessages",
-		"pluginName": "NPCoding Health Messages"
+		"pluginName": "Health Messages"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.hl7v2",
 		"pluginId": "com.npcoding.healthmessages",
-		"pluginName": "NPCoding Health Messages"
+		"pluginName": "Health Messages"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.nsh",
 		"pluginId": "com.npcoding.installerscripts",
-		"pluginName": "NPCoding Installer Scripts"
+		"pluginName": "Installer Scripts"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.nsi",
 		"pluginId": "com.npcoding.installerscripts",
-		"pluginName": "NPCoding Installer Scripts"
+		"pluginName": "Installer Scripts"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.kv",
 		"pluginId": "com.npcoding.kvlanguage",
-		"pluginName": "Oskuvi KV Language"
+		"pluginName": "KV Language"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.ldif",
 		"pluginId": "com.npcoding.ldifsupport",
-		"pluginName": "NPCoding Support for LDIF"
+		"pluginName": "LDIF Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": ".clinerules",
 		"pluginId": "com.npcoding.mdcrules",
-		"pluginName": "NPCoding MDC Rule Files"
+		"pluginName": "MDC Rule Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": ".cursorrules",
 		"pluginId": "com.npcoding.mdcrules",
-		"pluginName": "NPCoding MDC Rule Files"
+		"pluginName": "MDC Rule Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": ".windsurfrules",
 		"pluginId": "com.npcoding.mdcrules",
-		"pluginName": "NPCoding MDC Rule Files"
+		"pluginName": "MDC Rule Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.mdc",
 		"pluginId": "com.npcoding.mdcrules",
-		"pluginName": "NPCoding MDC Rule Files"
+		"pluginName": "MDC Rule Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.promql",
 		"pluginId": "com.npcoding.metricqueries",
-		"pluginName": "Oskuvi Metric Queries"
+		"pluginName": "Metric Queries"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.mako",
 		"pluginId": "com.npcoding.mkotemplates",
-		"pluginName": "Oskuvi MKO Templates"
+		"pluginName": "MKO Templates"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.jade",
 		"pluginId": "com.npcoding.pugsupport",
-		"pluginName": "NPCoding Support for Pug"
+		"pluginName": "Pug Templates"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.pug",
 		"pluginId": "com.npcoding.pugsupport",
-		"pluginName": "NPCoding Support for Pug"
+		"pluginName": "Pug Templates"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.reg",
 		"pluginId": "com.npcoding.registryfiles",
-		"pluginName": "NPCoding Registry Files"
+		"pluginName": "Registry Files"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.action",
 		"pluginId": "com.npcoding.robotinterfaces",
-		"pluginName": "NPCoding Robot Interfaces"
+		"pluginName": "Robot Interfaces"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.launch",
 		"pluginId": "com.npcoding.robotinterfaces",
-		"pluginName": "NPCoding Robot Interfaces"
+		"pluginName": "Robot Interfaces"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.msg",
 		"pluginId": "com.npcoding.robotinterfaces",
-		"pluginName": "NPCoding Robot Interfaces"
+		"pluginName": "Robot Interfaces"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.srv",
 		"pluginId": "com.npcoding.robotinterfaces",
-		"pluginName": "NPCoding Robot Interfaces"
+		"pluginName": "Robot Interfaces"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.xacro",
 		"pluginId": "com.npcoding.robotinterfaces",
-		"pluginName": "NPCoding Robot Interfaces"
+		"pluginName": "Robot Interfaces"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.cil",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.te",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "file_contexts",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "global_macros",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "ioctl_defines",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "ioctl_macros",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "neverallow_macros",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "te_macros",
 		"pluginId": "com.npcoding.securitypolicy",
-		"pluginName": "NPCoding Security Policy Files"
+		"pluginName": "Security Policies"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.vtl",
 		"pluginId": "com.npcoding.vtltemplates",
-		"pluginName": "Oskuvi VTL Templates"
+		"pluginName": "VTL Templates"
 	},
 	{
 		"bundled": false,
@@ -23326,7 +23422,7 @@
 		"bundled": false,
 		"implementationName": "*.fsh",
 		"pluginId": "jetbrains-plugin-fss",
-		"pluginName": "FHIR and SUSHI Support"
+		"pluginName": "FSH Toolkit"
 	},
 	{
 		"bundled": false,
@@ -29905,12 +30001,6 @@
 		"implementationName": "*.tea",
 		"pluginId": "tea",
 		"pluginName": "TeaCup"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.3tg.json",
-		"pluginId": "tech.coding-creed.3tg-taas",
-		"pluginName": "3TG TaaS"
 	},
 	{
 		"bundled": false,

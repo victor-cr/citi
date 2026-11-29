@@ -33004,6 +33004,7 @@
 	"ai.localkeep.jetbrains": [],
 	"ai.maru.connector": [],
 	"ai.megabrain.codefactory": [],
+	"ai.mindconnect.architector": [],
 	"ai.mozark.optics-framework-lsp": [],
 	"ai.opencode.ide.jetbrains": [
 		{
@@ -33399,6 +33400,7 @@
 	"ai.saffron.jetbrains": [],
 	"ai.sanakan.fugu.idea": [],
 	"ai.specdd.idea": [],
+	"ai.specstream": [],
 	"ai.trackaboo.jetbrains": [],
 	"ai.unifiedprocess.tools.ij": [],
 	"ai.vegaduta.ide": [],
@@ -41117,6 +41119,7 @@
 	],
 	"cc.flawcra.phalconautocomplete.3": [],
 	"cc.flawcra.phalconautocomplete.5": [],
+	"cc.gahaha.fastmultiversion": [],
 	"cc.gmem.darkubuntutheme": [
 		{
 			"author": {
@@ -63961,6 +63964,7 @@
 			"rating": 0
 		}
 	],
+	"com.bicf.t3plugin": [],
 	"com.bidaide": [
 		{
 			"author": {
@@ -71955,6 +71959,7 @@
 			"rating": 5
 		}
 	],
+	"com.cliqtomedia.run-apify-actors": [],
 	"com.clocker.addon.ws": [],
 	"com.cloud9.theme.jetstream": [
 		{
@@ -72279,6 +72284,7 @@
 		}
 	],
 	"com.cloudbees.idea.plugin": [],
+	"com.cloudtoolkit.ecsdeploy": [],
 	"com.clu.idea.utils.MyPojoToJson": [
 		{
 			"author": {
@@ -73073,6 +73079,7 @@
 			"rating": 5
 		}
 	],
+	"com.codecolorizer": [],
 	"com.codedif.inheritancelens": [],
 	"com.codegpt.CodeGPT": [
 		{
@@ -79174,6 +79181,24 @@
 				"id": 30187,
 				"link": "/plugin/30187-direnv-loader",
 				"name": "Direnv Loader"
+			},
+			"rating": 5
+		}
+	],
+	"com.ddoong2.endpointfinder": [
+		{
+			"author": {
+				"id": "9ea9308d-5fae-4c3b-af88-34f9974d78e1",
+				"link": "/author/9ea9308d-5fae-4c3b-af88-34f9974d78e1",
+				"name": "cmjeon"
+			},
+			"cdate": "1795745509000",
+			"comment": "<p>I'd been a long-time RestfulHelper user because it was so convenient. This plugin shows an icon in front of each endpoint, which makes the list much easier on the eyes. It also adds new features and is maintained by a developer you can trust. Highly recommended for anyone who relied on RestfulHelper.</p>\n",
+			"id": 146254,
+			"plugin": {
+				"id": 36452,
+				"link": "/plugin/36452-endpoint-finder",
+				"name": "Endpoint Finder"
 			},
 			"rating": 5
 		}
@@ -86782,6 +86807,8 @@
 		}
 	],
 	"com.faaah.sound.plugin": [],
+	"com.fabianomello.devservicesstatus": [],
+	"com.fabianomello.testsentinel": [],
 	"com.fabianreyes.smartprreview": [],
 	"com.fabio": [
 		{
@@ -106003,6 +106030,7 @@
 			"rating": 4
 		}
 	],
+	"com.github.ideanovel.reader": [],
 	"com.github.ignaciotcrespo.colormanipulation": [],
 	"com.github.igrmk": [
 		{
@@ -110450,6 +110478,7 @@
 			"rating": 5
 		}
 	],
+	"com.github.liliangan.agylauncher": [],
 	"com.github.linrenen.uniappsupport": [
 		{
 			"author": {
@@ -115810,6 +115839,7 @@
 	"com.github.pagviewer": [],
 	"com.github.pakisan.arazzoideaplugin": [],
 	"com.github.pallad42.frost": [],
+	"com.github.pallad42.powder": [],
 	"com.github.palmersoftwareconsulting.kogitointellijplugin": [],
 	"com.github.pankaj2003.ayumirage": [
 		{
@@ -125938,6 +125968,7 @@
 		}
 	],
 	"com.github.yungyu16.intellij.sqllogjoiner": [],
+	"com.github.yunusekim.materialmultithemes": [],
 	"com.github.yunusekim.spacegray": [
 		{
 			"author": {
@@ -129776,8 +129807,10 @@
 	"com.gramshift.statviewer": [],
 	"com.gramshift.testverdict": [],
 	"com.gramshift.xlsxeditor": [],
+	"com.gramshift.xlsxviewer": [],
 	"com.grandtheorem.nylon-intellij": [],
 	"com.graphdbplugin": [],
+	"com.graphify.graphify-mcp": [],
 	"com.graphnodesoftware.sast": [],
 	"com.greatwork.loadkiln": [],
 	"com.greatwork.plybrook": [],
@@ -131079,6 +131112,7 @@
 	"com.happyu.happyu": [],
 	"com.hardy.JsonTool": [],
 	"com.harmony.componentgen": [],
+	"com.harmonyaidraw.deveco": [],
 	"com.harmonybot.ide.deveco": [],
 	"com.harshalkudale.knobdeck.companion": [],
 	"com.hasintech.intellij.angularTemplates": [
@@ -131838,6 +131872,7 @@
 	"com.hedworth.pathfinder": [],
 	"com.hedworth.redline": [],
 	"com.hedworth.seshlog": [],
+	"com.heeler.ide": [],
 	"com.hegg5577.i18n.helper": [],
 	"com.heifetz.grouped-projects": [],
 	"com.helchan.utcoder": [],
@@ -132937,6 +132972,7 @@
 			"rating": 1
 		}
 	],
+	"com.hived.postmaster.servicebus": [],
 	"com.hiyunhong.gradlekiller": [
 		{
 			"author": {
@@ -154513,6 +154549,7 @@
 			"rating": 0
 		}
 	],
+	"com.jetbrains.csstosource": [],
 	"com.jetbrains.darkPurpleTheme": [
 		{
 			"author": {
@@ -165666,6 +165703,7 @@
 			"rating": 5
 		}
 	],
+	"com.kfiross.pigeon-helper": [],
 	"com.khande.idea.plugin.SmartFindViewById": [],
 	"com.khande.idea.plugin.TabNumberIndicator": [
 		{
@@ -167958,7 +167996,27 @@
 		}
 	],
 	"com.lakesidedigital.batch": [],
+	"com.lakesidedigital.jmeter-test-plan-editor": [],
+	"com.lakesidedigital.jvm-memory-monitor": [],
 	"com.lakesidedigital.k6": [],
+	"com.lakesidedigital.keystore-viewer": [
+		{
+			"author": {
+				"id": "8471d934-fc3c-4530-b053-243faa211bbb",
+				"link": "/author/8471d934-fc3c-4530-b053-243faa211bbb",
+				"name": "Krakataua 420"
+			},
+			"cdate": "1795766444000",
+			"comment": "<p>GOOD</p>\n",
+			"id": 146265,
+			"plugin": {
+				"id": 36501,
+				"link": "/plugin/36501-certificate--keystore-viewer",
+				"name": "Certificate & Keystore Viewer"
+			},
+			"rating": 5
+		}
+	],
 	"com.lakesidedigital.logviewerpro": [
 		{
 			"author": {
@@ -167978,6 +168036,7 @@
 		}
 	],
 	"com.lakesidedigital.terraform": [],
+	"com.lakesidedigital.xsd-viewer": [],
 	"com.landenlabs.focus-highlighter": [],
 	"com.landy.logSqlConvert": [
 		{
@@ -168958,6 +169017,7 @@
 			"rating": 5
 		}
 	],
+	"com.lasajar.lye": [],
 	"com.latskap": [],
 	"com.lavr.ssm-graph-plugin": [],
 	"com.lawmillenium.narutoprogress": [
@@ -179408,6 +179468,7 @@
 	"com.monkey.ultracommentremover": [],
 	"com.moonlaboratories.agentrulesdoctor": [],
 	"com.moonlaboratories.migrationguard": [],
+	"com.moonlight4seasons.theme": [],
 	"com.moorror.lattice.agent.ai": [],
 	"com.moraouf.copyproblems": [],
 	"com.mordisk.eventsounds": [],
@@ -179796,6 +179857,7 @@
 	"com.mrarm.coffeebean.ui.theme": [],
 	"com.mrkhokh.Win1251ToUtf8": [],
 	"com.mrliuxia.doraemon": [],
+	"com.mrmao14.btdeploy": [],
 	"com.mroche.JsonHelper": [
 		{
 			"author": {
@@ -184858,6 +184920,7 @@
 	],
 	"com.npcoding.asn1support": [],
 	"com.npcoding.candatabases": [],
+	"com.npcoding.canscripts": [],
 	"com.npcoding.changelogfiles": [],
 	"com.npcoding.classdiagrams": [],
 	"com.npcoding.classesfromjson": [],
@@ -184866,24 +184929,35 @@
 	"com.npcoding.compilerirfiles": [],
 	"com.npcoding.coordinationbrowser": [],
 	"com.npcoding.datapackfunctions": [],
+	"com.npcoding.driversetup": [],
+	"com.npcoding.feinput": [],
 	"com.npcoding.flowforgit": [],
+	"com.npcoding.gcode": [],
 	"com.npcoding.geojsonfiles": [],
+	"com.npcoding.hamltemplates": [],
 	"com.npcoding.healthmessages": [],
+	"com.npcoding.icalendarfiles": [],
+	"com.npcoding.idsrules": [],
 	"com.npcoding.installerscripts": [],
 	"com.npcoding.jsonfromclasses": [],
 	"com.npcoding.kvlanguage": [],
 	"com.npcoding.ldifsupport": [],
+	"com.npcoding.lindescriptionfiles": [],
 	"com.npcoding.mdcrules": [],
 	"com.npcoding.metricqueries": [],
 	"com.npcoding.mkotemplates": [],
+	"com.npcoding.policyrules": [],
 	"com.npcoding.pugsupport": [],
 	"com.npcoding.pyxlanguage": [],
+	"com.npcoding.rdfturtle": [],
 	"com.npcoding.registryfiles": [],
 	"com.npcoding.robotinterfaces": [],
+	"com.npcoding.rpgcl": [],
 	"com.npcoding.runnerforjetty": [],
 	"com.npcoding.securitypolicy": [],
 	"com.npcoding.serverlauncher": [],
 	"com.npcoding.smaliviewer": [],
+	"com.npcoding.spicenetlist": [],
 	"com.npcoding.statisticalprograms": [],
 	"com.npcoding.templatetags": [],
 	"com.npcoding.thexpressions": [],
@@ -185591,6 +185665,7 @@
 			"rating": 5
 		}
 	],
+	"com.octelys.plugins.tempo": [],
 	"com.odbpo.flutter.plugin": [],
 	"com.odoo.odools": [
 		{
@@ -196510,6 +196585,7 @@
 	"com.sevendark.ai.plugin.AiCoder": [],
 	"com.seventhlayer.kokedera": [],
 	"com.seventhlayer.kokedera.icons": [],
+	"com.seymi.better-oceanic-next": [],
 	"com.sf.plugin": [
 		{
 			"author": {
@@ -202712,6 +202788,7 @@
 	"com.steve.plugins.recentprojects": [],
 	"com.steven.yesCode-Stats": [],
 	"com.stfalcon.ktmvvmgenerator": [],
+	"com.stickyql.jetbrains": [],
 	"com.stigway.idea": [],
 	"com.stillat.toolbox": [
 		{
@@ -209434,6 +209511,7 @@
 		}
 	],
 	"com.trophyapps.languagepack.uk": [],
+	"com.trophyapps.languagepack.vi": [],
 	"com.troyanovsky.idea.CodeHelper": [
 		{
 			"author": {
@@ -213949,6 +214027,7 @@
 			"rating": 5
 		}
 	],
+	"com.vimninja.jetbrains": [],
 	"com.vincegosoftware.fsmeditor": [],
 	"com.vincentvella.velk": [],
 	"com.vinist.ai.codereview": [],
@@ -216646,6 +216725,7 @@
 		}
 	],
 	"com.wingcheongyip.angular-console-plugin": [],
+	"com.wingtrill": [],
 	"com.winscript.support": [],
 	"com.wiser.plugin.format": [],
 	"com.wispbit.jetbrains": [],
@@ -229368,6 +229448,7 @@
 		}
 	],
 	"de.paulkirchhoff.s3xplorer": [],
+	"de.pdenis.jenkspotter": [],
 	"de.pdenis.repoleap": [
 		{
 			"author": {
@@ -232787,6 +232868,7 @@
 			"rating": 5
 		}
 	],
+	"dev.batchsmith": [],
 	"dev.batchsupport.batch-support": [],
 	"dev.begeistert.pymcu": [],
 	"dev.benjaminor.fluentquery": [],
@@ -233502,6 +233584,7 @@
 			"rating": 5
 		}
 	],
+	"dev.e2m.explain2me": [],
 	"dev.eastgate.i18n-translate-jvm": [],
 	"dev.eastgate.i18n-translate-web": [
 		{
@@ -233530,6 +233613,7 @@
 	"dev.ediprism.jetbrains": [],
 	"dev.ediprism.sbe": [],
 	"dev.edminecraft.plugins": [],
+	"dev.edward.kafka-ui-debugger": [],
 	"dev.ekvedaras.hyperfquery": [],
 	"dev.ekvedaras.laravelquery": [
 		{
@@ -234690,6 +234774,40 @@
 			"rating": 5
 		}
 	],
+	"dev.flowtree": [
+		{
+			"author": {
+				"id": "572ad64c-e73d-4362-9a8f-9829539a908e",
+				"link": "/author/572ad64c-e73d-4362-9a8f-9829539a908e",
+				"name": "Anonymous"
+			},
+			"cdate": "1795704256000",
+			"comment": "<p>I've been using this plugin for the past couple of days and it's saved me a lot of time. Worth trying.</p>\n",
+			"id": 146239,
+			"plugin": {
+				"id": 36434,
+				"link": "/plugin/36434-flow-tree",
+				"name": "Flow Tree"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "feb98ef7-0ce5-416d-b585-c3cd49a01256",
+				"link": "/author/feb98ef7-0ce5-416d-b585-c3cd49a01256",
+				"name": "EB"
+			},
+			"cdate": "1795682810000",
+			"comment": "<p>Finalmente quello che stavo cercando ver visualizzare il codice</p>\n",
+			"id": 146230,
+			"plugin": {
+				"id": 36434,
+				"link": "/plugin/36434-flow-tree",
+				"name": "Flow Tree"
+			},
+			"rating": 5
+		}
+	],
 	"dev.flutterintercept": [
 		{
 			"author": {
@@ -235316,6 +235434,7 @@
 		}
 	],
 	"dev.hermannm.gruvboxplain": [],
+	"dev.hidecommentlines": [],
 	"dev.hikari.ai-session-opener": [],
 	"dev.hitools.plugin.android.template": [],
 	"dev.hmd.whippy": [],
@@ -236850,6 +236969,7 @@
 	"dev.launchincursor.plugin": [],
 	"dev.lazydeveloper.claude": [],
 	"dev.lazyts.vue": [],
+	"dev.learning.diagram-source-navigator": [],
 	"dev.lezli.hotrulez": [],
 	"dev.lid": [],
 	"dev.liker.callgraph": [],
@@ -236875,6 +236995,7 @@
 	"dev.liveftl.preview": [],
 	"dev.livewatcher": [],
 	"dev.livingcode.theme": [],
+	"dev.local.notebook-image-manager": [],
 	"dev.localebreeze.jetbrains": [],
 	"dev.logwren": [],
 	"dev.loji.notes": [],
@@ -237418,6 +237539,7 @@
 		}
 	],
 	"dev.neovidecaret": [],
+	"dev.nestassist": [],
 	"dev.nextgencode.safeenv": [],
 	"dev.nezzontli.gotvcs": [],
 	"dev.ngaio.netsuite": [],
@@ -239827,6 +239949,7 @@
 	"dev.rajkavadia.flutter-debug-run": [],
 	"dev.red.apiscope": [],
 	"dev.red.yaml2props": [],
+	"dev.redwest.tree-lint": [],
 	"dev.reelbreak.jetbrains": [],
 	"dev.refdex": [],
 	"dev.reikem.rk": [],
@@ -241418,6 +241541,7 @@
 		}
 	],
 	"dev.xframe.protoc4j": [],
+	"dev.xsdatlas.diagrams": [],
 	"dev.xstreamka.ccsessions": [],
 	"dev.yact.io": [
 		{
@@ -243129,6 +243253,7 @@
 	"er.prateek.SoundOnAction": [],
 	"es.asiersanchez.alembic-navigator": [],
 	"es.asiersanchez.bigquery-cost-guard": [],
+	"es.asiersanchez.cloudwatch-cost-guard": [],
 	"es.asiersanchez.dbt-cost-guard": [],
 	"es.spockdatatable.idea": [
 		{
@@ -243166,6 +243291,7 @@
 			"rating": 0
 		}
 	],
+	"etalii.adp": [],
 	"etp.gpb.marketplace.uxg.plugin.id": [],
 	"eu.andret.plugin.achievementsforintellij": [],
 	"eu.bcosp.vrl-intellij": [],
@@ -250976,6 +251102,8 @@
 	"in.obvious.mobius.creator": [],
 	"in.oneton.contrib.plugin.angular.material": [],
 	"in.puzaricloud.agentdiff": [],
+	"in.puzaricloud.aicodereview": [],
+	"in.puzaricloud.aicommitmessage": [],
 	"in.puzaricloud.ansiblestudio": [],
 	"in.puzaricloud.cleanthemes": [],
 	"in.puzaricloud.copypulse": [],
@@ -251008,6 +251136,7 @@
 	"in.puzaricloud.logpulse": [],
 	"in.puzaricloud.mongoexplorer": [],
 	"in.puzaricloud.redisexplorer": [],
+	"in.puzaricloud.runconfigrules": [],
 	"in.puzaricloud.sequencediagram": [],
 	"in.puzaricloud.settingssync": [],
 	"in.puzaricloud.sftpupload": [],
@@ -254968,6 +255097,7 @@
 			"rating": 0
 		}
 	],
+	"io.arktype.arktype": [],
 	"io.arrow-kt.arrow-intellij": [],
 	"io.artage.sfcc.salesforce-commerce-cloud": [
 		{
@@ -255732,6 +255862,7 @@
 	],
 	"io.elsci.intellij-chemistry-plugin": [],
 	"io.enkidu": [],
+	"io.entire.explorer": [],
 	"io.entropy.idea.plugin": [
 		{
 			"author": {
@@ -256282,6 +256413,40 @@
 	"io.github.aiia.as-remote-ssh": [],
 	"io.github.akifkaya0.tracetail": [],
 	"io.github.akshaychordiya.pose": [],
+	"io.github.alexey_samodurov.polaris": [
+		{
+			"author": {
+				"id": "835e9e80-ebf3-4d68-b7dd-05bcc2230a74",
+				"link": "/author/835e9e80-ebf3-4d68-b7dd-05bcc2230a74",
+				"name": "Vladislav Belov"
+			},
+			"cdate": "1795593268000",
+			"comment": "<p>tried to connect to polaris/s3/iceberg, works well. thank you</p>\n",
+			"id": 146202,
+			"plugin": {
+				"id": 36438,
+				"link": "/plugin/36438-catalog-browser-for-apache-polaris",
+				"name": "Catalog Browser for Apache Polaris"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "a0ee3255-5032-415d-aed4-fa5ec024d7cf",
+				"link": "/author/a0ee3255-5032-415d-aed4-fa5ec024d7cf",
+				"name": "Vladislav Belov"
+			},
+			"cdate": "1795593200000",
+			"comment": "<p>wow, it's really good! and free. works well</p>\n",
+			"id": 146201,
+			"plugin": {
+				"id": 36438,
+				"link": "/plugin/36438-catalog-browser-for-apache-polaris",
+				"name": "Catalog Browser for Apache Polaris"
+			},
+			"rating": 5
+		}
+	],
 	"io.github.alexeyev.morphingbird": [],
 	"io.github.alexeyev.refalcon": [],
 	"io.github.amirisback.custom-notification-sound": [],
@@ -256307,6 +256472,7 @@
 	"io.github.andrepg.flatpak-support": [],
 	"io.github.anjiemo.filelockinspector": [],
 	"io.github.anto.pokemon-jetbrains": [],
+	"io.github.antonpetrov83.blackboard": [],
 	"io.github.anvell.dune-theme": [
 		{
 			"author": {
@@ -256657,6 +256823,7 @@
 	],
 	"io.github.askmeagain.endoflinehint": [],
 	"io.github.askmeagain.mapstructor": [],
+	"io.github.askmeagain.projecttabbar": [],
 	"io.github.avaxerrr.qsstoolkit": [
 		{
 			"author": {
@@ -258921,7 +259088,9 @@
 	"io.github.jingu.idea-qiq-plugin": [],
 	"io.github.joelkanyi.peek": [],
 	"io.github.joesimo.agentlint": [],
+	"io.github.joesimo.logdeck": [],
 	"io.github.joesimo.sqlreplay": [],
+	"io.github.joesimo.versionpilot": [],
 	"io.github.jog16.queryguard": [],
 	"io.github.juyterman1000.entroly": [],
 	"io.github.kafuuneko.asdiff": [],
@@ -259837,6 +260006,7 @@
 			"rating": 5
 		}
 	],
+	"io.github.litscoped.scoped-elements": [],
 	"io.github.lixidong.apiradar": [
 		{
 			"author": {
@@ -259960,6 +260130,7 @@
 			"rating": 5
 		}
 	],
+	"io.github.macsimka.lcdsubpixel": [],
 	"io.github.mani-sh-reddy.mariana-light": [],
 	"io.github.marcomaes.mobiletestbench": [
 		{
@@ -261446,6 +261617,7 @@
 			"rating": 0
 		}
 	],
+	"io.github.roby84.encrypted-topic-viewer": [],
 	"io.github.rohanpatnaik.codebloom": [],
 	"io.github.roystondwork-dev.portcheck": [],
 	"io.github.rpiu.copilot.creditusage": [],
@@ -261458,6 +261630,7 @@
 	"io.github.sangcomz.Barim": [],
 	"io.github.sangcomz.diffhawk": [],
 	"io.github.sanggiwjg.markdownthemestudio": [],
+	"io.github.sanskritcoders.github-san": [],
 	"io.github.santimattius.structured-coroutines": [],
 	"io.github.saschaweiss.cssglyphpreview": [],
 	"io.github.satttoshi.claudegrid": [],
@@ -261493,6 +261666,8 @@
 	"io.github.shizzhang0.mavensettingstemplates": [],
 	"io.github.siddharthjaswal.logpose": [],
 	"io.github.simon-cek.voiceprompt": [],
+	"io.github.sirmspencer.clj-kondo-fix": [],
+	"io.github.sirmspencer.pgfmt": [],
 	"io.github.sisyphusseeker.readingnotes": [],
 	"io.github.soberw.vcsswitch": [],
 	"io.github.softreigns.consolelogprettify": [],
@@ -261501,6 +261676,7 @@
 	"io.github.sorins.goose": [],
 	"io.github.spacewaiker.helix-jet": [],
 	"io.github.springconfigguard": [],
+	"io.github.sqlcallsite.console": [],
 	"io.github.srizzo.codebuddy.code-buddy-plugin": [
 		{
 			"author": {
@@ -261643,6 +261819,7 @@
 			"rating": 0
 		}
 	],
+	"io.github.supermonster003.autojs6.jetbrains": [],
 	"io.github.sushkovpv.extended-intellij-mcp": [],
 	"io.github.sushkovpv.junie-undo-fix": [
 		{
@@ -268217,6 +268394,7 @@
 			"rating": 0
 		}
 	],
+	"jaerim.exportallresults": [],
 	"jasper-report": [
 		{
 			"author": {
@@ -273884,6 +274062,7 @@
 		}
 	],
 	"love.forte.plugin.BadAppleTheme": [],
+	"lrong.file-compressor": [],
 	"lsfusion.idea.plugin": [],
 	"lt.auciunas.tadas.testCaseCreator": [
 		{
@@ -293058,6 +293237,7 @@
 	"org.faah.jetbrains": [],
 	"org.fastormbuilder.plugin": [],
 	"org.featuresliced.steiger": [],
+	"org.ferretlang.jetbrains": [],
 	"org.fever.pypendency": [],
 	"org.firebase4idea": [
 		{
@@ -310752,6 +310932,7 @@
 	],
 	"org.pastalab.fray.idea": [],
 	"org.pathcheck.intellij.cql": [],
+	"org.paulg786.jenkinsbranchmonitor": [],
 	"org.pc-software.idea-deu": [],
 	"org.pcsoft.ij.plugin.inno-setup": [],
 	"org.pehrs.freemarker-generator-plugin": [],
@@ -316898,6 +317079,7 @@
 			"rating": 5
 		}
 	],
+	"pl.avatec.chromabrackets": [],
 	"pl.beone.promena.intellij.plugin.Promena": [],
 	"pl.com.andriejsoft.CloneArtifact": [],
 	"pl.consdata.cd-commons-sass-sorter": [
@@ -317117,6 +317299,7 @@
 		}
 	],
 	"pl.pamsoft.smartbuilder": [],
+	"pl.piotrz.project-structure": [],
 	"pl.pszklarska.pubversionchecker": [
 		{
 			"author": {
@@ -321443,6 +321626,7 @@
 			"rating": 5
 		}
 	],
+	"ru.avicorp.sensitivedata.studio": [],
 	"ru.baskovsky.commentlint": [
 		{
 			"author": {
@@ -325227,6 +325411,7 @@
 	"stlint": [],
 	"streamline.refactoring.plugin": [],
 	"studio.1step.transvoy": [],
+	"studio.converter.ide": [],
 	"studio.freewinds.dockerizer": [],
 	"studio.illegal.nordlight": [],
 	"studio.isluxvillage.collection.islands.pro": [],
