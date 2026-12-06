@@ -32152,6 +32152,7 @@
 	],
 	"aborotto.sqlfolio": [],
 	"abyss-theme-for-jetbrains": [],
+	"academy.nexfield.contrast": [],
 	"activate-power-mode-pro": [],
 	"activiti-bpmn-visualizer": [
 		{
@@ -32399,6 +32400,136 @@
 		}
 	],
 	"agents.multitool.javaadk": [],
+	"ai-agent-dashboard": [
+		{
+			"author": {
+				"id": "70c37a9c-e050-4fc2-a7e1-d6e00643056b",
+				"link": "/author/70c37a9c-e050-4fc2-a7e1-d6e00643056b",
+				"name": "Olena Konovaliuk"
+			},
+			"cdate": "1796501696000",
+			"comment": "<p>A thoughtful solution to an emerging challenge in AI-assisted development.</p>\n",
+			"id": 146480,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "a0b65550-e0d5-49ea-86b9-a6fd735c8bd0",
+				"link": "/author/a0b65550-e0d5-49ea-86b9-a6fd735c8bd0",
+				"name": "Prindyn"
+			},
+			"cdate": "1796421052000",
+			"comment": "<p>Useful plugin</p>\n",
+			"id": 146469,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "5aafacbd-fc68-486a-a31c-379295c4e9c0",
+				"link": "/author/5aafacbd-fc68-486a-a31c-379295c4e9c0",
+				"name": "Vadimka Zavertalyuk"
+			},
+			"cdate": "1796406334000",
+			"comment": "<p>Exactly what I was looking for! Great work!</p>\n",
+			"id": 146468,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "0b62a55d-f358-4828-a3d1-1bb2aaf862e9",
+				"link": "/author/0b62a55d-f358-4828-a3d1-1bb2aaf862e9",
+				"name": "Hanna Maliarchuk"
+			},
+			"cdate": "1796396868000",
+			"comment": "<p>Simple, practical, and genuinely useful.</p>\n",
+			"id": 146465,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "9ce2f39f-88af-467a-a4f0-68cd7440f274",
+				"link": "/author/9ce2f39f-88af-467a-a4f0-68cd7440f274",
+				"name": "Wale Watermelon"
+			},
+			"cdate": "1796396763000",
+			"comment": "<p>Installed it out of curiosity, given how many AI agent plugins are out there, but this one actually delivers!</p>\n",
+			"id": 146464,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "bab435a2-9e4e-4ed9-89ea-8724c627947a",
+				"link": "/author/bab435a2-9e4e-4ed9-89ea-8724c627947a",
+				"name": "Artem Basanskyi"
+			},
+			"cdate": "1796396591000",
+			"comment": "<p>Finally found a plugin that streamlines my multi-agent development workflow without having to constantly switch between tabs to check on each agent. Exactly what I've been looking for!</p>\n",
+			"id": 146463,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "34002101-e497-433c-a6e5-a9bc3d298ec6",
+				"link": "/author/34002101-e497-433c-a6e5-a9bc3d298ec6",
+				"name": "Kyrylo Safonov"
+			},
+			"cdate": "1796323288000",
+			"comment": "<p>Cool plugin for manage agents in IDE</p>\n",
+			"id": 146434,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "3a369b1b-9bf5-43aa-8687-f6180b90261f",
+				"link": "/author/3a369b1b-9bf5-43aa-8687-f6180b90261f",
+				"name": "vitalii_matvieiev2402"
+			},
+			"cdate": "1796323012000",
+			"comment": "<p>Useful when you work with multiple AI providers at the same time!</p>\n",
+			"id": 146433,
+			"plugin": {
+				"id": 36559,
+				"link": "/plugin/36559-ai-agent-dashboard",
+				"name": "AI Agent Dashboard"
+			},
+			"rating": 5
+		}
+	],
 	"ai-chat-selection": [],
 	"ai-dl.enlighter": [
 		{
@@ -36924,6 +37055,7 @@
 	],
 	"arturfaizov.aisessions": [],
 	"as.alittleide.com": [],
+	"asia.damun.verifylens": [],
 	"ask.me.again.shortcut.additions": [],
 	"asm.bytecode_outline.re": [
 		{
@@ -39878,6 +40010,7 @@
 			"rating": 5
 		}
 	],
+	"ca.algolearn": [],
 	"ca.amplifyhuman.easelyintellij": [],
 	"ca.codebuddy.plugin": [
 		{
@@ -41358,6 +41491,7 @@
 	],
 	"cc.xiaonuo.smart-flow-plugin": [],
 	"cc.xiaowei.SearchMavenArtifactEasy": [],
+	"cc.yapapp.voice": [],
 	"cc.yyf.MarkDownNoteYYF": [
 		{
 			"author": {
@@ -45919,6 +46053,7 @@
 	],
 	"cn.therouter": [],
 	"cn.tinyue.commentnavigation": [],
+	"cn.today-tech.infra-assistant": [],
 	"cn.torna.torna": [],
 	"cn.varsa.idea.eclipse.pde.partial": [
 		{
@@ -49620,6 +49755,7 @@
 	"co.uk.owenrumney.boltdb-explorer-intellij": [],
 	"code-light-theme": [],
 	"code-review-plus": [],
+	"code-sticker": [],
 	"codeAppend": [],
 	"codeflections.typengo": [
 		{
@@ -49965,6 +50101,7 @@
 		}
 	],
 	"codes.kodo": [],
+	"codes.konstantin.containerinspector": [],
 	"codes.rudolph.idea.cfg": [],
 	"codes.vg.better-kotlin-java-completion": [],
 	"codex.appserver.manager": [
@@ -52531,6 +52668,7 @@
 			"rating": 0
 		}
 	],
+	"com.abhisekp.spritesheetexplorer": [],
 	"com.aboat365.feign-helper": [
 		{
 			"author": {
@@ -52697,11 +52835,13 @@
 		}
 	],
 	"com.abouten.svnpackager": [],
+	"com.abrandt.plugins.ColorAdditions": [],
 	"com.absoftwaregroup.prism": [],
 	"com.abstractivemachines.graft": [],
 	"com.abuscom.infisicalplugin.InfisicalPlugin": [],
 	"com.accenture.java.formatter": [],
 	"com.access.IndentScope": [],
+	"com.acedatacloud.mcp.hailuo": [],
 	"com.acme.ticketrepoanalyzer": [],
 	"com.acooly.plugin": [],
 	"com.acorn.codex.tabs": [],
@@ -53627,6 +53767,7 @@
 	"com.agileagent.plugin": [],
 	"com.agomuseum.nginxlens": [],
 	"com.agustinbanchio.excalidraw": [],
+	"com.agy.assistant": [],
 	"com.ahmed3elshaer.true-black-theme": [
 		{
 			"author": {
@@ -57122,6 +57263,7 @@
 			"rating": 5
 		}
 	],
+	"com.anasouda.zakrne": [],
 	"com.anatawa12.autoVisitor": [],
 	"com.anchor.commentdoclinks": [],
 	"com.andreidurlea.deuterium": [],
@@ -59405,6 +59547,7 @@
 	"com.appium.lens": [],
 	"com.appsecd.jetbrains": [],
 	"com.apptorium.TeaCode-IJP-Helper": [],
+	"com.appwiir.android.plugin": [],
 	"com.apshenkin.codeceptjs": [
 		{
 			"author": {
@@ -60105,6 +60248,7 @@
 			"rating": 3
 		}
 	],
+	"com.asgerjon.comp1337": [],
 	"com.ashforde.aeroskills": [],
 	"com.ashotn.opencode-relay": [
 		{
@@ -60156,6 +60300,7 @@
 			"rating": 0
 		}
 	],
+	"com.asjnaang.buildaicontext": [],
 	"com.askamafmt": [],
 	"com.aspid.previewscroll": [],
 	"com.aspix2k.affected": [],
@@ -61824,6 +61969,7 @@
 	"com.avepha.copy-file-path-with-line-numbers": [],
 	"com.aveshbodila.resourcecleaner": [],
 	"com.aws.codecost": [],
+	"com.awt.AWTHelper": [],
 	"com.ax.sqltoy.sqlid-navigator": [],
 	"com.axeldev.php1Up": [],
 	"com.axeldorf.hexagen": [],
@@ -61999,6 +62145,7 @@
 	"com.azuredeploy.azure-function-deploy": [],
 	"com.babs.crudwizardrygenerator": [],
 	"com.back-to-the-feature": [],
+	"com.backendlab.jsp-highlighter": [],
 	"com.backkoms": [],
 	"com.badahori.creatures.plugins.intellij.agenteering": [],
 	"com.badcompanydevz.AnalyticsViewer": [],
@@ -65890,6 +66037,7 @@
 	"com.brawlcode": [],
 	"com.breakpointstudio": [],
 	"com.brennanpowers.plugins.intellij.StaticCopyMethodGenerator": [],
+	"com.brightdeskapps.mermaidpreview": [],
 	"com.brighterly.custom-policy-navigator": [
 		{
 			"author": {
@@ -74451,6 +74599,7 @@
 	],
 	"com.codetrail.plugin": [],
 	"com.codevisualizer": [],
+	"com.codeweir.ide": [],
 	"com.codex.aitestreview": [],
 	"com.codex.assistant": [
 		{
@@ -74797,6 +74946,7 @@
 	"com.codigrate.miami.theme": [],
 	"com.codigrate.ocean.theme": [],
 	"com.codigrate.paris.theme": [],
+	"com.codigrate.patagonia.theme": [],
 	"com.codigrate.prague.theme": [],
 	"com.codigrate.reynisfjara.theme": [],
 	"com.codigrate.rio-de-janeiro.theme": [],
@@ -81963,6 +82113,10 @@
 	],
 	"com.diffdb.schema-compare": [],
 	"com.digitalsubstrate.dsm": [],
+	"com.digiverse.caddyfilepro": [],
+	"com.digiverse.jsonnet": [],
+	"com.digiverse.keyatlas": [],
+	"com.digiverse.logstash": [],
 	"com.digoso.jbwindowmanager": [],
 	"com.dilongdann.quickrun": [
 		{
@@ -82895,6 +83049,7 @@
 			"rating": 5
 		}
 	],
+	"com.dr5hx.vfox.integrator": [],
 	"com.dragold.plugin.viewbinding-findusages": [
 		{
 			"author": {
@@ -85514,6 +85669,7 @@
 	"com.envcli.plugin": [],
 	"com.envforge.ide": [],
 	"com.envilopeio.envilope": [],
+	"com.envmatrix.plugin": [],
 	"com.envy.dotenv": [
 		{
 			"author": {
@@ -90829,6 +90985,7 @@
 			"rating": 0
 		}
 	],
+	"com.gaetanopaterno.slashdeck": [],
 	"com.gafner.azd": [
 		{
 			"author": {
@@ -91475,6 +91632,7 @@
 	],
 	"com.gafner.jirai": [],
 	"com.gagmuradyan.design-tokens": [],
+	"com.gaicode.certsmith": [],
 	"com.gali.AndroidDrawableHelper": [
 		{
 			"author": {
@@ -91570,6 +91728,7 @@
 	"com.gdme.plugins.webpulseforecast": [],
 	"com.gear2w.claude-config": [],
 	"com.geckodynamics.mcp-file-sync": [],
+	"com.gegeking.markovel": [],
 	"com.geiconsultants.close.tab.without.breakpoints.plugin": [],
 	"com.geiconsultants.gradle.properties.plugin": [],
 	"com.gem.gdis.disl-run": [],
@@ -92050,6 +92209,7 @@
 		}
 	],
 	"com.gerry.keymap": [],
+	"com.getaktar.jetbrains": [],
 	"com.getarchlens": [],
 	"com.getpagespeed.gixy": [],
 	"com.getreadystack.accessibility-statement-lint": [],
@@ -99088,6 +99248,7 @@
 		}
 	],
 	"com.github.chengyuxing.rabbit-sql-plugin": [],
+	"com.github.chinese-annotations": [],
 	"com.github.chineseclasshint": [
 		{
 			"author": {
@@ -105347,6 +105508,7 @@
 			"rating": 5
 		}
 	],
+	"com.github.hirtenfelder.jsbe": [],
 	"com.github.hl7tools": [],
 	"com.github.hoangld93": [
 		{
@@ -112093,6 +112255,7 @@
 	"com.github.marcopla99.cleancoderearranger": [],
 	"com.github.marekpietrasz.lombok2builder": [],
 	"com.github.marginalsvn.PR_Highlighter": [],
+	"com.github.markdowninteract": [],
 	"com.github.mars05.crud-plugin": [
 		{
 			"author": {
@@ -113803,6 +113966,7 @@
 	"com.github.nadiatarashkevich.gotoinoppositegroup": [],
 	"com.github.nadiatarashkevich.mvcexplandcollapse": [],
 	"com.github.nadiatarashkevich.settingpageaction": [],
+	"com.github.nadlejs.nadle": [],
 	"com.github.naoyukik.copyprettygitlog": [],
 	"com.github.naoyukik.ijtabmanagerex": [],
 	"com.github.naoyukik.intellijplugingithubnotifications": [],
@@ -115258,6 +115422,7 @@
 		}
 	],
 	"com.github.olivercastillo.jetbrainsdarkfalltheme": [],
+	"com.github.omar20alaa.emvtlvinspector": [],
 	"com.github.omostan.nightshade-theme": [],
 	"com.github.onblog.idea-cli-shortcut": [],
 	"com.github.onethingdark": [],
@@ -118012,6 +118177,7 @@
 	"com.github.sam0delkin.intellijpsa": [],
 	"com.github.samg101developer.sppidea": [],
 	"com.github.sandogeek.batchcherrypickplugin": [],
+	"com.github.sanex3339.stackedprs": [],
 	"com.github.santossamuel.bazeltargetcopy": [
 		{
 			"author": {
@@ -122230,6 +122396,7 @@
 	"com.github.vladimirvaca.cliagentdock": [],
 	"com.github.vladtura.yamltemplatesintellij": [],
 	"com.github.vmaerten.filenesting": [],
+	"com.github.vmpartner.airherdr": [],
 	"com.github.voml.jss_intellij": [],
 	"com.github.voml.neo_theme": [
 		{
@@ -126821,6 +126988,7 @@
 	],
 	"com.gitlab.lae.intellij.jump": [],
 	"com.gitlab.mkisd.revue": [],
+	"com.gitlab.mr.counter": [],
 	"com.gitlab.msciachero.sciak-flow-gitlab-plugin": [],
 	"com.gitlab.pipeline.viewer": [],
 	"com.gitlab.plugin": [
@@ -129797,6 +129965,7 @@
 	"com.gramshift.giteapr": [],
 	"com.gramshift.leftover": [],
 	"com.gramshift.lostcode": [],
+	"com.gramshift.mdbviewer": [],
 	"com.gramshift.mojibake": [],
 	"com.gramshift.mutcheck": [],
 	"com.gramshift.pathleak": [],
@@ -129815,6 +129984,7 @@
 	"com.greatwork.loadkiln": [],
 	"com.greatwork.plybrook": [],
 	"com.greengoldlang.greengold": [],
+	"com.gregorbiswanger.featherspec.studio": [],
 	"com.griffin.jsontotypescriptclass": [],
 	"com.grit.ideaplugins.CodeDocSupport": [],
 	"com.grouter.idea.plugin": [
@@ -151018,6 +151188,7 @@
 	"com.intersoft.cfml": [],
 	"com.intlimit.grsplugin": [],
 	"com.iolo.gitprefix": [],
+	"com.ionutbanu.scopetracer.plugin": [],
 	"com.irulast.cloudnativepg": [],
 	"com.itangcent.idea.plugin.easy-api": [
 		{
@@ -165431,6 +165602,7 @@
 			"rating": 5
 		}
 	],
+	"com.karelialabs.coffee": [],
 	"com.karelialabs.fanout": [],
 	"com.karelialabs.queryscope": [],
 	"com.karelialabs.referenceflow": [],
@@ -167977,6 +168149,7 @@
 			"rating": 5
 		}
 	],
+	"com.lakehouselens.plugin": [],
 	"com.lakesidedigital.ansible": [
 		{
 			"author": {
@@ -167996,6 +168169,7 @@
 		}
 	],
 	"com.lakesidedigital.batch": [],
+	"com.lakesidedigital.glsl-shader-studio": [],
 	"com.lakesidedigital.jmeter-test-plan-editor": [],
 	"com.lakesidedigital.jvm-memory-monitor": [],
 	"com.lakesidedigital.k6": [],
@@ -168037,6 +168211,7 @@
 	],
 	"com.lakesidedigital.terraform": [],
 	"com.lakesidedigital.xsd-viewer": [],
+	"com.landenlabs.build-sound": [],
 	"com.landenlabs.focus-highlighter": [],
 	"com.landy.logSqlConvert": [
 		{
@@ -170321,6 +170496,7 @@
 	"com.leon.databinding.gettersetter": [],
 	"com.leon.generate.all.filed.setter": [],
 	"com.leon.plugin.arouter": [],
+	"com.leotyndale.chatmemory": [],
 	"com.lesliefang.abcdisasm": [],
 	"com.lesstep.azure-devops-prs": [],
 	"com.lesstep.bitbucket-pipelines": [],
@@ -177096,6 +177272,7 @@
 			"rating": 5
 		}
 	],
+	"com.mesour.rabbitmq": [],
 	"com.metalbear.mirrord": [
 		{
 			"author": {
@@ -179397,7 +179574,26 @@
 			"rating": 4
 		}
 	],
+	"com.momo.mln.preview": [],
 	"com.mondoo.security": [],
+	"com.moneion.ai": [
+		{
+			"author": {
+				"id": "e4a613f1-cf4b-468c-9f55-7e72fefd509f",
+				"link": "/author/e4a613f1-cf4b-468c-9f55-7e72fefd509f",
+				"name": "Lukas Schmidt"
+			},
+			"cdate": "1796258961000",
+			"comment": "<p>An excellent AI plugin that delivers impressive results while using fewer tokens.\nIt goes beyond simply generating code. It analyzes your entire project, identifies security vulnerabilities and potential issues in code written by other AI tools, and helps fix them.\nIt also detects bugs, analyzes existing code, improves code quality, and helps resolve errors.\nOne of my favorite features is voice interaction you can communicate with the AI simply by talking instead of typing. A powerful and practical AI development assistant right inside IntelliJ. Highly recommended!</p>\n",
+			"id": 146411,
+			"plugin": {
+				"id": 36607,
+				"link": "/plugin/36607-moneion-ai",
+				"name": "Moneion AI"
+			},
+			"rating": 5
+		}
+	],
 	"com.mongodb.jbplugin": [
 		{
 			"author": {
@@ -184034,6 +184230,7 @@
 	"com.nightfox.theme": [],
 	"com.niikelion.ic10_language": [],
 	"com.nijunyang.idea-git.code.review": [],
+	"com.nikitin.poedit": [],
 	"com.niklasweiblen.flutterpubspecoverridehelper": [],
 	"com.niktech.explain": [],
 	"com.nils-degroot.srcery-theme": [
@@ -184918,14 +185115,18 @@
 			"rating": 5
 		}
 	],
+	"com.npcoding.a2lcalibration": [],
 	"com.npcoding.asn1support": [],
+	"com.npcoding.candatabaseai": [],
 	"com.npcoding.candatabases": [],
 	"com.npcoding.canscripts": [],
+	"com.npcoding.cfdcasefiles": [],
 	"com.npcoding.changelogfiles": [],
 	"com.npcoding.classdiagrams": [],
 	"com.npcoding.classesfromjson": [],
 	"com.npcoding.cliparsetemplates": [],
 	"com.npcoding.codemetrics": [],
+	"com.npcoding.compilerirai": [],
 	"com.npcoding.compilerirfiles": [],
 	"com.npcoding.coordinationbrowser": [],
 	"com.npcoding.datapackfunctions": [],
@@ -184934,13 +185135,19 @@
 	"com.npcoding.flowforgit": [],
 	"com.npcoding.gcode": [],
 	"com.npcoding.geojsonfiles": [],
+	"com.npcoding.gpxkmlfiles": [],
 	"com.npcoding.hamltemplates": [],
 	"com.npcoding.healthmessages": [],
+	"com.npcoding.hpcjobscripts": [],
 	"com.npcoding.icalendarfiles": [],
 	"com.npcoding.idsrules": [],
 	"com.npcoding.installerscripts": [],
 	"com.npcoding.jsonfromclasses": [],
 	"com.npcoding.kvlanguage": [],
+	"com.npcoding.langpack.ar": [],
+	"com.npcoding.langpack.hi": [],
+	"com.npcoding.langpack.uk": [],
+	"com.npcoding.langpack.vi": [],
 	"com.npcoding.ldifsupport": [],
 	"com.npcoding.lindescriptionfiles": [],
 	"com.npcoding.mdcrules": [],
@@ -184951,10 +185158,12 @@
 	"com.npcoding.pyxlanguage": [],
 	"com.npcoding.rdfturtle": [],
 	"com.npcoding.registryfiles": [],
+	"com.npcoding.robotdescription": [],
 	"com.npcoding.robotinterfaces": [],
 	"com.npcoding.rpgcl": [],
 	"com.npcoding.runnerforjetty": [],
 	"com.npcoding.securitypolicy": [],
+	"com.npcoding.securitypolicyai": [],
 	"com.npcoding.serverlauncher": [],
 	"com.npcoding.smaliviewer": [],
 	"com.npcoding.spicenetlist": [],
@@ -185272,6 +185481,7 @@
 	],
 	"com.obra.liquid": [],
 	"com.obra.nunjucks": [],
+	"com.obra.svelte": [],
 	"com.obroom.plugin.coderadiolite": [],
 	"com.obroom.plugin.jpasql": [],
 	"com.obroom.plugin.quickcommand": [],
@@ -186013,9 +186223,24 @@
 	"com.openshell.idea.toolbar": [],
 	"com.opentext.fortify": [],
 	"com.openxt.uploadsshfile": [],
+	"com.opstoolkit.ansible": [],
+	"com.opstoolkit.batchpro": [],
+	"com.opstoolkit.caddyfile": [],
+	"com.opstoolkit.glsl": [],
+	"com.opstoolkit.i18n": [],
+	"com.opstoolkit.liquidpro": [],
+	"com.opstoolkit.logviewer": [],
+	"com.opstoolkit.openapi": [],
+	"com.opstoolkit.sqlite": [],
+	"com.opstoolkit.xlsxviewer": [],
 	"com.opticdev.ideplugins.jetbrains": [],
 	"com.optimizely.intellij.sdk.action": [],
+	"com.optona.configmanagement": [],
+	"com.optona.multiserver": [],
 	"com.optona.mydebug": [],
+	"com.optona.portkiller": [],
+	"com.optona.servicestream": [],
+	"com.optona.staticvalues": [],
 	"com.oracle.ocidbtest": [],
 	"com.orbitmines.Ether": [],
 	"com.oreoft.githubactionscontroller": [],
@@ -188120,6 +188345,7 @@
 	"com.pino.intellij-peek-definition": [],
 	"com.pino.seqlens": [],
 	"com.pipelinepilot": [],
+	"com.piper.gotosource": [],
 	"com.piterminal.bridge": [],
 	"com.pixelagents.jetbrains": [
 		{
@@ -190246,6 +190472,7 @@
 			"rating": 5
 		}
 	],
+	"com.publora.jetbrains": [],
 	"com.puke.GitGetter": [],
 	"com.puke.timer.TriggerAction": [
 		{
@@ -190641,6 +190868,7 @@
 		}
 	],
 	"com.qbyteconsulting.codeup": [],
+	"com.qbyteconsulting.moonbit": [],
 	"com.qccr.mvp.id": [],
 	"com.qiankun.codeflowchart": [],
 	"com.qiansitu": [],
@@ -192392,6 +192620,7 @@
 		}
 	],
 	"com.redisnavigator": [],
+	"com.redisworkbench.plugin": [],
 	"com.refactorings.ruby.RubyRefactorings": [
 		{
 			"author": {
@@ -193650,6 +193879,7 @@
 	"com.roy.khelper": [],
 	"com.royal.PocketMineAPI": [],
 	"com.roychemo.billable": [],
+	"com.rsaglobaltech.specgate": [],
 	"com.rspn": [
 		{
 			"author": {
@@ -196656,6 +196886,7 @@
 			"rating": 0
 		}
 	],
+	"com.shafyworks.handsoff": [],
 	"com.shamcode.intellij.embersnippets": [],
 	"com.shanbay.plugin.color.reborn": [],
 	"com.shanbay.plugins.image.slimming": [],
@@ -200324,6 +200555,7 @@
 		}
 	],
 	"com.springnavigator": [],
+	"com.springpitfall.guard": [],
 	"com.sqide.test": [],
 	"com.sqlandroid": [
 		{
@@ -201200,6 +201432,7 @@
 			"rating": 1
 		}
 	],
+	"com.sredocevitaerc.hcode": [],
 	"com.srilakshmikanthanp.quickswap": [],
 	"com.ss.android.ugc.conan.trace": [],
 	"com.ssetglow.restful-checker": [],
@@ -202573,6 +202806,7 @@
 	],
 	"com.stationdm.tool": [],
 	"com.stec.stec-devops-client": [],
+	"com.steelreed.ide": [],
 	"com.stefanochieli.copilot-effort-guard": [],
 	"com.stepscout.plugin": [],
 	"com.steve.plugins.autoscroll": [
@@ -203409,6 +203643,9 @@
 			"rating": 5
 		}
 	],
+	"com.superioractors.geomap": [],
+	"com.superioractors.graphviz": [],
+	"com.superioractors.nasm": [],
 	"com.supermuscleman.record2gstter": [],
 	"com.supporter.prj.expGitFilePrj": [
 		{
@@ -209121,6 +209358,7 @@
 	],
 	"com.tr.easyyapi": [],
 	"com.traackr.painless": [],
+	"com.tracecloak.jetbrains": [],
 	"com.tracenest": [],
 	"com.tracy.a8translateplus": [],
 	"com.tradeskillmaster.wowlua-ls": [
@@ -211132,6 +211370,7 @@
 			"rating": 5
 		}
 	],
+	"com.utilvo.pdfua.inspector": [],
 	"com.utopia-rise.godotjvmideaplugin": [],
 	"com.uublue.yimi.codegen": [],
 	"com.v.namingx": [
@@ -213450,8 +213689,11 @@
 		}
 	],
 	"com.versionlens.jetbrains": [],
+	"com.veryation.afterlaunch": [],
 	"com.veryation.gitflow": [],
 	"com.veryation.loglens": [],
+	"com.veryation.pickaxe": [],
+	"com.veryation.taskshelf": [],
 	"com.vesoft.intellij.plugin.nebula": [
 		{
 			"author": {
@@ -222374,6 +222616,9 @@
 			"rating": 0
 		}
 	],
+	"com.zydeno.csvdelta": [],
+	"com.zydeno.signmatch": [],
+	"com.zydeno.testdelta": [],
 	"com.zys.http": [
 		{
 			"author": {
@@ -223306,6 +223551,9 @@
 			"rating": 5
 		}
 	],
+	"cool.nofish.mondlanguage": [],
+	"cool.nofish.scriban": [],
+	"cool.nofish.unity-tools": [],
 	"coop.rchain.lang": [],
 	"copy-log-summary-workflow-tool": [],
 	"core-ng-generator-plugin": [],
@@ -224477,6 +224725,7 @@
 	"cz.xprees.comark": [],
 	"cz.xprees.imagetools": [],
 	"cz.xprees.lottie": [],
+	"cz.xprees.secrets": [],
 	"daddyfrosty.intellij.vfx.support": [],
 	"daehyun.kim.camelBar": [
 		{
@@ -229516,6 +229765,7 @@
 		}
 	],
 	"de.pdfzus.zusammenfuegen": [],
+	"de.philwo.tokyo-night-islands": [],
 	"de.php_perfect.intellij.ddev": [
 		{
 			"author": {
@@ -231282,6 +231532,24 @@
 			"rating": 0
 		}
 	],
+	"de.tobiasdroste.androidactivitybackstackviewer": [
+		{
+			"author": {
+				"id": "13e3b38b-67e2-4bc2-bf38-7a063c0ffbcc",
+				"link": "/author/13e3b38b-67e2-4bc2-bf38-7a063c0ffbcc",
+				"name": "Tobias Droste"
+			},
+			"cdate": "1695196607000",
+			"comment": "<p>The \"Android Activity Back Stack Viewer\" plugin is a game-changer with its new auto-refresh feature. It's now even more user-friendly and essential for efficient Android development.</p>\n",
+			"id": 90229,
+			"plugin": {
+				"id": 22717,
+				"link": "/plugin/22717-android-activity-back-stack-viewer",
+				"name": "Android Activity Back Stack Viewer"
+			},
+			"rating": 0
+		}
+	],
 	"de.tomschmidtdev.copilot-chat-exporter": [],
 	"de.tomtec.idea.plugin.gradle.run": [
 		{
@@ -231621,6 +231889,7 @@
 			"rating": 0
 		}
 	],
+	"de.zer0ne.klipper": [],
 	"debugToCursor": [],
 	"deno": [
 		{
@@ -232278,6 +232547,7 @@
 			"rating": 5
 		}
 	],
+	"dev.ak.theme.solarforge": [],
 	"dev.akamitori.glsl": [],
 	"dev.akurupela.figmadownloader": [],
 	"dev.akurupela.oneinsight": [],
@@ -232514,6 +232784,7 @@
 		}
 	],
 	"dev.ashenarx.classic.toolbars.toggle": [],
+	"dev.ashenarx.git.master": [],
 	"dev.ashenarx.project-switcher": [],
 	"dev.ashenarx.tool.finder": [],
 	"dev.aubourg.htaccesslint": [],
@@ -233219,6 +233490,7 @@
 		}
 	],
 	"dev.branchlens": [],
+	"dev.bringup": [],
 	"dev.bsara.oscuro.jetbrains": [],
 	"dev.bumpwise": [],
 	"dev.bun.bun-actions-on-save": [],
@@ -233381,6 +233653,8 @@
 	"dev.darshit.progress-touch-bar": [],
 	"dev.dbmlcanvas": [],
 	"dev.dcviz.compose-visualizer": [],
+	"dev.dd.caret-trail": [],
+	"dev.dd.terragrunt": [],
 	"dev.dengchao.idea.plugin.git.copy.ref.name": [],
 	"dev.dengchao.idea.plugin.git.worktrees": [],
 	"dev.denwav.gradle-libs-error-suppressor": [
@@ -233585,6 +233859,7 @@
 		}
 	],
 	"dev.e2m.explain2me": [],
+	"dev.eandrade.sysmonitor": [],
 	"dev.eastgate.i18n-translate-jvm": [],
 	"dev.eastgate.i18n-translate-web": [
 		{
@@ -233612,6 +233887,7 @@
 	"dev.ediprism.ebcdic": [],
 	"dev.ediprism.jetbrains": [],
 	"dev.ediprism.sbe": [],
+	"dev.ediprism.xpt": [],
 	"dev.edminecraft.plugins": [],
 	"dev.edward.kafka-ui-debugger": [],
 	"dev.ekvedaras.hyperfquery": [],
@@ -234470,6 +234746,7 @@
 	"dev.engine2d.nova.dsl": [],
 	"dev.envpilot": [],
 	"dev.erbsland.elcl": [],
+	"dev.etsys.pijbridge": [],
 	"dev.farrun": [],
 	"dev.fatihdogmus.agenticreview": [],
 	"dev.faultline": [],
@@ -234492,6 +234769,7 @@
 		}
 	],
 	"dev.felix.maven-search": [],
+	"dev.fenbi.idea.practice": [],
 	"dev.filipe.codeloupe": [],
 	"dev.flagscope.navigator": [],
 	"dev.flashflow.plugin": [],
@@ -237101,6 +237379,7 @@
 	"dev.masmld.linker": [],
 	"dev.masmld.riscv": [],
 	"dev.matasar.antigravity-companion": [],
+	"dev.mcdashboard": [],
 	"dev.mciosek.workspacedesk": [
 		{
 			"author": {
@@ -237475,6 +237754,7 @@
 	"dev.michaelbergmann.dsfintellij": [],
 	"dev.micheleserafini.runtimeobjecttojson": [],
 	"dev.mikify.gqlqueryloader": [],
+	"dev.mina.ViewMD": [],
 	"dev.mirailabs.logglass": [],
 	"dev.mixinmcp": [],
 	"dev.modelinspector": [],
@@ -238147,6 +238427,7 @@
 	"dev.northbound.airflowlint": [],
 	"dev.northbound.langchainlint": [],
 	"dev.northbound.secretguard": [],
+	"dev.novafile.nova": [],
 	"dev.novelinlay.reader": [],
 	"dev.nowtech.aichat.claudecli.native": [],
 	"dev.nowtech.php.protocol": [],
@@ -241443,6 +241724,7 @@
 			"rating": 0
 		}
 	],
+	"dev.visualsqlbuilder": [],
 	"dev.vmonot.scalar-openapi-preview": [
 		{
 			"author": {
@@ -241630,6 +241912,7 @@
 			"rating": 0
 		}
 	],
+	"dev.yendrrek.staginggroups": [],
 	"dev.yml2pro.idea": [],
 	"dev.zacsweers.metro.idea": [
 		{
@@ -241833,6 +242116,7 @@
 		}
 	],
 	"dev.zjjxwhh.colorful-brackets": [],
+	"dev.zonks.preview": [],
 	"devsidd.sapcommerce.test.runner.helper": [],
 	"dhgate_RequestParamCheck": [],
 	"digital.pedda.loremIpsum": [],
@@ -245710,6 +245994,7 @@
 		}
 	],
 	"fr.devcafeine.implement_interface_dart": [],
+	"fr.digicrafters.glance-runs": [],
 	"fr.exygen.tree-generator": [],
 	"fr.fsh.tokendesigner": [
 		{
@@ -251028,6 +251313,7 @@
 			"rating": 5
 		}
 	],
+	"in.bleuphoenix.agentchat": [],
 	"in.bleuphoenix.claudechat": [],
 	"in.bleuphoenix.flutterpreview": [],
 	"in.bulma.snippet.intellij": [],
@@ -256413,6 +256699,7 @@
 	"io.github.aiia.as-remote-ssh": [],
 	"io.github.akifkaya0.tracetail": [],
 	"io.github.akshaychordiya.pose": [],
+	"io.github.alexandru.localaisecurity": [],
 	"io.github.alexey_samodurov.polaris": [
 		{
 			"author": {
@@ -256926,6 +257213,7 @@
 	],
 	"io.github.avrilfanomar.arc42ext": [],
 	"io.github.ayfri.kore.kore-assistant": [],
+	"io.github.ayfri.lithe": [],
 	"io.github.azzamaldulaylan.packageawy": [],
 	"io.github.bacuriim.jxforge": [],
 	"io.github.barsia.speqa": [],
@@ -257403,6 +257691,7 @@
 	"io.github.deblockt.cucumber-datatable-to-bean-mapping-intelij-plugin": [],
 	"io.github.denglei1024.log-explorer": [],
 	"io.github.derpdead.tscosts": [],
+	"io.github.devsentinellabs.depguard": [],
 	"io.github.devweiqi.animated-webp-viewer": [],
 	"io.github.devweiqi.cmp-resource-manager": [],
 	"io.github.devweiqi.duplicate-image-finder": [],
@@ -259086,6 +259375,7 @@
 		}
 	],
 	"io.github.jingu.idea-qiq-plugin": [],
+	"io.github.jinwovo.rptdesign": [],
 	"io.github.joelkanyi.peek": [],
 	"io.github.joesimo.agentlint": [],
 	"io.github.joesimo.logdeck": [],
@@ -261763,6 +262053,7 @@
 			"rating": 3
 		}
 	],
+	"io.github.stefankuburovic.ng-checkup": [],
 	"io.github.stefansjs.flatbuffersplugin": [
 		{
 			"author": {
@@ -262530,6 +262821,7 @@
 	"io.github.yungyu16.markdown-image-paster": [],
 	"io.github.yunkuilu.copy-reference": [],
 	"io.github.yushman.literate": [],
+	"io.github.zcteo.inlineblame": [],
 	"io.github.zerlok.agentsessionrelay": [],
 	"io.github.zerojehovah.endpointcollectionexport": [],
 	"io.github.zhangq.backgroundImagePlusReloaded": [],
@@ -262800,6 +263092,7 @@
 		}
 	],
 	"io.greycat.greycat-plugin": [],
+	"io.h8.psi": [],
 	"io.harness.ai.codeassistant": [],
 	"io.heidou.codesearch": [
 		{
@@ -264441,6 +264734,8 @@
 	],
 	"io.laborinto.crudgenerator": [],
 	"io.lcalmsky.github.ghostty-claude": [],
+	"io.lingway.langpack.fr": [],
+	"io.lingway.logside": [],
 	"io.lmscloud.mdlcode": [
 		{
 			"author": {
@@ -279432,6 +279727,24 @@
 			"rating": 5
 		}
 	],
+	"mibol.bookmarks": [
+		{
+			"author": {
+				"id": "74609bba-632e-4d92-99d1-0c3f74998dab",
+				"link": "/author/74609bba-632e-4d92-99d1-0c3f74998dab",
+				"name": "John.Bell.00"
+			},
+			"cdate": "1796219596000",
+			"comment": "<p>This is a solid extension. The UI is easy to navigate and appears promising. After using it for a few hours, it appears to work with my C#, Python, JavaScript, and Microsoft SQL codebase. The Story Teller (step-by-step walkthrough) seems like an excellent idea, especially if it is integrated with the bookmarks. I will need to explore it further to assess its full potential.</p>\n<p>I am particularly impressed that the bookmarks are flagged as [MOVED] and that the same plugin then identifies the new reference in the code. I used it alongside Claude, and the bookmarks remain under the same anchor after some automatic editions.</p>\n<p>The performance is correct.</p>\n",
+			"id": 146402,
+			"plugin": {
+				"id": 36435,
+				"link": "/plugin/36435-mibol-bookmarks--story-teller",
+				"name": "Mibol Bookmarks & Story Teller"
+			},
+			"rating": 5
+		}
+	],
 	"michel-solarized-theme": [],
 	"micropython-tools-jetbrains": [
 		{
@@ -283107,6 +283420,7 @@
 			"rating": 4
 		}
 	],
+	"net.crossly.jetbrains": [],
 	"net.ddns.rkdawenterprises.brief4ijidea": [],
 	"net.denysloshkarev.plugins.jetbrains-breadcrumb-plugin": [
 		{
@@ -283195,6 +283509,7 @@
 	"net.dyadix.themes.neva": [],
 	"net.edditech.esdm": [],
 	"net.elidon.jsonkeypath": [],
+	"net.exinho.typstwriter": [],
 	"net.exoego.digdag": [],
 	"net.fallingangel.jimmer-craft": [],
 	"net.fallingangel.jimmer-dto": [
@@ -286002,6 +286317,7 @@
 		}
 	],
 	"network.adel.alang": [],
+	"network.guardianai.eigenscope": [],
 	"network.radicle.jetbrains": [
 		{
 			"author": {
@@ -291093,6 +291409,7 @@
 	],
 	"org.consolelogpro": [],
 	"org.covscript": [],
+	"org.cprime.ktxviewer": [],
 	"org.cprime.xlsviewer": [],
 	"org.cursing_less": [],
 	"org.custompush": [
@@ -293401,6 +293718,7 @@
 			"rating": 5
 		}
 	],
+	"org.flixelgdx.ide": [],
 	"org.flooc.plugin.icommit": [],
 	"org.flosum.Flosum": [],
 	"org.fluidattacks.plugins.template": [
@@ -311690,6 +312008,7 @@
 			"rating": 0
 		}
 	],
+	"org.ptbr.independent.languagepack": [],
 	"org.pyango.plugins.gitlab.variables": [
 		{
 			"author": {
@@ -312413,6 +312732,7 @@
 	"org.sqlj.lang": [],
 	"org.squareup.cash.hermit.idea-plugin": [],
 	"org.ssssssss.magicapi.idea": [],
+	"org.stacksaga.ide": [],
 	"org.stellar.intellij.plugin": [],
 	"org.strangeway.jdl": [
 		{
@@ -315953,6 +316273,7 @@
 		}
 	],
 	"org.zserio.language": [],
+	"org.zzc.DevToolkit": [],
 	"overshade-astra-theme": [],
 	"ovh.fedox.snipdox": [],
 	"owl.home.ChangeDescriptor": [],
@@ -317227,6 +317548,7 @@
 			"rating": 0
 		}
 	],
+	"pl.marcinzygmunt.responselens": [],
 	"pl.mario.ij.mcp": [],
 	"pl.mdreview.markdown-review": [],
 	"pl.michalzimka.CodeSandboxPlugin": [],
@@ -322541,6 +322863,7 @@
 	"run-claude-code-cmd-anywhere": [],
 	"run.lisette.plugin": [],
 	"russellcloud.cli": [],
+	"safestack.coder": [],
 	"sagevspace.rainglow": [
 		{
 			"author": {
@@ -323439,6 +323762,7 @@
 	"site.henrykang.plugin.axios-code-gen": [],
 	"site.primelab.saarthi": [],
 	"site.wangxing.plugin.format.field.pyramid": [],
+	"sjorsverhoef.bigbicep": [],
 	"sk.rucki.easycommit": [],
 	"sk.typecek.jetbrains": [],
 	"ski.chrzanow.foldableprojectview": [
@@ -325325,6 +325649,7 @@
 			"rating": 5
 		}
 	],
+	"stau.metro": [],
 	"stepangrigoryan.tabs-switch": [],
 	"sticky-project-view": [
 		{
@@ -325411,12 +325736,16 @@
 	"stlint": [],
 	"streamline.refactoring.plugin": [],
 	"studio.1step.transvoy": [],
+	"studio.caddyfile.atlas": [],
 	"studio.converter.ide": [],
+	"studio.datatable.pro": [],
 	"studio.freewinds.dockerizer": [],
 	"studio.illegal.nordlight": [],
 	"studio.isluxvillage.collection.islands.pro": [],
 	"studio.isluxvillage.terrapastel.islands.pro": [],
 	"studio.milda.jetbrains": [],
+	"studio.ormlog.pro": [],
+	"studio.playbookpro.checker": [],
 	"studio.sifty.viv": [],
 	"su.gov.Header": [
 		{

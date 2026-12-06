@@ -745,6 +745,24 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "java:freemarker:freemarker",
+		"pluginId": "com.intellij.freemarker",
+		"pluginName": "FreeMarker"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.freemarker:freemarker",
+		"pluginId": "com.intellij.freemarker",
+		"pluginName": "FreeMarker"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.springframework.boot:spring-boot-starter-freemarker",
+		"pluginId": "com.intellij.freemarker",
+		"pluginName": "FreeMarker"
+	},
+	{
+		"bundled": false,
 		"implementationName": "java:io.grpc:grpc-api",
 		"pluginId": "com.intellij.grpc",
 		"pluginName": "gRPC"
@@ -1204,6 +1222,36 @@
 		"implementationName": "java:org.thymeleaf:thymeleaf",
 		"pluginId": "com.intellij.thymeleaf",
 		"pluginName": "Thymeleaf"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.apache.velocity:velocity",
+		"pluginId": "com.intellij.velocity",
+		"pluginName": "Apache Velocity"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.apache.velocity:velocity-engine-core",
+		"pluginId": "com.intellij.velocity",
+		"pluginName": "Apache Velocity"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.apache.velocity:velocity-tools",
+		"pluginId": "com.intellij.velocity",
+		"pluginName": "Apache Velocity"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.apache.velocity.tools:velocity-tools-generic",
+		"pluginId": "com.intellij.velocity",
+		"pluginName": "Apache Velocity"
+	},
+	{
+		"bundled": false,
+		"implementationName": "java:org.springframework.boot:spring-boot-starter-velocity",
+		"pluginId": "com.intellij.velocity",
+		"pluginName": "Apache Velocity"
 	},
 	{
 		"bundled": false,

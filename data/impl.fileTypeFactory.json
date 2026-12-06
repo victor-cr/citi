@@ -2401,7 +2401,7 @@
 		"bundled": false,
 		"implementationName": "*.carbon",
 		"pluginId": "carbon-plugin",
-		"pluginName": "Carbon Language Support"
+		"pluginName": "Carbon Language"
 	},
 	{
 		"bundled": false,
@@ -3343,7 +3343,7 @@
 		"bundled": false,
 		"implementationName": "*.goaop",
 		"pluginId": "com.aopphp.go.framework",
-		"pluginName": "Go! AOP Framework"
+		"pluginName": "Go AOP Framework"
 	},
 	{
 		"bundled": false,
@@ -4213,7 +4213,7 @@
 		"bundled": false,
 		"implementationName": "*.tera",
 		"pluginId": "com.creamgod45.tera.studio",
-		"pluginName": "Tera Template Studio"
+		"pluginName": "Tera & MiniJinja Studio"
 	},
 	{
 		"bundled": false,
@@ -10916,42 +10916,6 @@
 	},
 	{
 		"bundled": false,
-		"implementationName": "*.bazel",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.bzl",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.sky",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.star",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
-		"implementationName": "BUILD",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
-		"implementationName": "WORKSPACE",
-		"pluginId": "com.intellij.experimental.bazel-lsp",
-		"pluginName": "Bazel LSP"
-	},
-	{
-		"bundled": false,
 		"implementationName": "*.as",
 		"pluginId": "com.intellij.flex",
 		"pluginName": "Flash/Flex"
@@ -14145,7 +14109,7 @@
 		"bundled": false,
 		"implementationName": ".eleventy.js",
 		"pluginId": "com.kronkcms.plugin",
-		"pluginName": "Kronk CMS"
+		"pluginName": "Kronk CMS Manager"
 	},
 	{
 		"bundled": false,
@@ -16701,7 +16665,7 @@
 		"bundled": false,
 		"implementationName": "*.s2db.sql",
 		"pluginId": "com.singlestore.client.plugin",
-		"pluginName": "SingleStore Language Server Client"
+		"pluginName": "SingleStore"
 	},
 	{
 		"bundled": false,
@@ -17457,91 +17421,91 @@
 		"bundled": false,
 		"implementationName": "*.arrow",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.arrows",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.avro",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.feather",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.ftr",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.ipc",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.parq",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.parquet",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.pq",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrec",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrec.gz",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrecord",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrecord.gz",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrecords",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tfrecords.gz",
 		"pluginId": "com.twilightventures.parquetlens",
-		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow & Feather Viewer"
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
 	},
 	{
 		"bundled": false,
@@ -19187,6 +19151,18 @@
 		"implementationName": "*.nasm",
 		"pluginId": "dev.agb.nasmplugin",
 		"pluginName": "Enhanced NASM Assembly Support"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.bat",
+		"pluginId": "dev.batchsmith",
+		"pluginName": "Batchsmith: Batch & CMD"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.cmd",
+		"pluginId": "dev.batchsmith",
+		"pluginName": "Batchsmith: Batch & CMD"
 	},
 	{
 		"bundled": false,
@@ -22514,18 +22490,6 @@
 	},
 	{
 		"bundled": false,
-		"implementationName": "*.pine",
-		"pluginId": "io.github.houseofai.pinescript",
-		"pluginName": "PineScript v6 Language Support"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.pinescript",
-		"pluginId": "io.github.houseofai.pinescript",
-		"pluginName": "PineScript v6 Language Support"
-	},
-	{
-		"bundled": false,
 		"implementationName": "*.tctheme",
 		"pluginId": "io.github.jhspetersson.turtlecommander",
 		"pluginName": "Turtle Commander"
@@ -24956,6 +24920,12 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.arc",
+		"pluginId": "org.arend.lang",
+		"pluginName": "Arend"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.ard",
 		"pluginId": "org.arend.lang",
 		"pluginName": "Arend"
@@ -25992,6 +25962,12 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.mdc",
+		"pluginId": "org.intellij.plugins.markdown",
+		"pluginName": "Markdown"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.pcss",
 		"pluginId": "org.intellij.plugins.postcss",
 		"pluginName": "PostCSS"
@@ -26337,6 +26313,12 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.keep",
+		"pluginId": "org.jetbrains.android",
+		"pluginName": "Android"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.lcf",
 		"pluginId": "org.jetbrains.android",
 		"pluginName": "Android"
@@ -26617,6 +26599,12 @@
 	{
 		"bundled": false,
 		"implementationName": "*.arrow",
+		"pluginId": "org.jetbrains.hexana",
+		"pluginName": "Hexana \u2014 WebAssembly & Binary Inspector"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.arrows",
 		"pluginId": "org.jetbrains.hexana",
 		"pluginName": "Hexana \u2014 WebAssembly & Binary Inspector"
 	},
