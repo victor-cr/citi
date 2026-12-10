@@ -618,10 +618,10 @@
 		"version": "0.3"
 	},
 	{
-		"id": 1212339,
+		"id": 1234456,
 		"pluginId": 6351,
 		"pluginXmlId": "Dart",
-		"version": "511.0.0"
+		"version": "512.0.0"
 	},
 	{
 		"id": 10118,
@@ -840,10 +840,10 @@
 		"version": "1.6.0"
 	},
 	{
-		"id": 1232630,
+		"id": 1235065,
 		"pluginId": 7083,
 		"pluginXmlId": "org.jetbrains.erlang",
-		"version": "0.11.1316"
+		"version": "0.11.1319"
 	},
 	{
 		"id": 16135,
@@ -1518,10 +1518,10 @@
 		"version": "0.6.1"
 	},
 	{
-		"id": 1000279,
+		"id": 1233791,
 		"pluginId": 7475,
 		"pluginXmlId": "socrates.tabshifter",
-		"version": "0.39"
+		"version": "0.40"
 	},
 	{
 		"id": 18878,
@@ -2220,10 +2220,10 @@
 		"version": "1.0"
 	},
 	{
-		"id": 1225270,
+		"id": 1233523,
 		"pluginId": 7973,
 		"pluginXmlId": "org.sonarlint.idea",
-		"version": "13.3.0.95473"
+		"version": "13.4.0.95582"
 	},
 	{
 		"id": 780986,
@@ -2422,6 +2422,12 @@
 		"pluginId": 8114,
 		"pluginXmlId": "uk.me.jeffsutton.restconsole",
 		"version": "1.4"
+	},
+	{
+		"id": 1233282,
+		"pluginId": 8115,
+		"pluginXmlId": "net.masterthought.dlanguage",
+		"version": "1.40"
 	},
 	{
 		"id": 1103006,
@@ -3150,10 +3156,10 @@
 		"version": "0.8"
 	},
 	{
-		"id": 1212341,
+		"id": 1234459,
 		"pluginId": 9212,
 		"pluginXmlId": "io.flutter",
-		"version": "98.0.0"
+		"version": "99.0.0"
 	},
 	{
 		"id": 50218,
@@ -3670,6 +3676,12 @@
 		"pluginId": 9552,
 		"pluginXmlId": "com.hotswap.agent.plugin",
 		"version": "1.3.0"
+	},
+	{
+		"id": 1207730,
+		"pluginId": 9554,
+		"pluginXmlId": "com.google.idea.bazel.clwb",
+		"version": "2026.10.30.0-api-version-262"
 	},
 	{
 		"id": 33361,
@@ -5970,16 +5982,16 @@
 		"version": "0.1.9"
 	},
 	{
-		"id": 1223744,
+		"id": 1234417,
 		"pluginId": 11058,
 		"pluginXmlId": "lermitage.intellij.extra.icons",
-		"version": "2026.1.17"
+		"version": "2026.1.18"
 	},
 	{
-		"id": 1231217,
+		"id": 1234731,
 		"pluginId": 11070,
 		"pluginXmlId": "net.sjrx.intellij.plugins.systemdunitfiles",
-		"version": "242.261202.1003"
+		"version": "242.261209.1012"
 	},
 	{
 		"id": 96377,
@@ -7938,10 +7950,10 @@
 		"version": "1.1"
 	},
 	{
-		"id": 1205994,
+		"id": 1234280,
 		"pluginId": 12263,
 		"pluginXmlId": "com.pvsstudio",
-		"version": "8.01.111307"
+		"version": "8.02.113364"
 	},
 	{
 		"id": 160331,
@@ -8842,6 +8854,12 @@
 		"pluginId": 12675,
 		"pluginXmlId": "streamline.refactoring.plugin",
 		"version": "0.1.10"
+	},
+	{
+		"id": 1234888,
+		"pluginId": 12678,
+		"pluginXmlId": "io.github.maddouri.intellij.OnlineSearch2",
+		"version": "3.0.0"
 	},
 	{
 		"id": 65295,
@@ -9864,10 +9882,10 @@
 		"version": "1.0.7"
 	},
 	{
-		"id": 1159655,
+		"id": 1233540,
 		"pluginId": 13234,
 		"pluginXmlId": "com.redhat.devtools.intellij.quarkus",
-		"version": "2.6.1"
+		"version": "2.7.0"
 	},
 	{
 		"id": 748587,
@@ -10290,10 +10308,10 @@
 		"version": "1.0"
 	},
 	{
-		"id": 1231921,
+		"id": 1235161,
 		"pluginId": 13499,
 		"pluginXmlId": "dev.ngocta.pycharm-odoo",
-		"version": "2026.8.17-262"
+		"version": "2026.9.0-262"
 	},
 	{
 		"id": 77067,
@@ -10428,10 +10446,10 @@
 		"version": "1.6.8"
 	},
 	{
-		"id": 1066189,
+		"id": 1233110,
 		"pluginId": 13587,
 		"pluginXmlId": "com.chuntung.plugin.gistsnippet",
-		"version": "2026.1.2"
+		"version": "2026.1.3"
 	},
 	{
 		"id": 442516,
@@ -10722,10 +10740,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1050815,
+		"id": 1234485,
 		"pluginId": 13809,
 		"pluginXmlId": "com.evolveum.midpoint.studio",
-		"version": "4.10.1"
+		"version": "4.11.0"
 	},
 	{
 		"id": 85413,
@@ -10788,10 +10806,10 @@
 		"version": "0.14.1"
 	},
 	{
-		"id": 1214188,
+		"id": 1233650,
 		"pluginId": 13841,
 		"pluginXmlId": "pro.bashsupport",
-		"version": "5.0.13.262"
+		"version": "5.0.14.262"
 	},
 	{
 		"id": 95812,
@@ -10806,10 +10824,10 @@
 		"version": "2026.2.1"
 	},
 	{
-		"id": 1167362,
+		"id": 1233524,
 		"pluginId": 13850,
 		"pluginXmlId": "com.intellij.STAintellij.intellij_plugin",
-		"version": "26.8.1882"
+		"version": "26.10.1969"
 	},
 	{
 		"id": 80114,
@@ -12444,10 +12462,10 @@
 		"version": "1.9"
 	},
 	{
-		"id": 1188961,
+		"id": 1233408,
 		"pluginId": 14767,
 		"pluginXmlId": "io.undo.liverecorder.replay4j",
-		"version": "10.1.0"
+		"version": "10.2.0"
 	},
 	{
 		"id": 96812,
@@ -12864,10 +12882,10 @@
 		"version": "1.0.5"
 	},
 	{
-		"id": 1215864,
+		"id": 1233087,
 		"pluginId": 15057,
 		"pluginXmlId": "com.nbadal.ktlint",
-		"version": "0.31.0"
+		"version": "0.32.0"
 	},
 	{
 		"id": 1186541,
@@ -13620,10 +13638,10 @@
 		"version": "2.0.6"
 	},
 	{
-		"id": 1229323,
+		"id": 1235144,
 		"pluginId": 15673,
 		"pluginXmlId": "com.asyncapi.plugin.idea",
-		"version": "5.1.2"
+		"version": "5.2.0"
 	},
 	{
 		"id": 106289,
@@ -14082,10 +14100,10 @@
 		"version": "1.11.0"
 	},
 	{
-		"id": 1090975,
+		"id": 1235170,
 		"pluginId": 16087,
 		"pluginXmlId": "com.code-scan.intellij",
-		"version": "7.3.2"
+		"version": "8.0.0-CODESCAN"
 	},
 	{
 		"id": 110666,
@@ -14706,10 +14724,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1223743,
+		"id": 1234414,
 		"pluginId": 16604,
 		"pluginXmlId": "lermitage.intellij.extratci",
-		"version": "2026.1.17"
+		"version": "2026.1.18"
 	},
 	{
 		"id": 675852,
@@ -15384,10 +15402,10 @@
 		"version": "1.2.1"
 	},
 	{
-		"id": 1228446,
+		"id": 1233401,
 		"pluginId": 17153,
 		"pluginXmlId": "se.linerotech.linerotech",
-		"version": "2.12.0"
+		"version": "2.12.1"
 	},
 	{
 		"id": 733387,
@@ -16134,10 +16152,10 @@
 		"version": "1.22.0-261-windows-x64"
 	},
 	{
-		"id": 1188967,
+		"id": 1233864,
 		"pluginId": 17730,
 		"pluginXmlId": "com.github.arm092.apricodemonokai",
-		"version": "3.0.6"
+		"version": "3.0.7"
 	},
 	{
 		"id": 149496,
@@ -16542,10 +16560,10 @@
 		"version": "1.2"
 	},
 	{
-		"id": 1227131,
+		"id": 1235217,
 		"pluginId": 18087,
 		"pluginXmlId": "com.github.victorrentea.slf4jplugin",
-		"version": "1.0.46"
+		"version": "1.0.47"
 	},
 	{
 		"id": 329085,
@@ -17358,10 +17376,10 @@
 		"version": "0.10.1"
 	},
 	{
-		"id": 1223187,
+		"id": 1233405,
 		"pluginId": 18658,
 		"pluginXmlId": "org.mvnsearch.plugins.justPlugin",
-		"version": "0.6.59"
+		"version": "0.6.60"
 	},
 	{
 		"id": 1222018,
@@ -17664,10 +17682,10 @@
 		"version": "0.21.4"
 	},
 	{
-		"id": 1213829,
+		"id": 1234469,
 		"pluginId": 18813,
 		"pluginXmlId": "de.php_perfect.intellij.ddev",
-		"version": "1.2.10+261"
+		"version": "1.3.0+261"
 	},
 	{
 		"id": 165319,
@@ -17934,10 +17952,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1205954,
+		"id": 1234692,
 		"pluginId": 18986,
 		"pluginXmlId": "shop.itbug.FlutterCheckVersionX",
-		"version": "7.3.4"
+		"version": "7.3.5"
 	},
 	{
 		"id": 170021,
@@ -19860,10 +19878,10 @@
 		"version": "2.1.0"
 	},
 	{
-		"id": 1230881,
+		"id": 1233525,
 		"pluginId": 20500,
 		"pluginXmlId": "community.flock.wirespec.lsp.intellij_plugin",
-		"version": "0.24.0"
+		"version": "0.24.1"
 	},
 	{
 		"id": 308626,
@@ -20346,10 +20364,10 @@
 		"version": "1.0.8"
 	},
 	{
-		"id": 1215529,
+		"id": 1234174,
 		"pluginId": 20810,
 		"pluginXmlId": "com.github.iyashpal.intellijgithubthemes",
-		"version": "0.3.5"
+		"version": "0.3.8"
 	},
 	{
 		"id": 769585,
@@ -20544,10 +20562,10 @@
 		"version": "0.9.2"
 	},
 	{
-		"id": 1231256,
+		"id": 1234737,
 		"pluginId": 20962,
 		"pluginXmlId": "com.biron.magolor",
-		"version": "2.28.0"
+		"version": "2.29.1"
 	},
 	{
 		"id": 285227,
@@ -20682,16 +20700,16 @@
 		"version": "0.2.1"
 	},
 	{
-		"id": 1232728,
+		"id": 1234749,
 		"pluginId": 21066,
 		"pluginXmlId": "com.github.nghiatm.robotframeworkplugin",
-		"version": "1.2.10.5"
+		"version": "1.2.10.6"
 	},
 	{
-		"id": 1228208,
+		"id": 1231944,
 		"pluginId": 21068,
 		"pluginXmlId": "com.huawei.codearts.snap",
-		"version": "26.11.300"
+		"version": "26.11.400"
 	},
 	{
 		"id": 298729,
@@ -20742,10 +20760,10 @@
 		"version": "1.6.0.3"
 	},
 	{
-		"id": 1204037,
+		"id": 1233429,
 		"pluginId": 21131,
 		"pluginXmlId": "global.genesis.igenesis",
-		"version": "1.3.2"
+		"version": "1.3.3"
 	},
 	{
 		"id": 857921,
@@ -20910,10 +20928,10 @@
 		"version": "3.4.2"
 	},
 	{
-		"id": 1226096,
+		"id": 1233102,
 		"pluginId": 21289,
 		"pluginXmlId": "app.aicommit.plugin",
-		"version": "3.8.1"
+		"version": "3.8.2"
 	},
 	{
 		"id": 326495,
@@ -21300,10 +21318,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1179928,
+		"id": 1234504,
 		"pluginId": 21619,
 		"pluginXmlId": "org.c3lang.c3intellij",
-		"version": "0.2.11"
+		"version": "0.3.1"
 	},
 	{
 		"id": 673306,
@@ -21708,16 +21726,16 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 409332,
+		"id": 1235136,
 		"pluginId": 22022,
 		"pluginXmlId": "com.github.peppy.ppyjetbrainstheme",
-		"version": "0.0.6"
+		"version": "0.0.7"
 	},
 	{
-		"id": 610060,
+		"id": 1233801,
 		"pluginId": 22024,
 		"pluginXmlId": "com.github.issaloubani.glbviewer",
-		"version": "0.0.7"
+		"version": "1.1.0"
 	},
 	{
 		"id": 640169,
@@ -21882,10 +21900,10 @@
 		"version": "2.1.0"
 	},
 	{
-		"id": 1189490,
+		"id": 1235104,
 		"pluginId": 22143,
 		"pluginXmlId": "com.veracode.integrations.intellij",
-		"version": "1.8.1-RELEASE"
+		"version": "1.8.2-RELEASE"
 	},
 	{
 		"id": 396990,
@@ -21960,10 +21978,10 @@
 		"version": "2026.1.1"
 	},
 	{
-		"id": 1215685,
+		"id": 1233343,
 		"pluginId": 22204,
 		"pluginXmlId": "me.rerere.unocss-intellij",
-		"version": "2.0.10"
+		"version": "2.0.11"
 	},
 	{
 		"id": 1137311,
@@ -22062,10 +22080,10 @@
 		"version": "2026.2.42"
 	},
 	{
-		"id": 1230965,
+		"id": 1234475,
 		"pluginId": 22325,
 		"pluginXmlId": "com.gitlab.plugin",
-		"version": "3.57.0"
+		"version": "3.58.0"
 	},
 	{
 		"id": 369284,
@@ -22110,10 +22128,10 @@
 		"version": "1.6.2"
 	},
 	{
-		"id": 1220837,
+		"id": 1233023,
 		"pluginId": 22370,
 		"pluginXmlId": "ru.rzn.gmyasoedov.gmaven",
-		"version": "262.4"
+		"version": "262.5"
 	},
 	{
 		"id": 370732,
@@ -22296,10 +22314,10 @@
 		"version": "32.0.0-262"
 	},
 	{
-		"id": 375619,
+		"id": 1234593,
 		"pluginId": 22463,
 		"pluginXmlId": "com.qiyun.plugin.MavenHelperPro",
-		"version": "1.0.0"
+		"version": "1.1.1"
 	},
 	{
 		"id": 1213662,
@@ -22938,10 +22956,10 @@
 		"version": "3.0.17"
 	},
 	{
-		"id": 762627,
+		"id": 1234522,
 		"pluginId": 23052,
 		"pluginXmlId": "com.netreq.fix.plugin",
-		"version": "1.0.2"
+		"version": "1.0.4"
 	},
 	{
 		"id": 909906,
@@ -22968,10 +22986,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1209273,
+		"id": 1233492,
 		"pluginId": 23065,
 		"pluginXmlId": "dev.slint.ideaplugin",
-		"version": "1.7.4"
+		"version": "1.8.0"
 	},
 	{
 		"id": 629101,
@@ -23046,10 +23064,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1226538,
+		"id": 1233694,
 		"pluginId": 23115,
 		"pluginXmlId": "org.sequencediagram.ideplugin",
-		"version": "100.3.0-9.19.0"
+		"version": "100.4.0-9.20.0"
 	},
 	{
 		"id": 559756,
@@ -23202,10 +23220,10 @@
 		"version": "1.3"
 	},
 	{
-		"id": 1230495,
+		"id": 1233534,
 		"pluginId": 23257,
 		"pluginXmlId": "com.redhat.devtools.lsp4ij",
-		"version": "0.30.2"
+		"version": "0.30.3"
 	},
 	{
 		"id": 624614,
@@ -23532,10 +23550,10 @@
 		"version": "2026.11.11"
 	},
 	{
-		"id": 1230842,
+		"id": 1234738,
 		"pluginId": 23556,
 		"pluginXmlId": "com.ilscipio.magnolia-integration",
-		"version": "2026.2.13"
+		"version": "2026.2.15"
 	},
 	{
 		"id": 607329,
@@ -24060,10 +24078,10 @@
 		"version": "1.0"
 	},
 	{
-		"id": 1223746,
+		"id": 1234420,
 		"pluginId": 23927,
 		"pluginXmlId": "lermitage.ij.extraidetweaks",
-		"version": "2026.1.18"
+		"version": "2026.1.19"
 	},
 	{
 		"id": 873642,
@@ -24552,10 +24570,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1228033,
+		"id": 1234785,
 		"pluginId": 24326,
 		"pluginXmlId": "com.marscode",
-		"version": "1.7.0.9"
+		"version": "1.7.0.10"
 	},
 	{
 		"id": 531146,
@@ -24622,6 +24640,12 @@
 		"pluginId": 24359,
 		"pluginXmlId": "com.intellij.bigdatatools.databricks",
 		"version": "262.8665.337"
+	},
+	{
+		"id": 1234733,
+		"pluginId": 24360,
+		"pluginXmlId": "com.androidbolts.fluttergenerator.FCCG",
+		"version": "1.0.7"
 	},
 	{
 		"id": 547764,
@@ -24924,10 +24948,10 @@
 		"version": "0.2.2"
 	},
 	{
-		"id": 1192871,
+		"id": 1233496,
 		"pluginId": 24550,
 		"pluginXmlId": "io.arrow-kt.arrow-intellij",
-		"version": "0.3.6"
+		"version": "0.4.0"
 	},
 	{
 		"id": 724942,
@@ -24948,10 +24972,10 @@
 		"version": "0.7.6"
 	},
 	{
-		"id": 1223745,
+		"id": 1234418,
 		"pluginId": 24559,
 		"pluginXmlId": "lermitage.ij.all.pack",
-		"version": "2026.1.19"
+		"version": "2026.1.20"
 	},
 	{
 		"id": 599895,
@@ -25338,10 +25362,10 @@
 		"version": "0.1"
 	},
 	{
-		"id": 1228713,
+		"id": 1235120,
 		"pluginId": 24829,
 		"pluginXmlId": "com.yonyou.iuap.yms",
-		"version": "2.5.27"
+		"version": "2.5.29"
 	},
 	{
 		"id": 1196372,
@@ -25656,10 +25680,10 @@
 		"version": "1.0.10"
 	},
 	{
-		"id": 898607,
+		"id": 1234746,
 		"pluginId": 25104,
 		"pluginXmlId": "lean4ij",
-		"version": "0.2.8"
+		"version": "0.2.9"
 	},
 	{
 		"id": 1031417,
@@ -25884,6 +25908,12 @@
 		"version": "1.1.1"
 	},
 	{
+		"id": 1189907,
+		"pluginId": 25280,
+		"pluginXmlId": "com.xiaolvpuzi.tool.smartinputpro",
+		"version": "2.4.5"
+	},
+	{
 		"id": 1223206,
 		"pluginId": 25282,
 		"pluginXmlId": "com.nextcodegen.chatgptintellij",
@@ -25968,10 +25998,10 @@
 		"version": "1.5"
 	},
 	{
-		"id": 1161284,
+		"id": 1234511,
 		"pluginId": 25328,
 		"pluginXmlId": "com.mdrsolutions.thymeleaf.thymeleaf-support",
-		"version": "1.2.2"
+		"version": "1.4.0"
 	},
 	{
 		"id": 816498,
@@ -26088,10 +26118,10 @@
 		"version": "0.1.3"
 	},
 	{
-		"id": 1229053,
+		"id": 1234480,
 		"pluginId": 25435,
 		"pluginXmlId": "jetbrains-plugin-fss",
-		"version": "0.1.0"
+		"version": "0.2.0"
 	},
 	{
 		"id": 1117300,
@@ -26226,10 +26256,10 @@
 		"version": "0.2.2"
 	},
 	{
-		"id": 1223119,
+		"id": 1234576,
 		"pluginId": 25555,
 		"pluginXmlId": "com.github.xiaolyuh.mrtf-git-flow-tools",
-		"version": "2.4.9"
+		"version": "2.5.0"
 	},
 	{
 		"id": 1223147,
@@ -26874,16 +26904,16 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1231700,
+		"id": 1234853,
 		"pluginId": 25943,
 		"pluginXmlId": "com.github.efeegbevwie.bitbucketcreatepr",
-		"version": "2026.5.0"
+		"version": "2026.5.1"
 	},
 	{
-		"id": 1167400,
+		"id": 1234881,
 		"pluginId": 25945,
 		"pluginXmlId": "ai.qwiet.jetbrains",
-		"version": "1.5.0.601-262"
+		"version": "1.6.0.643-262"
 	},
 	{
 		"id": 657410,
@@ -27180,10 +27210,10 @@
 		"version": "2026.1.0"
 	},
 	{
-		"id": 1031058,
+		"id": 1233133,
 		"pluginId": 26124,
 		"pluginXmlId": "com.github.efeegbevwie.jsonsmith",
-		"version": "1.5.0"
+		"version": "1.5.2"
 	},
 	{
 		"id": 654529,
@@ -27342,10 +27372,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1197891,
+		"id": 1234351,
 		"pluginId": 26204,
 		"pluginXmlId": "com.github.zero9178.mlirods",
-		"version": "0.17.0"
+		"version": "0.18.0"
 	},
 	{
 		"id": 871930,
@@ -27552,6 +27582,12 @@
 		"version": "1.3.1"
 	},
 	{
+		"id": 1233403,
+		"pluginId": 26333,
+		"pluginXmlId": "com.github.nfzsh.intellijrancherplugin",
+		"version": "1.2.3"
+	},
+	{
 		"id": 880074,
 		"pluginId": 26338,
 		"pluginXmlId": "eva-theme",
@@ -27564,10 +27600,10 @@
 		"version": "2026.1.0"
 	},
 	{
-		"id": 1221961,
+		"id": 1234570,
 		"pluginId": 26352,
 		"pluginXmlId": "org.javamaster.HttpRequest",
-		"version": "8.5.3"
+		"version": "8.5.5"
 	},
 	{
 		"id": 671691,
@@ -27630,10 +27666,10 @@
 		"version": "1.12.3-252"
 	},
 	{
-		"id": 1223747,
+		"id": 1234421,
 		"pluginId": 26404,
 		"pluginXmlId": "lermitage.extratci.lifetime",
-		"version": "2026.1.17"
+		"version": "2026.1.18"
 	},
 	{
 		"id": 1127382,
@@ -27774,10 +27810,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1216290,
+		"id": 1234906,
 		"pluginId": 26480,
 		"pluginXmlId": "com.github.mr3zee.kotlinPlugins",
-		"version": "0.5.0-262"
+		"version": "0.6.0-262"
 	},
 	{
 		"id": 1154515,
@@ -28188,16 +28224,16 @@
 		"version": "2025.1.2.5"
 	},
 	{
-		"id": 1230830,
+		"id": 1234728,
 		"pluginId": 26761,
 		"pluginXmlId": "io.github.timetrackerx",
-		"version": "2026.1.4"
+		"version": "2026.1.5"
 	},
 	{
-		"id": 1232279,
+		"id": 1233483,
 		"pluginId": 26765,
 		"pluginXmlId": "com.markbakos.todo",
-		"version": "1.17.66"
+		"version": "1.17.67"
 	},
 	{
 		"id": 1231679,
@@ -28686,10 +28722,10 @@
 		"version": "0.0.45"
 	},
 	{
-		"id": 1232126,
+		"id": 1234543,
 		"pluginId": 27062,
 		"pluginXmlId": "com.weimuu.demo",
-		"version": "9.25.1"
+		"version": "9.26.0"
 	},
 	{
 		"id": 715253,
@@ -29676,10 +29712,10 @@
 		"version": "2.2"
 	},
 	{
-		"id": 1231652,
+		"id": 1234773,
 		"pluginId": 27616,
 		"pluginXmlId": "org.jetbrains.kotlin.compiler.devkit",
-		"version": "1.0.159"
+		"version": "1.0.160"
 	},
 	{
 		"id": 1153317,
@@ -29716,18 +29752,6 @@
 		"pluginId": 27625,
 		"pluginXmlId": "HbuilderXSoftGreenTheme",
 		"version": "2.0.7"
-	},
-	{
-		"id": 1217891,
-		"pluginId": 27627,
-		"pluginXmlId": "com.github.jokerpper.intellij-maven-project-version-plugin.maven-search",
-		"version": "2.10.3-1111"
-	},
-	{
-		"id": 1217893,
-		"pluginId": 27628,
-		"pluginXmlId": "com.github.jokerpper.intellij-maven-project-version-plugin.maven-update",
-		"version": "2.10.3-1111"
 	},
 	{
 		"id": 778724,
@@ -30018,10 +30042,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1223749,
+		"id": 1234423,
 		"pluginId": 27808,
 		"pluginXmlId": "lermitage.ij.extraidetweaks.lifetime",
-		"version": "2026.1.18"
+		"version": "2026.1.19"
 	},
 	{
 		"id": 786096,
@@ -30234,10 +30258,10 @@
 		"version": "262.8665.176"
 	},
 	{
-		"id": 1228743,
+		"id": 1232926,
 		"pluginId": 27910,
 		"pluginXmlId": "com.github.israelkli.intellijplugincopyfilewithproblems",
-		"version": "1.2.11"
+		"version": "1.2.12"
 	},
 	{
 		"id": 1104614,
@@ -30318,10 +30342,10 @@
 		"version": "0.25.0"
 	},
 	{
-		"id": 1228979,
+		"id": 1233404,
 		"pluginId": 27949,
 		"pluginXmlId": "kr.jaehoyi.gdshader",
-		"version": "1.3.0"
+		"version": "1.3.1"
 	},
 	{
 		"id": 922968,
@@ -31152,10 +31176,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231359,
+		"id": 1234885,
 		"pluginId": 28289,
 		"pluginXmlId": "dev.eca.eca-intellij",
-		"version": "0.37.0"
+		"version": "0.37.1"
 	},
 	{
 		"id": 998920,
@@ -31536,10 +31560,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1229385,
+		"id": 1234814,
 		"pluginId": 28442,
 		"pluginXmlId": "4dev",
-		"version": "4.33.0"
+		"version": "4.41.0"
 	},
 	{
 		"id": 1161282,
@@ -31906,6 +31930,12 @@
 		"pluginId": 28575,
 		"pluginXmlId": "com.majera.jira",
 		"version": "2026.3.3.262"
+	},
+	{
+		"id": 1233490,
+		"pluginId": 28576,
+		"pluginXmlId": "io.github.jingu.idea-qiq-plugin",
+		"version": "1.0.1"
 	},
 	{
 		"id": 1156334,
@@ -32406,10 +32436,10 @@
 		"version": "2026.1.20"
 	},
 	{
-		"id": 964896,
+		"id": 1231811,
 		"pluginId": 28745,
 		"pluginXmlId": "com.aivory",
-		"version": "2026.2.2"
+		"version": "2026.2.3"
 	},
 	{
 		"id": 945101,
@@ -32694,10 +32724,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1127365,
+		"id": 1234985,
 		"pluginId": 28835,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin",
-		"version": "2026.2.1001"
+		"version": "2026.3.1002"
 	},
 	{
 		"id": 907235,
@@ -32850,10 +32880,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1230883,
+		"id": 1233539,
 		"pluginId": 28896,
 		"pluginXmlId": "com.github.infcode.extension",
-		"version": "2.10.0"
+		"version": "2.10.1"
 	},
 	{
 		"id": 1042736,
@@ -32926,6 +32956,12 @@
 		"pluginId": 28913,
 		"pluginXmlId": "dev.agb.nasmplugin",
 		"version": "1.1.0"
+	},
+	{
+		"id": 1102492,
+		"pluginId": 28914,
+		"pluginXmlId": "com.jetbrains.clion.plugins.packageManager",
+		"version": "262.8665.176"
 	},
 	{
 		"id": 990882,
@@ -33354,10 +33390,10 @@
 		"version": "2026.9.1"
 	},
 	{
-		"id": 1228783,
+		"id": 1234178,
 		"pluginId": 29053,
 		"pluginXmlId": "com.gitlab.codelydev.codelyintellijextension",
-		"version": "4.9.0"
+		"version": "5.0.0"
 	},
 	{
 		"id": 898094,
@@ -33372,10 +33408,10 @@
 		"version": "0.26.1"
 	},
 	{
-		"id": 1176357,
+		"id": 1233104,
 		"pluginId": 29057,
 		"pluginXmlId": "dev.gdw.Shutdown-Tasks",
-		"version": "1.0.1"
+		"version": "1.1.0"
 	},
 	{
 		"id": 899728,
@@ -33414,10 +33450,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1229708,
+		"id": 1233054,
 		"pluginId": 29075,
 		"pluginXmlId": "com.gitlab.msciachero.sciak-flow-gitlab-plugin",
-		"version": "18.5.0"
+		"version": "18.6.0"
 	},
 	{
 		"id": 900406,
@@ -33426,10 +33462,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1224254,
+		"id": 1235149,
 		"pluginId": 29078,
 		"pluginXmlId": "io.pandev.metrics-plugin",
-		"version": "9.2.12"
+		"version": "9.2.14"
 	},
 	{
 		"id": 1193944,
@@ -33468,10 +33504,10 @@
 		"version": "2.0.1"
 	},
 	{
-		"id": 1231160,
+		"id": 1233416,
 		"pluginId": 29096,
 		"pluginXmlId": "com.kylewu.gitlabpipeline",
-		"version": "2026.3.6"
+		"version": "2026.3.7"
 	},
 	{
 		"id": 922260,
@@ -33630,10 +33666,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1130602,
+		"id": 1234975,
 		"pluginId": 29152,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin.common.ai",
-		"version": "2026.2.1003"
+		"version": "2026.3.1002"
 	},
 	{
 		"id": 1066444,
@@ -33642,22 +33678,22 @@
 		"version": "2026.06.06"
 	},
 	{
-		"id": 1130774,
+		"id": 1234986,
 		"pluginId": 29154,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin.changelog",
-		"version": "2026.2.1003"
+		"version": "2026.3.1002"
 	},
 	{
-		"id": 1125950,
+		"id": 1234987,
 		"pluginId": 29155,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin.workflow",
-		"version": "2026.2.1000"
+		"version": "2026.3.1002"
 	},
 	{
-		"id": 1125951,
+		"id": 1234988,
 		"pluginId": 29156,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin.nacos",
-		"version": "2026.2.1000"
+		"version": "2026.3.1002"
 	},
 	{
 		"id": 901606,
@@ -33708,10 +33744,10 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1231176,
+		"id": 1234892,
 		"pluginId": 29174,
 		"pluginXmlId": "com.github.hechtcarmel.jetbrainsindexmcpplugin",
-		"version": "5.20.10"
+		"version": "5.20.12"
 	},
 	{
 		"id": 903721,
@@ -33798,10 +33834,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231207,
+		"id": 1231840,
 		"pluginId": 29206,
 		"pluginXmlId": "com.ilscipio.aivory.architect",
-		"version": "2026.1.13"
+		"version": "2026.1.15"
 	},
 	{
 		"id": 904395,
@@ -33828,10 +33864,10 @@
 		"version": "1.3.5"
 	},
 	{
-		"id": 1231193,
+		"id": 1234137,
 		"pluginId": 29217,
 		"pluginXmlId": "com.tencent.qcov",
-		"version": "2.0.0"
+		"version": "2.0.1"
 	},
 	{
 		"id": 1188317,
@@ -34086,10 +34122,10 @@
 		"version": "16.0.0"
 	},
 	{
-		"id": 1160166,
+		"id": 1234048,
 		"pluginId": 29308,
 		"pluginXmlId": "io.androidpoet.composeguard",
-		"version": "1.3.0"
+		"version": "1.4.0"
 	},
 	{
 		"id": 949224,
@@ -34176,10 +34212,10 @@
 		"version": "2026.3.1"
 	},
 	{
-		"id": 1228919,
+		"id": 1231649,
 		"pluginId": 29342,
 		"pluginXmlId": "com.github.idea-claude-code-gui",
-		"version": "0.6.7"
+		"version": "0.6.8"
 	},
 	{
 		"id": 1182248,
@@ -34212,10 +34248,10 @@
 		"version": "0.2.3"
 	},
 	{
-		"id": 1231923,
+		"id": 1234591,
 		"pluginId": 29356,
 		"pluginXmlId": "com.flexible.julia",
-		"version": "2026.9.83"
+		"version": "2026.9.86"
 	},
 	{
 		"id": 1185845,
@@ -35664,10 +35700,10 @@
 		"version": "0.0.7"
 	},
 	{
-		"id": 1068256,
+		"id": 1234935,
 		"pluginId": 29850,
 		"pluginXmlId": "io.github.softreigns.consolelogprettify",
-		"version": "0.7.0.4"
+		"version": "0.7.0.5"
 	},
 	{
 		"id": 1009688,
@@ -35700,10 +35736,10 @@
 		"version": "0.0.4"
 	},
 	{
-		"id": 1221162,
+		"id": 1233918,
 		"pluginId": 29870,
 		"pluginXmlId": "dev.tachilabs.mermaidstudio",
-		"version": "2026.4.8"
+		"version": "2026.4.9"
 	},
 	{
 		"id": 938968,
@@ -35802,10 +35838,10 @@
 		"version": "1.3.1"
 	},
 	{
-		"id": 1231024,
+		"id": 1234847,
 		"pluginId": 29896,
 		"pluginXmlId": "com.github.chbndrhnns.betterpy",
-		"version": "2026.12.0+262"
+		"version": "2026.12.2+262"
 	},
 	{
 		"id": 941922,
@@ -35916,10 +35952,10 @@
 		"version": "1.1-SNAPSHOT"
 	},
 	{
-		"id": 1213745,
+		"id": 1234658,
 		"pluginId": 29930,
 		"pluginXmlId": "ski.chrzanow.foldableprojectviewfix",
-		"version": "1.3.2"
+		"version": "1.3.3"
 	},
 	{
 		"id": 1119045,
@@ -36066,10 +36102,10 @@
 		"version": "1.2.6"
 	},
 	{
-		"id": 1204699,
+		"id": 1232932,
 		"pluginId": 29979,
 		"pluginXmlId": "dev.jetplugins.rstpro",
-		"version": "2026.2.5"
+		"version": "2026.2.7"
 	},
 	{
 		"id": 1119191,
@@ -36090,10 +36126,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1125946,
+		"id": 1234989,
 		"pluginId": 29989,
 		"pluginXmlId": "dev.dong4j.zeka.stack.idea.plugin.terminal",
-		"version": "2026.2.1000"
+		"version": "2026.3.1002"
 	},
 	{
 		"id": 1198149,
@@ -36378,10 +36414,10 @@
 		"version": "1.5.2"
 	},
 	{
-		"id": 1184658,
+		"id": 1234392,
 		"pluginId": 30081,
 		"pluginXmlId": "com.mira.jmsworker",
-		"version": "1.6.1"
+		"version": "1.6.2"
 	},
 	{
 		"id": 950615,
@@ -36396,16 +36432,16 @@
 		"version": "1.2.0"
 	},
 	{
-		"id": 1229338,
+		"id": 1235152,
 		"pluginId": 30086,
 		"pluginXmlId": "ox.security.plugin",
-		"version": "0.59"
+		"version": "0.60"
 	},
 	{
-		"id": 1232904,
+		"id": 1234547,
 		"pluginId": 30087,
 		"pluginXmlId": "io.agnix.jetbrains",
-		"version": "0.64.0"
+		"version": "0.66.0"
 	},
 	{
 		"id": 988102,
@@ -36480,10 +36516,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1166472,
+		"id": 1233236,
 		"pluginId": 30104,
 		"pluginXmlId": "com.ktlwap.ldap-explorer",
-		"version": "1.2.2"
+		"version": "1.3.0"
 	},
 	{
 		"id": 998296,
@@ -36612,10 +36648,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1073984,
+		"id": 1234891,
 		"pluginId": 30136,
 		"pluginXmlId": "com.quocnguyen.smartbuildview",
-		"version": "1.1.3"
+		"version": "1.3.0"
 	},
 	{
 		"id": 1017049,
@@ -37086,16 +37122,16 @@
 		"version": "1.0.4"
 	},
 	{
-		"id": 1228502,
+		"id": 1233669,
 		"pluginId": 30288,
 		"pluginXmlId": "com.csaszi.cipher-decryptor",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
-		"id": 1232667,
+		"id": 1233078,
 		"pluginId": 30290,
 		"pluginXmlId": "com.astroproPlugin",
-		"version": "2026.1.9"
+		"version": "2026.1.11"
 	},
 	{
 		"id": 1209304,
@@ -37176,10 +37212,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1231917,
+		"id": 1233060,
 		"pluginId": 30313,
 		"pluginXmlId": "com.github.yhk1038.claude-code-gui",
-		"version": "0.39.3"
+		"version": "0.39.4"
 	},
 	{
 		"id": 981425,
@@ -37542,10 +37578,10 @@
 		"version": "1.0.14"
 	},
 	{
-		"id": 1231855,
+		"id": 1233368,
 		"pluginId": 30415,
 		"pluginXmlId": "com.github.catatafishen.ideagentforcopilot",
-		"version": "2.13.4"
+		"version": "2.15.1"
 	},
 	{
 		"id": 971436,
@@ -37716,10 +37752,10 @@
 		"version": "2.2"
 	},
 	{
-		"id": 1075735,
+		"id": 1234004,
 		"pluginId": 30463,
 		"pluginXmlId": "com.terminalai.plugin",
-		"version": "0.0.4"
+		"version": "0.0.8"
 	},
 	{
 		"id": 975641,
@@ -37872,10 +37908,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1224207,
+		"id": 1234769,
 		"pluginId": 30496,
 		"pluginXmlId": "com.caro.nbascore",
-		"version": "7.2.0"
+		"version": "7.5.0"
 	},
 	{
 		"id": 1139484,
@@ -38112,10 +38148,10 @@
 		"version": "1.8.1"
 	},
 	{
-		"id": 1210490,
+		"id": 1233661,
 		"pluginId": 30576,
 		"pluginXmlId": "in.kkkev.jj-idea",
-		"version": "0.9.4"
+		"version": "0.9.5"
 	},
 	{
 		"id": 982734,
@@ -38166,10 +38202,10 @@
 		"version": "0.1.5"
 	},
 	{
-		"id": 1035622,
+		"id": 1233272,
 		"pluginId": 30590,
 		"pluginXmlId": "com.dearlordylord.quint.idea",
-		"version": "0.5.8"
+		"version": "0.6.0"
 	},
 	{
 		"id": 983778,
@@ -38484,10 +38520,10 @@
 		"version": "1.1.1"
 	},
 	{
-		"id": 1232699,
+		"id": 1234425,
 		"pluginId": 30690,
 		"pluginXmlId": "de.moritzf.openai-usage-quota",
-		"version": "1.28.3"
+		"version": "1.29.0"
 	},
 	{
 		"id": 1005333,
@@ -38622,10 +38658,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1232829,
+		"id": 1234900,
 		"pluginId": 30727,
 		"pluginXmlId": "com.architect.certviewer",
-		"version": "1.4.0"
+		"version": "1.8.4"
 	},
 	{
 		"id": 988730,
@@ -38802,10 +38838,10 @@
 		"version": "2026.1.19"
 	},
 	{
-		"id": 1228206,
+		"id": 1234568,
 		"pluginId": 30799,
 		"pluginXmlId": "dev.jetplugins.cloudflare",
-		"version": "2026.2.9"
+		"version": "2026.2.11"
 	},
 	{
 		"id": 990277,
@@ -39030,10 +39066,10 @@
 		"version": "1.5.1"
 	},
 	{
-		"id": 1232889,
+		"id": 1234913,
 		"pluginId": 30863,
 		"pluginXmlId": "io.github.jhspetersson.turtlecommander",
-		"version": "0.7.133"
+		"version": "0.7.136"
 	},
 	{
 		"id": 993368,
@@ -39120,10 +39156,10 @@
 		"version": "3.1.24"
 	},
 	{
-		"id": 1221159,
+		"id": 1233915,
 		"pluginId": 30883,
 		"pluginXmlId": "dev.tachilabs.mermaidstudio.core",
-		"version": "2026.4.8"
+		"version": "2026.4.9"
 	},
 	{
 		"id": 1141213,
@@ -39474,12 +39510,6 @@
 		"version": "0.7.30"
 	},
 	{
-		"id": 1181337,
-		"pluginId": 30982,
-		"pluginXmlId": "com.github.benjamin_thomas.intellij_rescript",
-		"version": "0.8.0"
-	},
-	{
 		"id": 1228654,
 		"pluginId": 30983,
 		"pluginXmlId": "dev.gopherglide.gg-plugin",
@@ -39528,16 +39558,16 @@
 		"version": "2026.06.28"
 	},
 	{
-		"id": 1223748,
+		"id": 1234422,
 		"pluginId": 31004,
 		"pluginXmlId": "lermitage.ij.all.pack.lifetime",
-		"version": "2026.1.19"
+		"version": "2026.1.20"
 	},
 	{
-		"id": 1223750,
+		"id": 1234424,
 		"pluginId": 31005,
 		"pluginXmlId": "lermitage.ij.extra.icons.lifetime",
-		"version": "2026.1.17"
+		"version": "2026.1.18"
 	},
 	{
 		"id": 1004043,
@@ -39582,10 +39612,10 @@
 		"version": "0.7.2"
 	},
 	{
-		"id": 1007943,
+		"id": 1234669,
 		"pluginId": 31018,
 		"pluginXmlId": "dev.robdoes.kmpresources",
-		"version": "1.1.1"
+		"version": "2.1.0"
 	},
 	{
 		"id": 1003231,
@@ -39732,10 +39762,10 @@
 		"version": "2.3.0"
 	},
 	{
-		"id": 1229158,
+		"id": 1234736,
 		"pluginId": 31065,
 		"pluginXmlId": "io.politepixels.piko",
-		"version": "0.0.0-alpha.47"
+		"version": "0.0.0-alpha.52"
 	},
 	{
 		"id": 1079515,
@@ -39804,10 +39834,10 @@
 		"version": "0.0.1"
 	},
 	{
-		"id": 1212358,
+		"id": 1233906,
 		"pluginId": 31081,
 		"pluginXmlId": "edu.byu.cs.courseops.code-recorder",
-		"version": "2026-11-04.1"
+		"version": "2026-11-30.1"
 	},
 	{
 		"id": 1133348,
@@ -39858,16 +39888,34 @@
 		"version": "1.0.5"
 	},
 	{
-		"id": 1192999,
+		"id": 1233501,
 		"pluginId": 31099,
 		"pluginXmlId": "dev.kensa.plugin.intellij-plugin",
-		"version": "1.0.0"
+		"version": "1.0.1"
 	},
 	{
-		"id": 1230423,
+		"id": 1234444,
+		"pluginId": 31100,
+		"pluginXmlId": "com.acedatacloud.mcp.kling",
+		"version": "2026.12.8.4"
+	},
+	{
+		"id": 1233182,
 		"pluginId": 31101,
 		"pluginXmlId": "com.acedatacloud.mcp.hailuo",
-		"version": "2026.11.30.4"
+		"version": "2026.12.6.2"
+	},
+	{
+		"id": 1233177,
+		"pluginId": 31102,
+		"pluginXmlId": "com.acedatacloud.mcp.producer",
+		"version": "2026.12.6.2"
+	},
+	{
+		"id": 1233137,
+		"pluginId": 31103,
+		"pluginXmlId": "com.acedatacloud.mcp.wan",
+		"version": "2026.12.7.0"
 	},
 	{
 		"id": 1009435,
@@ -39894,10 +39942,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1118368,
+		"id": 1233434,
 		"pluginId": 31109,
 		"pluginXmlId": "com.sigmap.plugin",
-		"version": "4.3.1"
+		"version": "4.3.2"
 	},
 	{
 		"id": 1229691,
@@ -39918,10 +39966,10 @@
 		"version": "0.11.1"
 	},
 	{
-		"id": 1213353,
+		"id": 1233097,
 		"pluginId": 31117,
 		"pluginXmlId": "org.sajith.agentcli.plugin",
-		"version": "1.2.1"
+		"version": "1.3.0"
 	},
 	{
 		"id": 1009764,
@@ -39972,10 +40020,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1038466,
+		"id": 1234587,
 		"pluginId": 31130,
 		"pluginXmlId": "io.github.dbudyak.yamlviewer",
-		"version": "0.1.2"
+		"version": "0.2.0"
 	},
 	{
 		"id": 1230400,
@@ -40170,10 +40218,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1014330,
+		"id": 1233200,
 		"pluginId": 31181,
 		"pluginXmlId": "dev.karpfen.mcl",
-		"version": "0.1.0"
+		"version": "0.4.17"
 	},
 	{
 		"id": 1019606,
@@ -40296,10 +40344,10 @@
 		"version": "1.4.1"
 	},
 	{
-		"id": 1189967,
+		"id": 1232989,
 		"pluginId": 31221,
 		"pluginXmlId": "com.daidi.gitai",
-		"version": "1.4.2"
+		"version": "1.4.3"
 	},
 	{
 		"id": 1221523,
@@ -40428,10 +40476,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1229374,
+		"id": 1233258,
 		"pluginId": 31256,
 		"pluginXmlId": "org.gala.lang",
-		"version": "0.104.0"
+		"version": "0.106.0"
 	},
 	{
 		"id": 1204866,
@@ -40620,10 +40668,10 @@
 		"version": "1.2.0"
 	},
 	{
-		"id": 1232672,
+		"id": 1233549,
 		"pluginId": 31306,
 		"pluginXmlId": "com.angularassistant",
-		"version": "2.3.0"
+		"version": "2.3.1"
 	},
 	{
 		"id": 1056457,
@@ -40776,10 +40824,10 @@
 		"version": "0.4.1"
 	},
 	{
-		"id": 1178024,
+		"id": 1233188,
 		"pluginId": 31352,
 		"pluginXmlId": "io.github.sufarook.gh-account-switcher",
-		"version": "1.3.1"
+		"version": "1.4.0"
 	},
 	{
 		"id": 1213729,
@@ -40968,10 +41016,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1224775,
+		"id": 1234431,
 		"pluginId": 31407,
 		"pluginXmlId": "dev.mixinmcp",
-		"version": "1.7.0"
+		"version": "1.7.1"
 	},
 	{
 		"id": 1030431,
@@ -41004,10 +41052,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1221315,
+		"id": 1234684,
 		"pluginId": 31414,
 		"pluginXmlId": "com.huskerdev.native-kt",
-		"version": "4.0.8"
+		"version": "4.0.9"
 	},
 	{
 		"id": 1164895,
@@ -41232,10 +41280,10 @@
 		"version": "0.2.40"
 	},
 	{
-		"id": 1232193,
+		"id": 1234787,
 		"pluginId": 31481,
 		"pluginXmlId": "ai.unifiedprocess.tools.ij",
-		"version": "0.15.2"
+		"version": "0.15.3"
 	},
 	{
 		"id": 1034307,
@@ -41334,10 +41382,10 @@
 		"version": "1.4.0"
 	},
 	{
-		"id": 1223592,
+		"id": 1233223,
 		"pluginId": 31508,
 		"pluginXmlId": "agentdock",
-		"version": "1.16.0"
+		"version": "1.17.0"
 	},
 	{
 		"id": 1044294,
@@ -41568,10 +41616,10 @@
 		"version": "0.6.0"
 	},
 	{
-		"id": 1232777,
+		"id": 1233283,
 		"pluginId": 31581,
 		"pluginXmlId": "com.tradeskillmaster.wowlua-ls",
-		"version": "0.40.2"
+		"version": "0.40.3"
 	},
 	{
 		"id": 1048907,
@@ -41784,10 +41832,10 @@
 		"version": "0.2.4"
 	},
 	{
-		"id": 1170194,
+		"id": 1234375,
 		"pluginId": 31637,
 		"pluginXmlId": "com.forketyfork.walkthrough",
-		"version": "0.8.1"
+		"version": "0.8.2"
 	},
 	{
 		"id": 1079998,
@@ -41898,10 +41946,10 @@
 		"version": "1.2.1"
 	},
 	{
-		"id": 1231721,
+		"id": 1234720,
 		"pluginId": 31663,
 		"pluginXmlId": "com.dbthelper",
-		"version": "0.2.11"
+		"version": "0.2.12"
 	},
 	{
 		"id": 1044345,
@@ -42558,10 +42606,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1072167,
+		"id": 1235126,
 		"pluginId": 31839,
 		"pluginXmlId": "com.composeinspector.compose-inspector",
-		"version": "1.1.0"
+		"version": "1.1.1"
 	},
 	{
 		"id": 1136587,
@@ -42720,10 +42768,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1230795,
+		"id": 1234841,
 		"pluginId": 31889,
 		"pluginXmlId": "com.browserstack.testcompanion",
-		"version": "1.14.20"
+		"version": "1.15.3"
 	},
 	{
 		"id": 1187033,
@@ -43314,10 +43362,10 @@
 		"version": "2.7.6"
 	},
 	{
-		"id": 1069871,
+		"id": 1234965,
 		"pluginId": 32047,
 		"pluginXmlId": "dev.lid",
-		"version": "0.3.0"
+		"version": "0.4.0"
 	},
 	{
 		"id": 1229704,
@@ -43374,10 +43422,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1229739,
+		"id": 1233926,
 		"pluginId": 32059,
 		"pluginXmlId": "dev.cachly.brain",
-		"version": "0.9.18"
+		"version": "0.10.2"
 	},
 	{
 		"id": 1064827,
@@ -43932,10 +43980,10 @@
 		"version": "2.0.2"
 	},
 	{
-		"id": 1232700,
+		"id": 1234995,
 		"pluginId": 32208,
 		"pluginXmlId": "com.chainlesschain.ide",
-		"version": "0.4.223"
+		"version": "0.4.233"
 	},
 	{
 		"id": 1201297,
@@ -44304,10 +44352,10 @@
 		"version": "1.2.0"
 	},
 	{
-		"id": 1228169,
+		"id": 1234467,
 		"pluginId": 32301,
 		"pluginXmlId": "com.sxnnyside.animoria",
-		"version": "2.4.0"
+		"version": "2.4.1"
 	},
 	{
 		"id": 1078606,
@@ -44622,10 +44670,10 @@
 		"version": "1.2.2"
 	},
 	{
-		"id": 1232868,
+		"id": 1233356,
 		"pluginId": 32388,
 		"pluginXmlId": "com.guillemsrr.vgscript",
-		"version": "0.4.14"
+		"version": "0.4.15"
 	},
 	{
 		"id": 1083768,
@@ -44664,10 +44712,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1229726,
+		"id": 1234430,
 		"pluginId": 32396,
 		"pluginXmlId": "com.guttenbergovitz.theme.ui",
-		"version": "1.4.0"
+		"version": "1.6.2"
 	},
 	{
 		"id": 1230918,
@@ -45030,10 +45078,10 @@
 		"version": "2026.1.1"
 	},
 	{
-		"id": 1229559,
+		"id": 1234960,
 		"pluginId": 32492,
 		"pluginXmlId": "com.sigil.plugin",
-		"version": "2.2.89"
+		"version": "2.2.91"
 	},
 	{
 		"id": 1090676,
@@ -45222,6 +45270,12 @@
 		"version": "1.3"
 	},
 	{
+		"id": 1234437,
+		"pluginId": 32534,
+		"pluginXmlId": "com.acedatacloud.mcp.grok",
+		"version": "2026.12.8.4"
+	},
+	{
 		"id": 1111251,
 		"pluginId": 32535,
 		"pluginXmlId": "com.github.copypathforagent",
@@ -45268,12 +45322,6 @@
 		"pluginId": 32546,
 		"pluginXmlId": "com.perfcompanion.composeperfcompanion",
 		"version": "1.0.0"
-	},
-	{
-		"id": 1110003,
-		"pluginId": 32547,
-		"pluginXmlId": "com.httpclientcompanion",
-		"version": "1.0.0-262"
 	},
 	{
 		"id": 1091043,
@@ -45366,10 +45414,10 @@
 		"version": "2026.0.0"
 	},
 	{
-		"id": 1223176,
+		"id": 1234277,
 		"pluginId": 32572,
 		"pluginXmlId": "com.harmonybot.ide.deveco",
-		"version": "0.2.4"
+		"version": "0.2.5"
 	},
 	{
 		"id": 1095520,
@@ -45540,6 +45588,24 @@
 		"version": "0.0.4"
 	},
 	{
+		"id": 1233187,
+		"pluginId": 32618,
+		"pluginXmlId": "com.acedatacloud.mcp.acedatacloud",
+		"version": "2026.12.6.6"
+	},
+	{
+		"id": 1233138,
+		"pluginId": 32619,
+		"pluginXmlId": "com.acedatacloud.mcp.fish",
+		"version": "2026.12.7.0"
+	},
+	{
+		"id": 1234446,
+		"pluginId": 32620,
+		"pluginXmlId": "com.acedatacloud.mcp.face",
+		"version": "2026.12.8.1"
+	},
+	{
 		"id": 1227039,
 		"pluginId": 32622,
 		"pluginXmlId": "net.lsafer.ij.fun_file_icon",
@@ -45576,10 +45642,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231232,
+		"id": 1234341,
 		"pluginId": 32634,
 		"pluginXmlId": "io.miragon.bpmn-modeler",
-		"version": "1.22.1"
+		"version": "1.23.0"
 	},
 	{
 		"id": 1169110,
@@ -46344,10 +46410,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1213728,
+		"id": 1234267,
 		"pluginId": 32789,
 		"pluginXmlId": "de.soptim.opencgmes.cimnotebook",
-		"version": "1.2.0"
+		"version": "1.3.0"
 	},
 	{
 		"id": 1117092,
@@ -46494,10 +46560,10 @@
 		"version": "0.1.3"
 	},
 	{
-		"id": 1232176,
+		"id": 1234525,
 		"pluginId": 32827,
 		"pluginXmlId": "com.deepseek.fim.plugin",
-		"version": "0.6.18"
+		"version": "0.6.19"
 	},
 	{
 		"id": 1214767,
@@ -46668,6 +46734,12 @@
 		"version": "1.0.3"
 	},
 	{
+		"id": 1234115,
+		"pluginId": 32875,
+		"pluginXmlId": "com.mybatis.generator.qiyun.MyBatisCodeAssistant",
+		"version": "1.0.6"
+	},
+	{
 		"id": 1105465,
 		"pluginId": 32876,
 		"pluginXmlId": "com.agentgraph.inspector",
@@ -46686,10 +46758,10 @@
 		"version": "0.1.2"
 	},
 	{
-		"id": 1225234,
+		"id": 1233354,
 		"pluginId": 32880,
 		"pluginXmlId": "com.ylplugin.eastmoney7x24",
-		"version": "2.5.0"
+		"version": "2.6.0"
 	},
 	{
 		"id": 1105706,
@@ -46734,10 +46806,10 @@
 		"version": "1.0.6"
 	},
 	{
-		"id": 1130759,
+		"id": 1233289,
 		"pluginId": 32891,
 		"pluginXmlId": "io.github.pixelcodes.lanes",
-		"version": "1.0.14"
+		"version": "1.0.15"
 	},
 	{
 		"id": 1106339,
@@ -46824,10 +46896,10 @@
 		"version": "0.10.5"
 	},
 	{
-		"id": 1107018,
+		"id": 1233537,
 		"pluginId": 32910,
 		"pluginXmlId": "com.koochapps.dark-light-toggle",
-		"version": "1.0.0"
+		"version": "1.0.3"
 	},
 	{
 		"id": 1112453,
@@ -46980,10 +47052,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1184641,
+		"id": 1233422,
 		"pluginId": 32957,
 		"pluginXmlId": "io.github.forstjiri.aiterminaltool",
-		"version": "0.7.2"
+		"version": "0.7.6"
 	},
 	{
 		"id": 1109047,
@@ -47064,16 +47136,16 @@
 		"version": "2026.1.6"
 	},
 	{
-		"id": 1229680,
+		"id": 1233024,
 		"pluginId": 32979,
 		"pluginXmlId": "ZooCode",
-		"version": "3.98.3"
+		"version": "3.100.0"
 	},
 	{
-		"id": 1212346,
+		"id": 1233239,
 		"pluginId": 32981,
 		"pluginXmlId": "com.codebasenotes.jetbrains",
-		"version": "0.1.30"
+		"version": "0.1.31"
 	},
 	{
 		"id": 1164878,
@@ -47220,10 +47292,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232357,
+		"id": 1234507,
 		"pluginId": 33028,
 		"pluginXmlId": "com.nordrecharged.themes",
-		"version": "1.8.1"
+		"version": "2.0.0"
 	},
 	{
 		"id": 1112662,
@@ -47532,10 +47604,10 @@
 		"version": "0.3.3"
 	},
 	{
-		"id": 1231189,
+		"id": 1234709,
 		"pluginId": 33109,
 		"pluginXmlId": "com.axeldorf.hexagen",
-		"version": "2.1.0"
+		"version": "2.3.0"
 	},
 	{
 		"id": 1115973,
@@ -47658,10 +47730,10 @@
 		"version": "1.0.4"
 	},
 	{
-		"id": 1215175,
+		"id": 1234869,
 		"pluginId": 33140,
 		"pluginXmlId": "dev.akurupela.oneinsight",
-		"version": "0.1.43"
+		"version": "0.1.44"
 	},
 	{
 		"id": 1116913,
@@ -47712,16 +47784,16 @@
 		"version": "0.1.3"
 	},
 	{
-		"id": 1232287,
+		"id": 1234434,
 		"pluginId": 33154,
 		"pluginXmlId": "dev.jetplugins.latex",
-		"version": "2026.1.42"
+		"version": "2026.1.46"
 	},
 	{
-		"id": 1232196,
+		"id": 1234196,
 		"pluginId": 33155,
 		"pluginXmlId": "com.conceptualgames.cheburnexus",
-		"version": "2.2.3"
+		"version": "2.2.4"
 	},
 	{
 		"id": 1117373,
@@ -47922,10 +47994,10 @@
 		"version": "1.1.1"
 	},
 	{
-		"id": 1230471,
+		"id": 1233662,
 		"pluginId": 33203,
 		"pluginXmlId": "com.codotchi.pycharm-codotchi",
-		"version": "2.40.2"
+		"version": "2.42.1"
 	},
 	{
 		"id": 1198166,
@@ -48090,10 +48162,10 @@
 		"version": "262.9437.111"
 	},
 	{
-		"id": 1163203,
+		"id": 1234175,
 		"pluginId": 33252,
 		"pluginXmlId": "com.corgea.intellij-plugin",
-		"version": "1.1.0"
+		"version": "1.1.1"
 	},
 	{
 		"id": 1121153,
@@ -48102,10 +48174,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232293,
+		"id": 1234828,
 		"pluginId": 33255,
 		"pluginXmlId": "io.github.crmapache.amazingclaudecode",
-		"version": "0.13.68"
+		"version": "0.13.72"
 	},
 	{
 		"id": 1120907,
@@ -48168,10 +48240,10 @@
 		"version": "0.6.9"
 	},
 	{
-		"id": 1127885,
+		"id": 1234656,
 		"pluginId": 33270,
 		"pluginXmlId": "com.cnsharp.eyecare",
-		"version": "1.0.2"
+		"version": "1.0.3"
 	},
 	{
 		"id": 1147188,
@@ -48180,10 +48252,10 @@
 		"version": "2.6.7"
 	},
 	{
-		"id": 1232335,
+		"id": 1234867,
 		"pluginId": 33274,
 		"pluginXmlId": "io.github.amitsidhpura.claude-brains",
-		"version": "0.21.2"
+		"version": "0.22.0"
 	},
 	{
 		"id": 1125993,
@@ -48210,10 +48282,10 @@
 		"version": "1.4.0"
 	},
 	{
-		"id": 1231255,
+		"id": 1232927,
 		"pluginId": 33283,
 		"pluginXmlId": "com.loongc.plugin",
-		"version": "2.3.13"
+		"version": "2.3.14"
 	},
 	{
 		"id": 1122713,
@@ -48228,10 +48300,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1220872,
+		"id": 1233701,
 		"pluginId": 33288,
 		"pluginXmlId": "io.mateu.eventconductor",
-		"version": "0.2.5"
+		"version": "0.2.6"
 	},
 	{
 		"id": 1123291,
@@ -48366,10 +48438,10 @@
 		"version": "2026.0.0.3-beta"
 	},
 	{
-		"id": 1218914,
+		"id": 1234282,
 		"pluginId": 33323,
 		"pluginXmlId": "domorium.gedcom",
-		"version": "1.10.0"
+		"version": "1.11.0"
 	},
 	{
 		"id": 1230706,
@@ -48378,10 +48450,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1215804,
+		"id": 1235134,
 		"pluginId": 33325,
 		"pluginXmlId": "io.github.vadimtoptunov.mrz-inspector",
-		"version": "1.7.0"
+		"version": "1.8.0"
 	},
 	{
 		"id": 1200120,
@@ -48408,16 +48480,16 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1166473,
+		"id": 1234050,
 		"pluginId": 33332,
 		"pluginXmlId": "com.base.idea.hyperf",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
-		"id": 1182088,
+		"id": 1234051,
 		"pluginId": 33333,
 		"pluginXmlId": "dev.ekvedaras.hyperfquery",
-		"version": "1.1.2"
+		"version": "1.1.3"
 	},
 	{
 		"id": 1127208,
@@ -48522,10 +48594,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1232327,
+		"id": 1232619,
 		"pluginId": 33354,
 		"pluginXmlId": "private-ai-plugin",
-		"version": "1.3.0"
+		"version": "1.3.1"
 	},
 	{
 		"id": 1201051,
@@ -48702,6 +48774,12 @@
 		"version": "1.0.7"
 	},
 	{
+		"id": 1234438,
+		"pluginId": 33394,
+		"pluginXmlId": "com.acedatacloud.mcp.minimax",
+		"version": "2026.12.8.4"
+	},
+	{
 		"id": 1164057,
 		"pluginId": 33395,
 		"pluginXmlId": "com.whalesea.ideatabmanager",
@@ -48756,10 +48834,10 @@
 		"version": "1.0.9"
 	},
 	{
-		"id": 1232770,
+		"id": 1235172,
 		"pluginId": 33412,
 		"pluginXmlId": "com.github.izerui.imux",
-		"version": "1.5.7"
+		"version": "1.5.12"
 	},
 	{
 		"id": 1129083,
@@ -48960,10 +49038,10 @@
 		"version": "0.3.1"
 	},
 	{
-		"id": 1231209,
+		"id": 1234747,
 		"pluginId": 33466,
 		"pluginXmlId": "com.wave.jetbrains",
-		"version": "1.7.3"
+		"version": "1.7.5"
 	},
 	{
 		"id": 1183292,
@@ -49086,10 +49164,10 @@
 		"version": "0.0.9"
 	},
 	{
-		"id": 1217871,
+		"id": 1233268,
 		"pluginId": 33490,
 		"pluginXmlId": "com.ezevillo.gitreview",
-		"version": "0.5.0"
+		"version": "0.6.0"
 	},
 	{
 		"id": 1215223,
@@ -49314,10 +49392,10 @@
 		"version": "2.0.1"
 	},
 	{
-		"id": 1143703,
+		"id": 1234845,
 		"pluginId": 33546,
 		"pluginXmlId": "io.github.cnscottluo.eclipseformatter",
-		"version": "1.1.1"
+		"version": "1.2.1"
 	},
 	{
 		"id": 1178543,
@@ -49464,10 +49542,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1187852,
+		"id": 1234381,
 		"pluginId": 33578,
 		"pluginXmlId": "dev.sellerkit.s3browser",
-		"version": "1.1.3"
+		"version": "1.1.4"
 	},
 	{
 		"id": 1191348,
@@ -49626,10 +49704,10 @@
 		"version": "1.0.5"
 	},
 	{
-		"id": 1218730,
+		"id": 1234284,
 		"pluginId": 33621,
 		"pluginXmlId": "org.kavo.uploader.uploader",
-		"version": "1.0.19"
+		"version": "1.0.20"
 	},
 	{
 		"id": 1231481,
@@ -49638,16 +49716,16 @@
 		"version": "0.4.8"
 	},
 	{
-		"id": 1225545,
+		"id": 1234727,
 		"pluginId": 33623,
 		"pluginXmlId": "dev.agentsdeck.jetbrains",
-		"version": "2026.2.18"
+		"version": "2026.2.19"
 	},
 	{
-		"id": 1175143,
+		"id": 1234382,
 		"pluginId": 33624,
 		"pluginXmlId": "dev.sellerkit.azblob",
-		"version": "1.1.2"
+		"version": "1.1.3"
 	},
 	{
 		"id": 1166325,
@@ -49680,10 +49758,10 @@
 		"version": "0.1.3"
 	},
 	{
-		"id": 1231673,
+		"id": 1234940,
 		"pluginId": 33633,
 		"pluginXmlId": "cn.song.mybatisplus.visualizer.mybatis-plus-sql-visualizer",
-		"version": "2026.12.3"
+		"version": "2026.12.10"
 	},
 	{
 		"id": 1163927,
@@ -50190,10 +50268,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1224184,
+		"id": 1235070,
 		"pluginId": 33753,
 		"pluginXmlId": "io.github.pyatkovpetr.harnessapi",
-		"version": "0.3.15"
+		"version": "0.3.19"
 	},
 	{
 		"id": 1192532,
@@ -50538,10 +50616,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1192159,
+		"id": 1233302,
 		"pluginId": 33841,
 		"pluginXmlId": "com.solar.plugin.pycharmsolar",
-		"version": "0.5.8"
+		"version": "0.5.9"
 	},
 	{
 		"id": 1152134,
@@ -50574,10 +50652,10 @@
 		"version": "1.9.0"
 	},
 	{
-		"id": 1232841,
+		"id": 1233083,
 		"pluginId": 33850,
 		"pluginXmlId": "com.hedworth.seshlog",
-		"version": "0.8.11"
+		"version": "0.8.12"
 	},
 	{
 		"id": 1188957,
@@ -50664,10 +50742,10 @@
 		"version": "0.1.8"
 	},
 	{
-		"id": 1221968,
+		"id": 1233486,
 		"pluginId": 33871,
 		"pluginXmlId": "com.spavlov.globalnotes",
-		"version": "1.1.3"
+		"version": "1.2.1"
 	},
 	{
 		"id": 1155216,
@@ -50886,10 +50964,10 @@
 		"version": "1.4.14"
 	},
 	{
-		"id": 1216600,
+		"id": 1233359,
 		"pluginId": 33909,
 		"pluginXmlId": "com.docviewkit.omni",
-		"version": "0.1.30"
+		"version": "0.1.31"
 	},
 	{
 		"id": 1217462,
@@ -51126,10 +51204,10 @@
 		"version": "3.0.0"
 	},
 	{
-		"id": 1227778,
+		"id": 1234053,
 		"pluginId": 33974,
 		"pluginXmlId": "com.qinghao.exportfile",
-		"version": "0.1.4"
+		"version": "0.1.5"
 	},
 	{
 		"id": 1158455,
@@ -51180,10 +51258,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1182669,
+		"id": 1233235,
 		"pluginId": 33986,
 		"pluginXmlId": "dev.verloren.midnight",
-		"version": "1.4.0"
+		"version": "1.5.0"
 	},
 	{
 		"id": 1159001,
@@ -51192,10 +51270,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232353,
+		"id": 1234571,
 		"pluginId": 33991,
 		"pluginXmlId": "tsrx.intellij-plugin",
-		"version": "0.0.115"
+		"version": "0.0.118"
 	},
 	{
 		"id": 1230862,
@@ -51456,10 +51534,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1175149,
+		"id": 1234383,
 		"pluginId": 34045,
 		"pluginXmlId": "dev.sellerkit.markdownpreviewplus",
-		"version": "1.1.3"
+		"version": "1.1.4"
 	},
 	{
 		"id": 1228519,
@@ -51726,10 +51804,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1175788,
+		"id": 1233294,
 		"pluginId": 34095,
 		"pluginXmlId": "org.stvnadore.plugin",
-		"version": "1.3.1"
+		"version": "2.0.0"
 	},
 	{
 		"id": 1161981,
@@ -51870,10 +51948,10 @@
 		"version": "1.2.0"
 	},
 	{
-		"id": 1212865,
+		"id": 1233394,
 		"pluginId": 34133,
 		"pluginXmlId": "io.github.vadimtoptunov.leak-guard",
-		"version": "1.5.0"
+		"version": "1.6.0"
 	},
 	{
 		"id": 1224079,
@@ -52140,10 +52218,10 @@
 		"version": "0.5.1"
 	},
 	{
-		"id": 1231577,
+		"id": 1234464,
 		"pluginId": 34192,
 		"pluginXmlId": "com.github.hotic.acpira",
-		"version": "2.1.13"
+		"version": "2.1.15"
 	},
 	{
 		"id": 1168594,
@@ -52182,10 +52260,10 @@
 		"version": "0.3.0"
 	},
 	{
-		"id": 1232843,
+		"id": 1234489,
 		"pluginId": 34204,
 		"pluginXmlId": "dev.koltyakov.varro-openjet",
-		"version": "0.14.8"
+		"version": "0.14.12"
 	},
 	{
 		"id": 1169089,
@@ -52284,10 +52362,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1230896,
+		"id": 1233969,
 		"pluginId": 34234,
 		"pluginXmlId": "com.pavelputrenkov.archflow.guard",
-		"version": "7.1.1"
+		"version": "7.3.0"
 	},
 	{
 		"id": 1219661,
@@ -52320,10 +52398,10 @@
 		"version": "1.3"
 	},
 	{
-		"id": 1232756,
+		"id": 1233712,
 		"pluginId": 34240,
 		"pluginXmlId": "ai.saffron.jetbrains",
-		"version": "0.9.0"
+		"version": "0.9.2"
 	},
 	{
 		"id": 1188758,
@@ -52374,10 +52452,10 @@
 		"version": "1.0.4"
 	},
 	{
-		"id": 1228981,
+		"id": 1234715,
 		"pluginId": 34255,
 		"pluginXmlId": "de.amekudzi.microgulp",
-		"version": "4.0.0-idea262"
+		"version": "4.3.0-idea262"
 	},
 	{
 		"id": 1176055,
@@ -52686,10 +52764,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1230196,
+		"id": 1234155,
 		"pluginId": 34316,
 		"pluginXmlId": "cn.3shy.gitlabplus",
-		"version": "2611.30.1"
+		"version": "2612.08.1"
 	},
 	{
 		"id": 1173136,
@@ -52824,10 +52902,10 @@
 		"version": "2.0.4"
 	},
 	{
-		"id": 1232291,
+		"id": 1233659,
 		"pluginId": 34350,
 		"pluginXmlId": "io.github.unurgunite.crystal",
-		"version": "1.5.0"
+		"version": "1.6.0"
 	},
 	{
 		"id": 1174456,
@@ -52860,16 +52938,16 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1229823,
+		"id": 1235158,
 		"pluginId": 34359,
 		"pluginXmlId": "open-java-format",
-		"version": "21.1.2"
+		"version": "21.1.4"
 	},
 	{
-		"id": 1223344,
+		"id": 1234463,
 		"pluginId": 34360,
 		"pluginXmlId": "slanglsp_r",
-		"version": "0.0.24"
+		"version": "0.1.1"
 	},
 	{
 		"id": 1175175,
@@ -52962,10 +53040,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1232745,
+		"id": 1234884,
 		"pluginId": 34384,
 		"pluginXmlId": "io.mateu.ijp.plugin",
-		"version": "3.0.19"
+		"version": "3.0.23"
 	},
 	{
 		"id": 1220835,
@@ -52974,10 +53052,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1232564,
+		"id": 1235100,
 		"pluginId": 34387,
 		"pluginXmlId": "com.olicoder.plugin",
-		"version": "0.6.9"
+		"version": "0.7.2"
 	},
 	{
 		"id": 1191565,
@@ -53838,10 +53916,10 @@
 		"version": "1.0.4"
 	},
 	{
-		"id": 1181135,
+		"id": 1233533,
 		"pluginId": 34576,
 		"pluginXmlId": "com.github.phaze9.foldersizes",
-		"version": "1.0.1"
+		"version": "1.0.2"
 	},
 	{
 		"id": 1181099,
@@ -53862,10 +53940,10 @@
 		"version": "0.7.0"
 	},
 	{
-		"id": 1232752,
+		"id": 1233027,
 		"pluginId": 34582,
 		"pluginXmlId": "org.taigaui.designtokens",
-		"version": "0.11.0"
+		"version": "0.12.0"
 	},
 	{
 		"id": 1187038,
@@ -53874,10 +53952,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1230840,
+		"id": 1233288,
 		"pluginId": 34587,
 		"pluginXmlId": "io.github.markusaugust.streamlord",
-		"version": "0.17.0"
+		"version": "0.18.0"
 	},
 	{
 		"id": 1181350,
@@ -53976,10 +54054,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1218608,
+		"id": 1234680,
 		"pluginId": 34605,
 		"pluginXmlId": "com.gramshift.giteapr",
-		"version": "2026.1.4"
+		"version": "2026.1.5"
 	},
 	{
 		"id": 1210482,
@@ -54198,10 +54276,10 @@
 		"version": "2026.1.1"
 	},
 	{
-		"id": 1205575,
+		"id": 1234902,
 		"pluginId": 34651,
 		"pluginXmlId": "com.covdbg.coverage",
-		"version": "1.2.0"
+		"version": "1.3.0"
 	},
 	{
 		"id": 1208298,
@@ -54306,10 +54384,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1212449,
+		"id": 1233972,
 		"pluginId": 34669,
 		"pluginXmlId": "com.lgguan.linuxdo.plugin",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
 		"id": 1185902,
@@ -54318,22 +54396,22 @@
 		"version": "0.3.2"
 	},
 	{
-		"id": 1216969,
+		"id": 1234449,
 		"pluginId": 34672,
 		"pluginXmlId": "io.prismio",
-		"version": "0.2.0"
+		"version": "0.3.0"
 	},
 	{
-		"id": 1214544,
+		"id": 1234714,
 		"pluginId": 34673,
 		"pluginXmlId": "io.github.vadimtoptunov.nacha-toolkit",
-		"version": "1.3.0"
+		"version": "1.6.0"
 	},
 	{
-		"id": 1227021,
+		"id": 1234835,
 		"pluginId": 34674,
 		"pluginXmlId": "dev.piwitests.piwi",
-		"version": "0.75.0"
+		"version": "0.83.0"
 	},
 	{
 		"id": 1203295,
@@ -54396,10 +54474,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1232687,
+		"id": 1235148,
 		"pluginId": 34686,
 		"pluginXmlId": "dev.chosengeneration.lightcode",
-		"version": "0.4.78"
+		"version": "0.4.80"
 	},
 	{
 		"id": 1211381,
@@ -54450,10 +54528,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1230044,
+		"id": 1233079,
 		"pluginId": 34701,
 		"pluginXmlId": "app.heckit.ide.runnersbar",
-		"version": "2.6.0"
+		"version": "2.7.0"
 	},
 	{
 		"id": 1224523,
@@ -54498,10 +54576,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232892,
+		"id": 1234575,
 		"pluginId": 34709,
 		"pluginXmlId": "com.vincegosoftware.fsmeditor",
-		"version": "0.13.0"
+		"version": "0.15.0"
 	},
 	{
 		"id": 1216246,
@@ -54540,10 +54618,10 @@
 		"version": "1.0.5"
 	},
 	{
-		"id": 1211241,
+		"id": 1233668,
 		"pluginId": 34717,
 		"pluginXmlId": "com.cornmell.superjump",
-		"version": "1.1.1"
+		"version": "1.1.2"
 	},
 	{
 		"id": 1229757,
@@ -54648,10 +54726,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1232294,
+		"id": 1234833,
 		"pluginId": 34742,
 		"pluginXmlId": "io.github.crmapache.amazingcodex",
-		"version": "0.3.6"
+		"version": "0.3.8"
 	},
 	{
 		"id": 1190254,
@@ -54768,10 +54846,10 @@
 		"version": "1.2.13"
 	},
 	{
-		"id": 1225298,
+		"id": 1235181,
 		"pluginId": 34763,
 		"pluginXmlId": "dev.dontblameme.selvage",
-		"version": "0.4.6"
+		"version": "0.4.7"
 	},
 	{
 		"id": 1202581,
@@ -54840,10 +54918,10 @@
 		"version": "2026.1.0"
 	},
 	{
-		"id": 1231699,
+		"id": 1234171,
 		"pluginId": 34776,
 		"pluginXmlId": "app.heckit.ide.latherit",
-		"version": "1.4.1"
+		"version": "1.5.0"
 	},
 	{
 		"id": 1187480,
@@ -54882,10 +54960,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232850,
+		"id": 1233530,
 		"pluginId": 34784,
 		"pluginXmlId": "net.sjrx.plugins.avecmoi",
-		"version": "261.261205.32"
+		"version": "261.261207.33"
 	},
 	{
 		"id": 1187647,
@@ -54972,10 +55050,10 @@
 		"version": "262.1"
 	},
 	{
-		"id": 1187809,
+		"id": 1234873,
 		"pluginId": 34800,
 		"pluginXmlId": "pl.devopssolutions.aicommitall",
-		"version": "0.1.0"
+		"version": "0.2.0"
 	},
 	{
 		"id": 1187794,
@@ -55188,10 +55266,10 @@
 		"version": "1.1.1"
 	},
 	{
-		"id": 1232866,
+		"id": 1233795,
 		"pluginId": 34843,
 		"pluginXmlId": "com.lesstep.azure-devops-prs",
-		"version": "1.0.112"
+		"version": "1.0.117"
 	},
 	{
 		"id": 1219240,
@@ -55506,10 +55584,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231573,
+		"id": 1233299,
 		"pluginId": 34911,
 		"pluginXmlId": "io.github.jieyuexing.cvs",
-		"version": "262.0.11"
+		"version": "262.0.12"
 	},
 	{
 		"id": 1210521,
@@ -55578,10 +55656,10 @@
 		"version": "0.2.1"
 	},
 	{
-		"id": 1204200,
+		"id": 1234413,
 		"pluginId": 34926,
 		"pluginXmlId": "com.codequest",
-		"version": "1.10.0"
+		"version": "2.0.1"
 	},
 	{
 		"id": 1226101,
@@ -55686,10 +55764,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1202733,
+		"id": 1233633,
 		"pluginId": 34954,
 		"pluginXmlId": "com.fabianreyes.smartprreview",
-		"version": "0.1.2"
+		"version": "0.5.0"
 	},
 	{
 		"id": 1225637,
@@ -55746,10 +55824,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1209487,
+		"id": 1234362,
 		"pluginId": 34967,
 		"pluginXmlId": "com.ktlwap.workingset",
-		"version": "0.1.1"
+		"version": "0.2.1"
 	},
 	{
 		"id": 1217619,
@@ -55788,16 +55866,16 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1224507,
+		"id": 1233658,
 		"pluginId": 34975,
 		"pluginXmlId": "klardaten.haproxy",
-		"version": "1.0.3"
+		"version": "1.0.4"
 	},
 	{
-		"id": 1231913,
+		"id": 1233639,
 		"pluginId": 34976,
 		"pluginXmlId": "klardaten.puppet",
-		"version": "1.7.1"
+		"version": "1.8.0"
 	},
 	{
 		"id": 1221497,
@@ -55878,10 +55956,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232897,
+		"id": 1233796,
 		"pluginId": 34993,
 		"pluginXmlId": "com.lesstep.bitbucket-prs",
-		"version": "1.0.100"
+		"version": "1.0.106"
 	},
 	{
 		"id": 1222246,
@@ -56238,10 +56316,10 @@
 		"version": "0.7.0"
 	},
 	{
-		"id": 1214912,
+		"id": 1233291,
 		"pluginId": 35082,
 		"pluginXmlId": "com.zacess.themes",
-		"version": "1.0.0"
+		"version": "1.3.0"
 	},
 	{
 		"id": 1194537,
@@ -56328,10 +56406,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1232682,
+		"id": 1235166,
 		"pluginId": 35105,
 		"pluginXmlId": "com.org.dp.toolkit",
-		"version": "2.7.0"
+		"version": "2.7.6"
 	},
 	{
 		"id": 1214832,
@@ -56394,100 +56472,100 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1227995,
+		"id": 1233714,
 		"pluginId": 35119,
 		"pluginXmlId": "com.npcoding.templatetags",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227994,
+		"id": 1233715,
 		"pluginId": 35120,
 		"pluginXmlId": "com.npcoding.vtltemplates",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
-		"id": 1227993,
+		"id": 1233716,
 		"pluginId": 35121,
 		"pluginXmlId": "com.npcoding.thexpressions",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
-		"id": 1227992,
+		"id": 1233717,
 		"pluginId": 35122,
 		"pluginXmlId": "com.npcoding.pyxlanguage",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227991,
+		"id": 1233718,
 		"pluginId": 35123,
 		"pluginXmlId": "com.npcoding.metricqueries",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227999,
+		"id": 1233719,
 		"pluginId": 35124,
 		"pluginXmlId": "com.npcoding.kvlanguage",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227998,
+		"id": 1233720,
 		"pluginId": 35125,
 		"pluginXmlId": "com.npcoding.mkotemplates",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227990,
+		"id": 1233721,
 		"pluginId": 35126,
 		"pluginXmlId": "com.npcoding.changelogfiles",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
-		"id": 1227989,
+		"id": 1233722,
 		"pluginId": 35127,
 		"pluginXmlId": "com.npcoding.classdiagrams",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
-		"id": 1227988,
+		"id": 1233723,
 		"pluginId": 35128,
 		"pluginXmlId": "com.npcoding.classesfromjson",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227987,
+		"id": 1233724,
 		"pluginId": 35129,
 		"pluginXmlId": "com.npcoding.jsonfromclasses",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
-		"id": 1227986,
+		"id": 1233725,
 		"pluginId": 35130,
 		"pluginXmlId": "com.npcoding.codemetrics",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
-		"id": 1227985,
+		"id": 1233726,
 		"pluginId": 35131,
 		"pluginXmlId": "com.npcoding.coordinationbrowser",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
-		"id": 1227984,
+		"id": 1233727,
 		"pluginId": 35132,
 		"pluginXmlId": "com.npcoding.flowforgit",
-		"version": "1.0.4"
-	},
-	{
-		"id": 1227983,
-		"pluginId": 35133,
-		"pluginXmlId": "com.npcoding.runnerforjetty",
 		"version": "1.0.5"
 	},
 	{
-		"id": 1227982,
+		"id": 1233728,
+		"pluginId": 35133,
+		"pluginXmlId": "com.npcoding.runnerforjetty",
+		"version": "1.0.6"
+	},
+	{
+		"id": 1233729,
 		"pluginId": 35134,
 		"pluginXmlId": "com.npcoding.serverlauncher",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
 		"id": 1197238,
@@ -56724,10 +56802,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1216653,
+		"id": 1234130,
 		"pluginId": 35185,
 		"pluginXmlId": "com.zhucanle.opencodev2.ide",
-		"version": "1.3.13"
+		"version": "1.3.14"
 	},
 	{
 		"id": 1198642,
@@ -56844,10 +56922,10 @@
 		"version": "2.0.0"
 	},
 	{
-		"id": 1232879,
+		"id": 1233880,
 		"pluginId": 35207,
 		"pluginXmlId": "com.lesstep.gitlab-mrs",
-		"version": "1.0.53"
+		"version": "1.0.61"
 	},
 	{
 		"id": 1223365,
@@ -56868,10 +56946,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1229245,
+		"id": 1234376,
 		"pluginId": 35213,
 		"pluginXmlId": "dev.felix.maven-search",
-		"version": "1.0.1"
+		"version": "1.1.0"
 	},
 	{
 		"id": 1196502,
@@ -56880,10 +56958,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232886,
+		"id": 1233798,
 		"pluginId": 35215,
 		"pluginXmlId": "com.lesstep.forgejo-prs",
-		"version": "1.0.62"
+		"version": "1.0.67"
 	},
 	{
 		"id": 1197205,
@@ -56952,10 +57030,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1232870,
+		"id": 1233881,
 		"pluginId": 35232,
 		"pluginXmlId": "com.lesstep.gitlab-pipelines",
-		"version": "1.0.52"
+		"version": "1.0.57"
 	},
 	{
 		"id": 1196830,
@@ -57012,10 +57090,10 @@
 		"version": "2026.1.0"
 	},
 	{
-		"id": 1231191,
+		"id": 1234687,
 		"pluginId": 35244,
 		"pluginXmlId": "io.github.rameshnr.flowtracker",
-		"version": "1.6.0"
+		"version": "1.6.1"
 	},
 	{
 		"id": 1228956,
@@ -57168,10 +57246,10 @@
 		"version": "0.5.0"
 	},
 	{
-		"id": 1232052,
+		"id": 1234894,
 		"pluginId": 35273,
 		"pluginXmlId": "net.gmmhub.haproxy",
-		"version": "0.5.0"
+		"version": "0.6.2"
 	},
 	{
 		"id": 1201655,
@@ -57222,10 +57300,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1230352,
+		"id": 1233072,
 		"pluginId": 35284,
 		"pluginXmlId": "app.heckit.ide.mailview",
-		"version": "1.4.0"
+		"version": "1.5.0"
 	},
 	{
 		"id": 1198131,
@@ -57330,10 +57408,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1228082,
+		"id": 1234762,
 		"pluginId": 35312,
 		"pluginXmlId": "org.netrexx.lsp4nrx",
-		"version": "1.0.6"
+		"version": "1.0.7"
 	},
 	{
 		"id": 1198943,
@@ -57456,16 +57534,16 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1230169,
+		"id": 1234770,
 		"pluginId": 35345,
 		"pluginXmlId": "com.github.linuxchina.locals3",
-		"version": "0.1.2"
+		"version": "0.1.3"
 	},
 	{
-		"id": 1230383,
+		"id": 1233536,
 		"pluginId": 35347,
 		"pluginXmlId": "org.grillmycode.companion",
-		"version": "0.5.1"
+		"version": "0.5.2"
 	},
 	{
 		"id": 1216230,
@@ -57474,10 +57552,10 @@
 		"version": "1.2.1"
 	},
 	{
-		"id": 1219712,
+		"id": 1234163,
 		"pluginId": 35350,
 		"pluginXmlId": "com.plugin.webpreview",
-		"version": "1.5.0"
+		"version": "1.5.1"
 	},
 	{
 		"id": 1209290,
@@ -57486,10 +57564,10 @@
 		"version": "1.0.5"
 	},
 	{
-		"id": 1228007,
+		"id": 1235135,
 		"pluginId": 35352,
 		"pluginXmlId": "com.plugin.notes",
-		"version": "2.0.0"
+		"version": "2.0.1"
 	},
 	{
 		"id": 1200437,
@@ -57624,22 +57702,22 @@
 		"version": "1.3"
 	},
 	{
-		"id": 1232871,
+		"id": 1233884,
 		"pluginId": 35378,
 		"pluginXmlId": "com.lesstep.jenkins-pipelines",
-		"version": "1.0.41"
+		"version": "1.0.45"
 	},
 	{
-		"id": 1232855,
+		"id": 1233883,
 		"pluginId": 35379,
 		"pluginXmlId": "com.lesstep.workflow-runs",
-		"version": "1.0.43"
+		"version": "1.0.47"
 	},
 	{
-		"id": 1232878,
+		"id": 1233882,
 		"pluginId": 35381,
 		"pluginXmlId": "com.lesstep.github-prs",
-		"version": "1.0.76"
+		"version": "1.0.83"
 	},
 	{
 		"id": 1212991,
@@ -57654,10 +57732,10 @@
 		"version": "1.0.4"
 	},
 	{
-		"id": 1205968,
+		"id": 1233982,
 		"pluginId": 35384,
 		"pluginXmlId": "com.miwi.talkinas.gitworktree",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1229333,
@@ -57792,10 +57870,10 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1202301,
+		"id": 1233495,
 		"pluginId": 35409,
 		"pluginXmlId": "com.hellocta.dshbridge",
-		"version": "1.1.2"
+		"version": "2.0.0"
 	},
 	{
 		"id": 1223382,
@@ -57900,10 +57978,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1232588,
+		"id": 1233793,
 		"pluginId": 35438,
 		"pluginXmlId": "com.access.IndentScope",
-		"version": "1.4.1"
+		"version": "1.5.0"
 	},
 	{
 		"id": 1217654,
@@ -58350,10 +58428,10 @@
 		"version": "0.6.1"
 	},
 	{
-		"id": 1220032,
+		"id": 1233502,
 		"pluginId": 35542,
 		"pluginXmlId": "site.primelab.saarthi",
-		"version": "0.2.1"
+		"version": "0.2.2"
 	},
 	{
 		"id": 1205925,
@@ -58410,10 +58488,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1232900,
+		"id": 1233885,
 		"pluginId": 35556,
 		"pluginXmlId": "com.lesstep.forgejo-pipelines",
-		"version": "1.0.36"
+		"version": "1.0.40"
 	},
 	{
 		"id": 1210365,
@@ -58422,10 +58500,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1232867,
+		"id": 1233896,
 		"pluginId": 35558,
 		"pluginXmlId": "com.lesstep.bitbucket-pipelines",
-		"version": "1.0.25"
+		"version": "1.0.29"
 	},
 	{
 		"id": 1214797,
@@ -58530,10 +58608,10 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1232217,
+		"id": 1234118,
 		"pluginId": 35583,
 		"pluginXmlId": "org.simple.web.assist",
-		"version": "1.8.1"
+		"version": "1.8.6"
 	},
 	{
 		"id": 1206241,
@@ -58542,10 +58620,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232333,
+		"id": 1234712,
 		"pluginId": 35585,
 		"pluginXmlId": "bondevn.claudestrator",
-		"version": "0.21.1"
+		"version": "0.25.1"
 	},
 	{
 		"id": 1212146,
@@ -58596,6 +58674,12 @@
 		"version": "0.5.1"
 	},
 	{
+		"id": 1234870,
+		"pluginId": 35603,
+		"pluginXmlId": "fr.accessibilite.rgaa-helper",
+		"version": "1.1.0"
+	},
+	{
 		"id": 1205573,
 		"pluginId": 35604,
 		"pluginXmlId": "net.minheur.ide-keymap",
@@ -58620,10 +58704,10 @@
 		"version": "0.1.12"
 	},
 	{
-		"id": 1227120,
+		"id": 1234117,
 		"pluginId": 35608,
 		"pluginXmlId": "com.mkizil.mkizilai",
-		"version": "2.6.15"
+		"version": "2.7.0"
 	},
 	{
 		"id": 1231248,
@@ -58644,10 +58728,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1231827,
+		"id": 1234134,
 		"pluginId": 35612,
 		"pluginXmlId": "com.creamgod45.tera.studio",
-		"version": "1.4.1"
+		"version": "1.4.2"
 	},
 	{
 		"id": 1205633,
@@ -58782,10 +58866,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1206258,
+		"id": 1234904,
 		"pluginId": 35640,
 		"pluginXmlId": "com.a2zdsatracker",
-		"version": "1.0.0-SNAPSHOT"
+		"version": "1.0.0"
 	},
 	{
 		"id": 1225853,
@@ -58806,10 +58890,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1225570,
+		"id": 1233226,
 		"pluginId": 35644,
 		"pluginXmlId": "app.oreshkov.delva",
-		"version": "0.4.0"
+		"version": "0.5.0"
 	},
 	{
 		"id": 1220906,
@@ -58824,10 +58908,10 @@
 		"version": "0.0.1"
 	},
 	{
-		"id": 1229393,
+		"id": 1233685,
 		"pluginId": 35649,
 		"pluginXmlId": "ke.co.scedar.plugins.freemarker-preview",
-		"version": "0.1.3"
+		"version": "0.1.4"
 	},
 	{
 		"id": 1207586,
@@ -58968,10 +59052,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1226144,
+		"id": 1234198,
 		"pluginId": 35691,
 		"pluginXmlId": "app.heckit.ide.scadsphere",
-		"version": "1.9.0"
+		"version": "1.10.0"
 	},
 	{
 		"id": 1209034,
@@ -59022,10 +59106,10 @@
 		"version": "1.3.0"
 	},
 	{
-		"id": 1232043,
+		"id": 1234917,
 		"pluginId": 35704,
 		"pluginXmlId": "io.github.azzamaldulaylan.packageawy",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1209336,
@@ -59106,10 +59190,10 @@
 		"version": "1.8.2"
 	},
 	{
-		"id": 1223565,
+		"id": 1233927,
 		"pluginId": 35721,
 		"pluginXmlId": "dev.jetplugins.lua",
-		"version": "2026.1.8"
+		"version": "2026.1.10"
 	},
 	{
 		"id": 1232240,
@@ -59160,16 +59244,16 @@
 		"version": "0.2.1"
 	},
 	{
-		"id": 1210479,
+		"id": 1233624,
 		"pluginId": 35735,
 		"pluginXmlId": "com.code2request",
-		"version": "0.3.1"
+		"version": "0.3.2"
 	},
 	{
-		"id": 1213215,
+		"id": 1234724,
 		"pluginId": 35736,
 		"pluginXmlId": "com.learnosity.buildaide",
-		"version": "1.0.4"
+		"version": "1.1.0"
 	},
 	{
 		"id": 1210417,
@@ -59202,10 +59286,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1210444,
+		"id": 1233085,
 		"pluginId": 35743,
 		"pluginXmlId": "io.github.joesimo.versionpilot",
-		"version": "2026.1.0"
+		"version": "2026.1.1"
 	},
 	{
 		"id": 1229976,
@@ -59220,10 +59304,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1228049,
+		"id": 1234461,
 		"pluginId": 35746,
 		"pluginXmlId": "dominikmech.projecttiles",
-		"version": "1.4.0"
+		"version": "1.5.0"
 	},
 	{
 		"id": 1210476,
@@ -59232,10 +59316,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1228426,
+		"id": 1233234,
 		"pluginId": 35748,
 		"pluginXmlId": "kotco.reportly",
-		"version": "1.0.3"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1210477,
@@ -59274,16 +59358,16 @@
 		"version": "1.2.6-2024.3"
 	},
 	{
-		"id": 1211005,
+		"id": 1233456,
 		"pluginId": 35757,
 		"pluginXmlId": "dev.pkgguard",
-		"version": "0.1.3"
+		"version": "0.2.1"
 	},
 	{
-		"id": 1228487,
+		"id": 1233245,
 		"pluginId": 35758,
 		"pluginXmlId": "dev.pi.agent",
-		"version": "0.5.10"
+		"version": "0.5.11"
 	},
 	{
 		"id": 1230008,
@@ -59340,10 +59424,10 @@
 		"version": "2026.2.0"
 	},
 	{
-		"id": 1211339,
+		"id": 1233084,
 		"pluginId": 35772,
 		"pluginXmlId": "com.mothdoctor.zendark",
-		"version": "1.0.0"
+		"version": "1.0.1"
 	},
 	{
 		"id": 1215862,
@@ -59406,10 +59490,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1232863,
+		"id": 1234920,
 		"pluginId": 35785,
 		"pluginXmlId": "com.stefanochieli.copilot-effort-guard",
-		"version": "0.20.5"
+		"version": "0.20.7"
 	},
 	{
 		"id": 1211836,
@@ -59424,10 +59508,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231571,
+		"id": 1234717,
 		"pluginId": 35788,
 		"pluginXmlId": "net.smart.refactor",
-		"version": "3.1.3"
+		"version": "3.2.0"
 	},
 	{
 		"id": 1211853,
@@ -59568,10 +59652,10 @@
 		"version": "1.0.3"
 	},
 	{
-		"id": 1215762,
+		"id": 1234505,
 		"pluginId": 35818,
 		"pluginXmlId": "dev.knthmn.herdr-session-manager",
-		"version": "0.2.0"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1212944,
@@ -59598,10 +59682,10 @@
 		"version": "1.3.0"
 	},
 	{
-		"id": 1213822,
+		"id": 1233466,
 		"pluginId": 35823,
 		"pluginXmlId": "com.saule.lang",
-		"version": "26.25"
+		"version": "26.35"
 	},
 	{
 		"id": 1227949,
@@ -59700,10 +59784,10 @@
 		"version": "1.2.1"
 	},
 	{
-		"id": 1231260,
+		"id": 1234510,
 		"pluginId": 35850,
 		"pluginXmlId": "duma.cbbasic",
-		"version": "0.6.1"
+		"version": "0.7.2"
 	},
 	{
 		"id": 1213718,
@@ -59802,16 +59886,34 @@
 		"version": "1.0.1"
 	},
 	{
+		"id": 1214539,
+		"pluginId": 35875,
+		"pluginXmlId": "zovo.context-drift",
+		"version": "0.1.0"
+	},
+	{
 		"id": 1231229,
 		"pluginId": 35876,
 		"pluginXmlId": "com.github.hl7tools",
 		"version": "2026.1.6"
 	},
 	{
-		"id": 1220589,
+		"id": 1214553,
+		"pluginId": 35877,
+		"pluginXmlId": "zovo.ai-usage-meter",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1214569,
+		"pluginId": 35879,
+		"pluginXmlId": "zovo.science-data-viewer",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1233077,
 		"pluginId": 35880,
 		"pluginXmlId": "com.hxshijie.betterBrackets",
-		"version": "0.2.1"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1225578,
@@ -60006,10 +60108,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1231231,
+		"id": 1234864,
 		"pluginId": 35935,
 		"pluginXmlId": "dev.bumpwise",
-		"version": "1.1.6"
+		"version": "1.1.7"
 	},
 	{
 		"id": 1217644,
@@ -60018,10 +60120,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232066,
+		"id": 1234545,
 		"pluginId": 35938,
 		"pluginXmlId": "dev.tandem",
-		"version": "0.9.115"
+		"version": "0.9.139"
 	},
 	{
 		"id": 1219704,
@@ -60066,10 +60168,10 @@
 		"version": "0.4.2"
 	},
 	{
-		"id": 1231818,
+		"id": 1234385,
 		"pluginId": 35951,
 		"pluginXmlId": "io.github.joesimo.agentlint",
-		"version": "2026.1.1"
+		"version": "2026.1.2"
 	},
 	{
 		"id": 1225283,
@@ -60114,10 +60216,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1230768,
+		"id": 1233347,
 		"pluginId": 35961,
 		"pluginXmlId": "arturfaizov.aisessions",
-		"version": "3.2.5"
+		"version": "3.4.0"
 	},
 	{
 		"id": 1224205,
@@ -60168,10 +60270,10 @@
 		"version": "1.3.0-beta"
 	},
 	{
-		"id": 1223875,
+		"id": 1233284,
 		"pluginId": 35977,
 		"pluginXmlId": "com.github.chaaaaa.datagripts",
-		"version": "1.0.3"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1217413,
@@ -60192,10 +60294,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232060,
+		"id": 1234546,
 		"pluginId": 35985,
 		"pluginXmlId": "com.github.bilibili.preview",
-		"version": "2.7.28"
+		"version": "2.7.35"
 	},
 	{
 		"id": 1223724,
@@ -60216,10 +60318,10 @@
 		"version": "1.4.0"
 	},
 	{
-		"id": 1231330,
+		"id": 1234808,
 		"pluginId": 35990,
 		"pluginXmlId": "dev.ediprism.jetbrains",
-		"version": "1.1.1"
+		"version": "1.2.2"
 	},
 	{
 		"id": 1226695,
@@ -60246,16 +60348,16 @@
 		"version": "1.1.1"
 	},
 	{
-		"id": 1232733,
+		"id": 1235121,
 		"pluginId": 35997,
 		"pluginXmlId": "net.backend.debugger.tool",
-		"version": "1.1.0"
+		"version": "1.1.9"
 	},
 	{
-		"id": 1232683,
+		"id": 1234487,
 		"pluginId": 35998,
 		"pluginXmlId": "com.github.vshulcz.deja-vu",
-		"version": "0.25.4"
+		"version": "0.25.5"
 	},
 	{
 		"id": 1217910,
@@ -60312,10 +60414,10 @@
 		"version": "0.6.0"
 	},
 	{
-		"id": 1218457,
+		"id": 1234160,
 		"pluginId": 36025,
 		"pluginXmlId": "io.github.fangzhengjie.cucumber",
-		"version": "0.0.1"
+		"version": "0.0.7"
 	},
 	{
 		"id": 1228649,
@@ -60336,22 +60438,16 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1232773,
+		"id": 1234804,
 		"pluginId": 36037,
 		"pluginXmlId": "com.github.tpluscode.agentssync",
-		"version": "1.0.2"
+		"version": "1.1.0"
 	},
 	{
 		"id": 1227275,
 		"pluginId": 36038,
 		"pluginXmlId": "com.zplflow",
 		"version": "0.2.1"
-	},
-	{
-		"id": 1232824,
-		"pluginId": 36039,
-		"pluginXmlId": "chatbot-helper",
-		"version": "1.0.5"
 	},
 	{
 		"id": 1221796,
@@ -60684,10 +60780,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231981,
+		"id": 1234916,
 		"pluginId": 36098,
 		"pluginXmlId": "app.heckit.ide.aihandoff",
-		"version": "1.15.0"
+		"version": "1.16.1"
 	},
 	{
 		"id": 1228516,
@@ -60720,10 +60816,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1231331,
+		"id": 1234810,
 		"pluginId": 36104,
 		"pluginXmlId": "dev.ediprism.ebcdic",
-		"version": "1.0.2"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1219745,
@@ -60756,10 +60852,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231332,
+		"id": 1234811,
 		"pluginId": 36115,
 		"pluginXmlId": "dev.ediprism.can",
-		"version": "1.0.2"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1220018,
@@ -60960,10 +61056,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1230279,
+		"id": 1234861,
 		"pluginId": 36153,
 		"pluginXmlId": "de.kumpewo.intellij-autohotkey",
-		"version": "2.5.0"
+		"version": "2.6.0"
 	},
 	{
 		"id": 1221314,
@@ -61026,10 +61122,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1221556,
+		"id": 1234824,
 		"pluginId": 36167,
 		"pluginXmlId": "com.gramshift.pickleviewer",
-		"version": "2026.1.0"
+		"version": "2026.1.3"
 	},
 	{
 		"id": 1221558,
@@ -61098,10 +61194,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232869,
+		"id": 1234793,
 		"pluginId": 36180,
 		"pluginXmlId": "copy-log-summary-workflow-tool",
-		"version": "1.1.9"
+		"version": "1.1.91"
 	},
 	{
 		"id": 1230732,
@@ -61212,6 +61308,12 @@
 		"version": "0.1.0"
 	},
 	{
+		"id": 1234443,
+		"pluginId": 36203,
+		"pluginXmlId": "com.acedatacloud.mcp.acemusic",
+		"version": "2026.12.8.6"
+	},
+	{
 		"id": 1230492,
 		"pluginId": 36205,
 		"pluginXmlId": "dev.sulfurframe",
@@ -61254,10 +61356,10 @@
 		"version": "0.1.5"
 	},
 	{
-		"id": 1228420,
+		"id": 1233061,
 		"pluginId": 36217,
 		"pluginXmlId": "com.github.fakkio.gitflow4idea-next",
-		"version": "0.9.8"
+		"version": "0.9.10"
 	},
 	{
 		"id": 1223010,
@@ -61356,10 +61458,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1223929,
+		"id": 1234165,
 		"pluginId": 36239,
 		"pluginXmlId": "io.github.sunpm.copylinereference",
-		"version": "0.2.0"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1231675,
@@ -61374,10 +61476,10 @@
 		"version": "2026.1.1"
 	},
 	{
-		"id": 1232184,
+		"id": 1234686,
 		"pluginId": 36242,
 		"pluginXmlId": "com.workreport.ai-assistant",
-		"version": "3.4.0"
+		"version": "3.7.3"
 	},
 	{
 		"id": 1227880,
@@ -61452,10 +61554,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232110,
+		"id": 1234476,
 		"pluginId": 36262,
 		"pluginXmlId": "org.cprime.xlsviewer",
-		"version": "1.1.0"
+		"version": "1.2.0"
 	},
 	{
 		"id": 1224238,
@@ -61464,10 +61566,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1229754,
+		"id": 1235108,
 		"pluginId": 36264,
 		"pluginXmlId": "ch.nmeylan.markdone",
-		"version": "1.0.4"
+		"version": "1.0.9"
 	},
 	{
 		"id": 1226374,
@@ -61494,10 +61596,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1231333,
+		"id": 1234812,
 		"pluginId": 36273,
 		"pluginXmlId": "dev.ediprism.sbe",
-		"version": "1.0.1"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1223810,
@@ -61524,10 +61626,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1231275,
+		"id": 1234039,
 		"pluginId": 36281,
 		"pluginXmlId": "asia.damun.verifylens",
-		"version": "0.22.1"
+		"version": "0.23.1"
 	},
 	{
 		"id": 1231832,
@@ -61548,10 +61650,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1223879,
+		"id": 1234042,
 		"pluginId": 36285,
 		"pluginXmlId": "com.jaehoseol.canontyping",
-		"version": "0.2.0"
+		"version": "0.2.1"
 	},
 	{
 		"id": 1231430,
@@ -61566,22 +61668,22 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232694,
+		"id": 1233430,
 		"pluginId": 36290,
 		"pluginXmlId": "org.zzc.DevToolkit",
-		"version": "1.0.9"
+		"version": "1.0.10"
 	},
 	{
-		"id": 1224237,
+		"id": 1235075,
 		"pluginId": 36293,
 		"pluginXmlId": "com.lakesidedigital.batch",
-		"version": "1.0.1"
+		"version": "1.1.0"
 	},
 	{
-		"id": 1230625,
+		"id": 1233414,
 		"pluginId": 36295,
 		"pluginXmlId": "com.github.shifeng0110.dwallpaper",
-		"version": "1.2.0"
+		"version": "1.2.3"
 	},
 	{
 		"id": 1228013,
@@ -61644,10 +61746,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231388,
+		"id": 1232964,
 		"pluginId": 36311,
 		"pluginXmlId": "com.trophyapps.languagepack.uk",
-		"version": "2026.2.11"
+		"version": "2026.2.12"
 	},
 	{
 		"id": 1229042,
@@ -61668,10 +61770,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1228797,
+		"id": 1234561,
 		"pluginId": 36317,
 		"pluginXmlId": "eclipse.habits.kit",
-		"version": "1.0.6"
+		"version": "1.1.1"
 	},
 	{
 		"id": 1224850,
@@ -61716,10 +61818,10 @@
 		"version": "0.3.0"
 	},
 	{
-		"id": 1225959,
+		"id": 1235101,
 		"pluginId": 36331,
 		"pluginXmlId": "io.sec1.security",
-		"version": "0.3.4"
+		"version": "0.3.5"
 	},
 	{
 		"id": 1229064,
@@ -61734,10 +61836,16 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1228086,
+		"id": 1225530,
+		"pluginId": 36339,
+		"pluginXmlId": "io.kestra.jetbrains",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234407,
 		"pluginId": 36340,
 		"pluginXmlId": "com.jpage4500.hubitat",
-		"version": "26.11.24-1629"
+		"version": "26.12.8-1545"
 	},
 	{
 		"id": 1231816,
@@ -61770,10 +61878,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232786,
+		"id": 1234789,
 		"pluginId": 36347,
 		"pluginXmlId": "io.github.woodfishhhh.woodfishtheme",
-		"version": "8.4.0"
+		"version": "8.6.0"
 	},
 	{
 		"id": 1229397,
@@ -61782,10 +61890,10 @@
 		"version": "0.4.2"
 	},
 	{
-		"id": 1232669,
+		"id": 1233057,
 		"pluginId": 36350,
 		"pluginXmlId": "dev.jetplugins.lean",
-		"version": "2026.0.9"
+		"version": "2026.0.10"
 	},
 	{
 		"id": 1225892,
@@ -61866,10 +61974,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232750,
+		"id": 1234164,
 		"pluginId": 36366,
 		"pluginXmlId": "com.cyber0xfe.muya.markdown",
-		"version": "0.1.2"
+		"version": "0.1.3"
 	},
 	{
 		"id": 1226509,
@@ -61950,6 +62058,18 @@
 		"version": "1.0.0"
 	},
 	{
+		"id": 1233139,
+		"pluginId": 36390,
+		"pluginXmlId": "com.acedatacloud.mcp.happyhorse",
+		"version": "2026.12.7.0"
+	},
+	{
+		"id": 1233140,
+		"pluginId": 36391,
+		"pluginXmlId": "com.acedatacloud.mcp.gptimage",
+		"version": "2026.12.7.0"
+	},
+	{
 		"id": 1226797,
 		"pluginId": 36392,
 		"pluginXmlId": "dev.phonepool.studio",
@@ -61992,10 +62112,10 @@
 		"version": "2026.1.4"
 	},
 	{
-		"id": 1231663,
+		"id": 1234799,
 		"pluginId": 36403,
 		"pluginXmlId": "io.github.sandritsch91.smarty",
-		"version": "0.2.7"
+		"version": "0.2.8"
 	},
 	{
 		"id": 1230804,
@@ -62010,10 +62130,10 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1227141,
+		"id": 1235145,
 		"pluginId": 36407,
 		"pluginXmlId": "dev.anton.pulsing",
-		"version": "0.2.1"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1227293,
@@ -62028,10 +62148,10 @@
 		"version": "2026.1.0"
 	},
 	{
-		"id": 1230826,
+		"id": 1234495,
 		"pluginId": 36412,
 		"pluginXmlId": "com.optona.mydebug",
-		"version": "0.2.1"
+		"version": "0.2.2"
 	},
 	{
 		"id": 1229828,
@@ -62094,10 +62214,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1228002,
+		"id": 1234390,
 		"pluginId": 36430,
 		"pluginXmlId": "io.github.devsentinellabs.depguard",
-		"version": "0.1.0"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1228003,
@@ -62118,10 +62238,10 @@
 		"version": "0.3.4"
 	},
 	{
-		"id": 1230829,
+		"id": 1233869,
 		"pluginId": 36435,
 		"pluginXmlId": "mibol.bookmarks",
-		"version": "2026.1.8"
+		"version": "2026.1.9"
 	},
 	{
 		"id": 1230805,
@@ -62160,6 +62280,12 @@
 		"version": "2.2.5-261"
 	},
 	{
+		"id": 1233709,
+		"pluginId": 36443,
+		"pluginXmlId": "org.vidbg",
+		"version": "1.0.1-alpha"
+	},
+	{
 		"id": 1228201,
 		"pluginId": 36445,
 		"pluginXmlId": "etalii.adp",
@@ -62184,10 +62310,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1229084,
+		"id": 1234822,
 		"pluginId": 36450,
 		"pluginXmlId": "com.gramshift.xlsxviewer",
-		"version": "2026.1.1"
+		"version": "2026.1.2"
 	},
 	{
 		"id": 1230269,
@@ -62202,10 +62328,16 @@
 		"version": "0.2.21"
 	},
 	{
-		"id": 1231479,
+		"id": 1228242,
+		"pluginId": 36454,
+		"pluginXmlId": "dev.fumulabo.csv",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1235107,
 		"pluginId": 36457,
 		"pluginXmlId": "com.github.ideanovel.reader",
-		"version": "1.0.41"
+		"version": "1.0.58"
 	},
 	{
 		"id": 1228334,
@@ -62226,10 +62358,10 @@
 		"version": "2.1.0"
 	},
 	{
-		"id": 1230420,
+		"id": 1234756,
 		"pluginId": 36463,
 		"pluginXmlId": "com.vimninja.jetbrains",
-		"version": "1.0.2"
+		"version": "1.1.0"
 	},
 	{
 		"id": 1228424,
@@ -62238,10 +62370,10 @@
 		"version": "0.1.11"
 	},
 	{
-		"id": 1230600,
+		"id": 1233794,
 		"pluginId": 36467,
 		"pluginXmlId": "com.brightdeskapps.mermaidpreview",
-		"version": "1.0.2"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1228483,
@@ -62292,10 +62424,10 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1232861,
+		"id": 1233108,
 		"pluginId": 36479,
 		"pluginXmlId": "com.fabianomello.testsentinel",
-		"version": "1.4.0"
+		"version": "1.4.1"
 	},
 	{
 		"id": 1230293,
@@ -62304,16 +62436,16 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1230920,
+		"id": 1232111,
 		"pluginId": 36485,
 		"pluginXmlId": "dev.batchsmith",
-		"version": "1.2.0"
+		"version": "1.3.1"
 	},
 	{
-		"id": 1232774,
+		"id": 1234448,
 		"pluginId": 36486,
 		"pluginXmlId": "com.dr5hx.vfox.integrator",
-		"version": "1.1.5"
+		"version": "1.1.6"
 	},
 	{
 		"id": 1228735,
@@ -62454,6 +62586,12 @@
 		"version": "1.2.0"
 	},
 	{
+		"id": 1232098,
+		"pluginId": 36522,
+		"pluginXmlId": "com.ahmadriza.symlinkteleport",
+		"version": "0.0.1"
+	},
+	{
 		"id": 1229292,
 		"pluginId": 36524,
 		"pluginXmlId": "com.gramshift.mdbviewer",
@@ -62466,10 +62604,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1231399,
+		"id": 1232969,
 		"pluginId": 36527,
 		"pluginXmlId": "com.trophyapps.languagepack.vi",
-		"version": "2026.2.7"
+		"version": "2026.2.8"
 	},
 	{
 		"id": 1231757,
@@ -62508,22 +62646,22 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1229457,
+		"id": 1234786,
 		"pluginId": 36542,
 		"pluginXmlId": "com.getaktar.jetbrains",
-		"version": "0.1.0"
+		"version": "0.1.2"
 	},
 	{
-		"id": 1230864,
+		"id": 1234496,
 		"pluginId": 36543,
 		"pluginXmlId": "com.optona.servicestream",
-		"version": "0.1.4"
+		"version": "0.1.5"
 	},
 	{
-		"id": 1232424,
+		"id": 1233070,
 		"pluginId": 36548,
 		"pluginXmlId": "stau.metro",
-		"version": "0.1.2"
+		"version": "0.1.3"
 	},
 	{
 		"id": 1230872,
@@ -62574,16 +62712,22 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1232079,
+		"id": 1234859,
 		"pluginId": 36559,
 		"pluginXmlId": "ai-agent-dashboard",
-		"version": "1.2.9"
+		"version": "1.4.33"
 	},
 	{
 		"id": 1231402,
 		"pluginId": 36562,
 		"pluginXmlId": "com.superioractors.nasm",
 		"version": "1.0.1"
+	},
+	{
+		"id": 1229868,
+		"pluginId": 36563,
+		"pluginXmlId": "com.ledgerkite.buildkite",
+		"version": "0.1.0"
 	},
 	{
 		"id": 1232372,
@@ -62604,10 +62748,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1230102,
+		"id": 1234498,
 		"pluginId": 36568,
 		"pluginXmlId": "com.optona.configmanagement",
-		"version": "0.2.1"
+		"version": "0.2.2"
 	},
 	{
 		"id": 1229979,
@@ -62706,6 +62850,12 @@
 		"version": "0.2.0"
 	},
 	{
+		"id": 1234003,
+		"pluginId": 36616,
+		"pluginXmlId": "io.github.quyann.quickprojectswitcher",
+		"version": "1.0.1"
+	},
+	{
 		"id": 1230382,
 		"pluginId": 36619,
 		"pluginXmlId": "com.gaicode.certsmith",
@@ -62718,10 +62868,10 @@
 		"version": "0.3.1"
 	},
 	{
-		"id": 1232178,
+		"id": 1233100,
 		"pluginId": 36621,
 		"pluginXmlId": "com.asgerjon.comp1337",
-		"version": "0.2.0"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1230445,
@@ -62766,10 +62916,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1230545,
+		"id": 1234911,
 		"pluginId": 36632,
 		"pluginXmlId": "sjorsverhoef.bigbicep",
-		"version": "0.1.0"
+		"version": "0.1.2"
 	},
 	{
 		"id": 1231291,
@@ -62784,16 +62934,28 @@
 		"version": "1.0.2"
 	},
 	{
-		"id": 1232712,
+		"id": 1230761,
+		"pluginId": 36636,
+		"pluginXmlId": "com.devwords.dictionary",
+		"version": "1.0.3"
+	},
+	{
+		"id": 1233094,
 		"pluginId": 36637,
 		"pluginXmlId": "cool.nofish.unity-tools",
-		"version": "1.0.3"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1230861,
 		"pluginId": 36638,
 		"pluginXmlId": "com.digiverse.caddyfilepro",
 		"version": "1.0.1"
+	},
+	{
+		"id": 1231761,
+		"pluginId": 36639,
+		"pluginXmlId": "dev.websign.sillbeam",
+		"version": "0.1.1"
 	},
 	{
 		"id": 1230718,
@@ -62832,16 +62994,16 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231180,
+		"id": 1233363,
 		"pluginId": 36647,
 		"pluginXmlId": "dev.fenbi.idea.practice",
-		"version": "1.1.3"
+		"version": "1.1.4"
 	},
 	{
-		"id": 1230836,
+		"id": 1234497,
 		"pluginId": 36648,
 		"pluginXmlId": "com.optona.portkiller",
-		"version": "0.1.0"
+		"version": "0.1.1"
 	},
 	{
 		"id": 1230849,
@@ -62850,10 +63012,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231192,
+		"id": 1234771,
 		"pluginId": 36651,
 		"pluginXmlId": "com.gitlab.mr.counter",
-		"version": "1.3.0"
+		"version": "1.4.0"
 	},
 	{
 		"id": 1230854,
@@ -62868,10 +63030,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1230877,
+		"id": 1234499,
 		"pluginId": 36654,
 		"pluginXmlId": "com.optona.multiserver",
-		"version": "0.1.0"
+		"version": "0.1.1"
 	},
 	{
 		"id": 1230878,
@@ -62910,6 +63072,12 @@
 		"version": "0.13.4"
 	},
 	{
+		"id": 1234866,
+		"pluginId": 36663,
+		"pluginXmlId": "com.javageeks.loglight",
+		"version": "0.3.1"
+	},
+	{
 		"id": 1231750,
 		"pluginId": 36664,
 		"pluginXmlId": "com.abhisekp.spritesheetexplorer",
@@ -62922,10 +63090,10 @@
 		"version": "0.1.4"
 	},
 	{
-		"id": 1231657,
+		"id": 1235089,
 		"pluginId": 36667,
 		"pluginXmlId": "com.github.markdowninteract",
-		"version": "0.1.12"
+		"version": "0.1.13"
 	},
 	{
 		"id": 1231478,
@@ -62940,10 +63108,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231261,
+		"id": 1235140,
 		"pluginId": 36671,
 		"pluginXmlId": "com.redisworkbench.plugin",
-		"version": "2026.1.0"
+		"version": "2026.1.1"
 	},
 	{
 		"id": 1231227,
@@ -62952,10 +63120,16 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1231262,
+		"id": 1233510,
+		"pluginId": 36673,
+		"pluginXmlId": "io.lingway.langpack.fr",
+		"version": "1.0.26200"
+	},
+	{
+		"id": 1234971,
 		"pluginId": 36675,
 		"pluginXmlId": "org.stacksaga.ide",
-		"version": "1.0.2"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1231289,
@@ -62976,10 +63150,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232256,
+		"id": 1233500,
 		"pluginId": 36679,
 		"pluginXmlId": "com.zydeno.signmatch",
-		"version": "1.0.5"
+		"version": "1.0.6"
 	},
 	{
 		"id": 1231340,
@@ -62988,10 +63162,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232251,
+		"id": 1233480,
 		"pluginId": 36681,
 		"pluginXmlId": "com.zydeno.testdelta",
-		"version": "1.0.3"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1232123,
@@ -63018,10 +63192,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1232254,
+		"id": 1233479,
 		"pluginId": 36686,
 		"pluginXmlId": "com.zydeno.csvdelta",
-		"version": "1.0.3"
+		"version": "1.0.4"
 	},
 	{
 		"id": 1231409,
@@ -63048,22 +63222,76 @@
 		"version": "0.1.2"
 	},
 	{
+		"id": 1233481,
+		"pluginId": 36692,
+		"pluginXmlId": "com.zydeno.localedelta",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1231395,
+		"pluginId": 36693,
+		"pluginXmlId": "com.gravicode.rustzor",
+		"version": "0.1.1"
+	},
+	{
+		"id": 1231982,
+		"pluginId": 36694,
+		"pluginXmlId": "com.macstab.glassbox",
+		"version": "1.1.0"
+	},
+	{
 		"id": 1231401,
 		"pluginId": 36695,
 		"pluginXmlId": "com.karelialabs.coffee",
 		"version": "2026.2.0"
 	},
 	{
-		"id": 1231443,
+		"id": 1231432,
+		"pluginId": 36701,
+		"pluginXmlId": "com.aicontextpacker.plugin",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234813,
 		"pluginId": 36702,
 		"pluginXmlId": "dev.ediprism.xpt",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1231492,
+		"pluginId": 36708,
+		"pluginXmlId": "com.zydeno.ignorewhy",
 		"version": "1.0.0"
+	},
+	{
+		"id": 1231622,
+		"pluginId": 36721,
+		"pluginXmlId": "com.zydeno.lockfilecompare",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1231692,
+		"pluginId": 36733,
+		"pluginXmlId": "dev.schweppe.terminal-clean-copy",
+		"version": "0.1.0"
 	},
 	{
 		"id": 1231723,
 		"pluginId": 36735,
 		"pluginXmlId": "com.digiverse.logstash",
 		"version": "1.0.0"
+	},
+	{
+		"id": 1232698,
+		"pluginId": 36736,
+		"pluginXmlId": "de.ftpstudio",
+		"version": "26.12.024"
+	},
+	{
+		"id": 1233630,
+		"pluginId": 36742,
+		"pluginXmlId": "co.vigilans.godofemacs",
+		"version": "1.0.1"
 	},
 	{
 		"id": 1231768,
@@ -63094,5 +63322,623 @@
 		"pluginId": 36747,
 		"pluginXmlId": "com.npcoding.cfdcasefiles",
 		"version": "1.0.0"
+	},
+	{
+		"id": 1233467,
+		"pluginId": 36748,
+		"pluginXmlId": "com.github.baileyseye.branchcommitmessage",
+		"version": "1.1.1"
+	},
+	{
+		"id": 1231807,
+		"pluginId": 36754,
+		"pluginXmlId": "dev.rowcrane",
+		"version": "0.2.0"
+	},
+	{
+		"id": 1231829,
+		"pluginId": 36755,
+		"pluginXmlId": "dev.fandiidnaf.arbeditorintellij",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1231945,
+		"pluginId": 36766,
+		"pluginXmlId": "moe.fidorial.mcaviewer",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1231965,
+		"pluginId": 36773,
+		"pluginXmlId": "com.dabkowski.mvnmoduleshortener.maven-module-name-shortener",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1231973,
+		"pluginId": 36774,
+		"pluginXmlId": "io.github.grigala.git-config-done-right",
+		"version": "1.1.0"
+	},
+	{
+		"id": 1234350,
+		"pluginId": 36786,
+		"pluginXmlId": "org.phplrt.jetbrains-plugin",
+		"version": "1.1.1"
+	},
+	{
+		"id": 1232022,
+		"pluginId": 36788,
+		"pluginXmlId": "local.source.replay",
+		"version": "1.4.2"
+	},
+	{
+		"id": 1233351,
+		"pluginId": 36789,
+		"pluginXmlId": "com.github.unclesam-ly.dark-modern-carbon",
+		"version": "1.1.2"
+	},
+	{
+		"id": 1233504,
+		"pluginId": 36790,
+		"pluginXmlId": "io.github.alibi85.bladerunner",
+		"version": "1.0.3"
+	},
+	{
+		"id": 1232127,
+		"pluginId": 36796,
+		"pluginXmlId": "dev.rustwhere.namhoang31",
+		"version": "0.1.6"
+	},
+	{
+		"id": 1234144,
+		"pluginId": 36802,
+		"pluginXmlId": "com.custompush.multibranch",
+		"version": "1.2.4"
+	},
+	{
+		"id": 1232130,
+		"pluginId": 36808,
+		"pluginXmlId": "io.github.radblstr.claudetabs",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232166,
+		"pluginId": 36814,
+		"pluginXmlId": "kotco.pathlink",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232167,
+		"pluginId": 36815,
+		"pluginXmlId": "kotco.utilhue",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232201,
+		"pluginId": 36816,
+		"pluginXmlId": "io.allswap.address-validator",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234502,
+		"pluginId": 36817,
+		"pluginXmlId": "codes.qdbp.Prismatic",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1232670,
+		"pluginId": 36818,
+		"pluginXmlId": "com.randombackground",
+		"version": "1.0.1"
+	},
+	{
+		"id": 1233515,
+		"pluginId": 36820,
+		"pluginXmlId": "io.lingway.langpack.es",
+		"version": "1.0.26200"
+	},
+	{
+		"id": 1234919,
+		"pluginId": 36821,
+		"pluginXmlId": "crypto-chart-background",
+		"version": "1.0.3"
+	},
+	{
+		"id": 1233355,
+		"pluginId": 36822,
+		"pluginXmlId": "io.github.mohitgoel188.dbmlstudio",
+		"version": "0.4.2"
+	},
+	{
+		"id": 1232274,
+		"pluginId": 36823,
+		"pluginXmlId": "com.zydeno.envlayers",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232604,
+		"pluginId": 36825,
+		"pluginXmlId": "dev.jetplugins.roc",
+		"version": "2026.0.2"
+	},
+	{
+		"id": 1232326,
+		"pluginId": 36828,
+		"pluginXmlId": "io.github.donquixote.twigtagbackgrounds",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1232351,
+		"pluginId": 36837,
+		"pluginXmlId": "io.github.donquixote.codeblockarcs",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234887,
+		"pluginId": 36843,
+		"pluginXmlId": "app.osmosoft.service-visualizer",
+		"version": "0.2.19"
+	},
+	{
+		"id": 1234662,
+		"pluginId": 37039,
+		"pluginXmlId": "com.devuloopers.knet.androidstudio",
+		"version": "0.2.4"
+	},
+	{
+		"id": 1235105,
+		"pluginId": 37042,
+		"pluginXmlId": "zigdym.zig-did-you-mean",
+		"version": "0.15.3"
+	},
+	{
+		"id": 1232691,
+		"pluginId": 37043,
+		"pluginXmlId": "com.xiaolvpuzi.tool.smartinputpro.chinese",
+		"version": "2.4.6"
+	},
+	{
+		"id": 1233964,
+		"pluginId": 37045,
+		"pluginXmlId": "com.yangvis.aicommit",
+		"version": "0.5.1"
+	},
+	{
+		"id": 1232721,
+		"pluginId": 37046,
+		"pluginXmlId": "io.github.aadithyakl.grokmap",
+		"version": "0.8.3"
+	},
+	{
+		"id": 1234372,
+		"pluginId": 37047,
+		"pluginXmlId": "dev.dshstudio.jetbrains",
+		"version": "0.1.4"
+	},
+	{
+		"id": 1233532,
+		"pluginId": 37048,
+		"pluginXmlId": "community.flock.dsl",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234961,
+		"pluginId": 37050,
+		"pluginXmlId": "io.github.abhishekkundu25.turtle-lsp",
+		"version": "0.25.0"
+	},
+	{
+		"id": 1234896,
+		"pluginId": 37051,
+		"pluginXmlId": "net.gmmhub.nginx",
+		"version": "0.2.2"
+	},
+	{
+		"id": 1233058,
+		"pluginId": 37053,
+		"pluginXmlId": "cn.com.twoke.plugins.mybatis-plus-log",
+		"version": "1.4.8"
+	},
+	{
+		"id": 1234890,
+		"pluginId": 37054,
+		"pluginXmlId": "net.gmmhub.caddy",
+		"version": "0.1.2"
+	},
+	{
+		"id": 1232772,
+		"pluginId": 37055,
+		"pluginXmlId": "io.github.iri-dev.iri-theme",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232781,
+		"pluginId": 37056,
+		"pluginXmlId": "de.zer0ne.gcode",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232783,
+		"pluginId": 37057,
+		"pluginXmlId": "de.zer0ne.fountain",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232785,
+		"pluginId": 37058,
+		"pluginXmlId": "de.zer0ne.lilypond",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232787,
+		"pluginId": 37059,
+		"pluginXmlId": "de.zer0ne.subtitles",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232788,
+		"pluginId": 37060,
+		"pluginXmlId": "de.zer0ne.abc",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232789,
+		"pluginId": 37061,
+		"pluginXmlId": "de.zer0ne.autolisp",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232791,
+		"pluginId": 37062,
+		"pluginXmlId": "de.zer0ne.branchesbydate",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232792,
+		"pluginId": 37063,
+		"pluginXmlId": "de.zer0ne.afterlaunch",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232803,
+		"pluginId": 37064,
+		"pluginXmlId": "com.gramshift.spotbugsrunner",
+		"version": "2026.1.0"
+	},
+	{
+		"id": 1232804,
+		"pluginId": 37065,
+		"pluginXmlId": "dev.kerfcss.kerf",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234453,
+		"pluginId": 37066,
+		"pluginXmlId": "com.creatormc.DSHJetbrainsPlugin",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1232832,
+		"pluginId": 37067,
+		"pluginXmlId": "com.gramshift.mojo",
+		"version": "2026.1.0"
+	},
+	{
+		"id": 1235138,
+		"pluginId": 37068,
+		"pluginXmlId": "seunggabi.agent-tabs",
+		"version": "1.8.0"
+	},
+	{
+		"id": 1233018,
+		"pluginId": 37069,
+		"pluginXmlId": "io.github.eurror.vscodeblackmodern",
+		"version": "1.0.1"
+	},
+	{
+		"id": 1234901,
+		"pluginId": 37070,
+		"pluginXmlId": "net.gmmhub.traefik",
+		"version": "0.2.2"
+	},
+	{
+		"id": 1234371,
+		"pluginId": 37072,
+		"pluginXmlId": "com.slopsensei",
+		"version": "0.8.0"
+	},
+	{
+		"id": 1234429,
+		"pluginId": 37074,
+		"pluginXmlId": "com.zydeno.eolcheck",
+		"version": "1.0.3"
+	},
+	{
+		"id": 1232888,
+		"pluginId": 37075,
+		"pluginXmlId": "dev.batchsmith.pwsh",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1232930,
+		"pluginId": 37080,
+		"pluginXmlId": "io.github.haoyanbing.agyide",
+		"version": "0.0.2"
+	},
+	{
+		"id": 1232966,
+		"pluginId": 37105,
+		"pluginXmlId": "io.github.donquixote.drupalpsr4",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1232990,
+		"pluginId": 37106,
+		"pluginXmlId": "io.github.lagudafuadtosin.settingscarry",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233022,
+		"pluginId": 37107,
+		"pluginXmlId": "com.jazzykid.ile-oyo-theme",
+		"version": "0.3.2"
+	},
+	{
+		"id": 1233043,
+		"pluginId": 37109,
+		"pluginXmlId": "com.digiverse.logrelay",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233052,
+		"pluginId": 37110,
+		"pluginXmlId": "io.paymos.jetbrains",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233080,
+		"pluginId": 37111,
+		"pluginXmlId": "io.github.ragekitphp.ragekit",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1233132,
+		"pluginId": 37113,
+		"pluginXmlId": "com.acedatacloud.mcp.aichat",
+		"version": "2026.12.7.0"
+	},
+	{
+		"id": 1233136,
+		"pluginId": 37114,
+		"pluginXmlId": "com.acedatacloud.mcp.qwenimage",
+		"version": "2026.12.7.0"
+	},
+	{
+		"id": 1233149,
+		"pluginId": 37115,
+		"pluginXmlId": "com.acedatacloud.mcp.openai",
+		"version": "2026.12.7.0"
+	},
+	{
+		"id": 1233189,
+		"pluginId": 37117,
+		"pluginXmlId": "seunggabi.window-tabs",
+		"version": "0.1.1"
+	},
+	{
+		"id": 1233199,
+		"pluginId": 37118,
+		"pluginXmlId": "com.redfox.adbdoctor",
+		"version": "2.1.0"
+	},
+	{
+		"id": 1234199,
+		"pluginId": 37120,
+		"pluginXmlId": "io.github.srcdbgr.cfc",
+		"version": "0.2.2"
+	},
+	{
+		"id": 1233250,
+		"pluginId": 37121,
+		"pluginXmlId": "io.github.mlehmoine.wrangler",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234428,
+		"pluginId": 37123,
+		"pluginXmlId": "com.zydeno.imagediff",
+		"version": "1.0.1"
+	},
+	{
+		"id": 1233316,
+		"pluginId": 37124,
+		"pluginXmlId": "com.plancaliber.imperial-cad",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234681,
+		"pluginId": 37126,
+		"pluginXmlId": "io.github.slg1119.rabbitmq-visualizer",
+		"version": "2.0.1"
+	},
+	{
+		"id": 1233425,
+		"pluginId": 37127,
+		"pluginXmlId": "com.visualpdfdiff.plugin",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233542,
+		"pluginId": 37128,
+		"pluginXmlId": "net.aivory.helper.astro",
+		"version": "2027.1.2"
+	},
+	{
+		"id": 1233494,
+		"pluginId": 37132,
+		"pluginXmlId": "com.snehakaruturi.owlwatch",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233561,
+		"pluginId": 37134,
+		"pluginXmlId": "net.aivory.helper.hugo",
+		"version": "2027.1.0"
+	},
+	{
+		"id": 1233622,
+		"pluginId": 37135,
+		"pluginXmlId": "top.sanzio.jetbrains.plugin.maven",
+		"version": "2.1"
+	},
+	{
+		"id": 1233678,
+		"pluginId": 37136,
+		"pluginXmlId": "com.xetren.artclass",
+		"version": "0.6.69"
+	},
+	{
+		"id": 1233625,
+		"pluginId": 37137,
+		"pluginXmlId": "net.aivory.helper.eleventy",
+		"version": "2027.1.0"
+	},
+	{
+		"id": 1233628,
+		"pluginId": 37139,
+		"pluginXmlId": "net.aivory.helper.kirby",
+		"version": "2027.1.0"
+	},
+	{
+		"id": 1234757,
+		"pluginId": 37143,
+		"pluginXmlId": "com.mbobka.checklist",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1233680,
+		"pluginId": 37145,
+		"pluginXmlId": "dev.jasontorres.candy-cane-snowfall",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1233681,
+		"pluginId": 37146,
+		"pluginXmlId": "ai.roticagas.justawhisper",
+		"version": "0.1.1"
+	},
+	{
+		"id": 1233730,
+		"pluginId": 37148,
+		"pluginXmlId": "com.github.loopmanuel.liquideye",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234470,
+		"pluginId": 37149,
+		"pluginXmlId": "dev.hunkweave.jetbrains",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234761,
+		"pluginId": 37150,
+		"pluginXmlId": "com.vaderdev.teal",
+		"version": "0.12.1"
+	},
+	{
+		"id": 1234002,
+		"pluginId": 37153,
+		"pluginXmlId": "com.jienow.claude.theme",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1234503,
+		"pluginId": 37155,
+		"pluginXmlId": "com.zydeno.themes.bronvane",
+		"version": "1.0.1"
+	},
+	{
+		"id": 1234119,
+		"pluginId": 37156,
+		"pluginXmlId": "com.npcoding.mlirfiles",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234143,
+		"pluginId": 37157,
+		"pluginXmlId": "org.silentboy.fileexporter",
+		"version": "1.0.1"
+	},
+	{
+		"id": 1234255,
+		"pluginId": 37160,
+		"pluginXmlId": "dev.coolbreeze.vuelite",
+		"version": "1.0.0.26120801"
+	},
+	{
+		"id": 1234278,
+		"pluginId": 37165,
+		"pluginXmlId": "com.hamdiwanis.d2",
+		"version": "0.1.0"
+	},
+	{
+		"id": 1235185,
+		"pluginId": 37166,
+		"pluginXmlId": "dev.terminalflow",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234815,
+		"pluginId": 37167,
+		"pluginXmlId": "dev.ediprism.cda",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1234816,
+		"pluginId": 37168,
+		"pluginXmlId": "dev.ediprism.odx",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1234817,
+		"pluginId": 37169,
+		"pluginXmlId": "dev.ediprism.scl",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1234408,
+		"pluginId": 37171,
+		"pluginXmlId": "top.nierqiaodov.steamwallpaper",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234819,
+		"pluginId": 37172,
+		"pluginXmlId": "dev.ediprism.nodeset",
+		"version": "1.0.2"
+	},
+	{
+		"id": 1234432,
+		"pluginId": 37175,
+		"pluginXmlId": "com.mediatourl.jetbrains",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234471,
+		"pluginId": 37178,
+		"pluginXmlId": "com.zydeno.themes.lithanne",
+		"version": "1.0.0"
+	},
+	{
+		"id": 1234996,
+		"pluginId": 37201,
+		"pluginXmlId": "com.gramshift.bbreview",
+		"version": "2026.1.1"
+	},
+	{
+		"id": 1234921,
+		"pluginId": 37205,
+		"pluginXmlId": "dev.sheetdiff.plugin",
+		"version": "1.0.3"
 	}
 ]

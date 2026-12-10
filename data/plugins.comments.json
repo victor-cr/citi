@@ -32555,6 +32555,7 @@
 	"ai.agentreviewnotes": [],
 	"ai.aletyx.automation-design": [],
 	"ai.astha.scantheplanet.idea": [],
+	"ai.basedrive.vscodeembed": [],
 	"ai.blackbox.jetbrains": [
 		{
 			"author": {
@@ -33528,6 +33529,7 @@
 	"ai.poolside.assistant": [],
 	"ai.qaeverest.jetbrains": [],
 	"ai.qwiet.jetbrains": [],
+	"ai.roticagas.justawhisper": [],
 	"ai.saffron.jetbrains": [],
 	"ai.sanakan.fugu.idea": [],
 	"ai.specdd.idea": [],
@@ -35614,6 +35616,7 @@
 	"app.netlify.joaovanzuita/": [],
 	"app.oreshkov.delva": [],
 	"app.oreshkov.kmp.wizard": [],
+	"app.osmosoft.service-visualizer": [],
 	"app.pieces.plugins.jetbrains": [
 		{
 			"author": {
@@ -43779,6 +43782,7 @@
 			"rating": 5
 		}
 	],
+	"cn.com.twoke.plugins.mybatis-plus-log": [],
 	"cn.cpoet.jpatcher": [
 		{
 			"author": {
@@ -49753,6 +49757,7 @@
 	],
 	"co.uk.androidalliance.plugin.dpad": [],
 	"co.uk.owenrumney.boltdb-explorer-intellij": [],
+	"co.vigilans.godofemacs": [],
 	"code-light-theme": [],
 	"code-review-plus": [],
 	"code-sticker": [],
@@ -50102,6 +50107,7 @@
 	],
 	"codes.kodo": [],
 	"codes.konstantin.containerinspector": [],
+	"codes.qdbp.Prismatic": [],
 	"codes.rudolph.idea.cfg": [],
 	"codes.vg.better-kotlin-java-completion": [],
 	"codex.appserver.manager": [
@@ -52841,7 +52847,21 @@
 	"com.abuscom.infisicalplugin.InfisicalPlugin": [],
 	"com.accenture.java.formatter": [],
 	"com.access.IndentScope": [],
+	"com.acedatacloud.mcp.acedatacloud": [],
+	"com.acedatacloud.mcp.acemusic": [],
+	"com.acedatacloud.mcp.aichat": [],
+	"com.acedatacloud.mcp.face": [],
+	"com.acedatacloud.mcp.fish": [],
+	"com.acedatacloud.mcp.gptimage": [],
+	"com.acedatacloud.mcp.grok": [],
 	"com.acedatacloud.mcp.hailuo": [],
+	"com.acedatacloud.mcp.happyhorse": [],
+	"com.acedatacloud.mcp.kling": [],
+	"com.acedatacloud.mcp.minimax": [],
+	"com.acedatacloud.mcp.openai": [],
+	"com.acedatacloud.mcp.producer": [],
+	"com.acedatacloud.mcp.qwenimage": [],
+	"com.acedatacloud.mcp.wan": [],
 	"com.acme.ticketrepoanalyzer": [],
 	"com.acooly.plugin": [],
 	"com.acorn.codex.tabs": [],
@@ -53768,6 +53788,7 @@
 	"com.agomuseum.nginxlens": [],
 	"com.agustinbanchio.excalidraw": [],
 	"com.agy.assistant": [],
+	"com.ahmadriza.symlinkteleport": [],
 	"com.ahmed3elshaer.true-black-theme": [
 		{
 			"author": {
@@ -54605,6 +54626,7 @@
 		}
 	],
 	"com.aicommitmessage": [],
+	"com.aicontextpacker.plugin": [],
 	"com.aidimag.plugin": [],
 	"com.aifbd.arms": [],
 	"com.aigit": [],
@@ -58004,6 +58026,40 @@
 	],
 	"com.android.tools.idea.smali": [],
 	"com.android.wills.wills": [],
+	"com.androidbolts.fluttergenerator.FCCG": [
+		{
+			"author": {
+				"id": "25502b7f-0def-40b0-97fd-99bac3705206",
+				"link": "/author/25502b7f-0def-40b0-97fd-99bac3705206",
+				"name": "Tank Raj"
+			},
+			"cdate": "1722874207000",
+			"comment": "<p>Great plugin!!</p>\n",
+			"id": 103701,
+			"plugin": {
+				"id": 24360,
+				"link": "/plugin/24360-flutter-clean-code-generator",
+				"name": "Flutter Clean Code Generator"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "aa554dc9-fb3d-483f-85d7-4a58564388b3",
+				"link": "/author/aa554dc9-fb3d-483f-85d7-4a58564388b3",
+				"name": "Sukant Rajkarnikar"
+			},
+			"cdate": "1718278769000",
+			"comment": "<p>This plugin in amazing! It has saved so much of my time by creating all the required files and folders simply by entering the name of the feature. Genius!</p>\n",
+			"id": 101880,
+			"plugin": {
+				"id": 24360,
+				"link": "/plugin/24360-flutter-clean-code-generator",
+				"name": "Flutter Clean Code Generator"
+			},
+			"rating": 5
+		}
+	],
 	"com.andy.wang": [],
 	"com.andygu.SqliteRemote": [
 		{
@@ -76040,6 +76096,7 @@
 	],
 	"com.creamgod45.tera.studio": [],
 	"com.creativeit.merkzeug": [],
+	"com.creatormc.DSHJetbrainsPlugin": [],
 	"com.crhistianm.netrwoon": [],
 	"com.crickcoder.ide": [],
 	"com.criticalrange.hytaledev": [],
@@ -77019,6 +77076,7 @@
 		}
 	],
 	"com.custom.plugin.mylog": [],
+	"com.custompush.multibranch": [],
 	"com.cxh.camelcase": [],
 	"com.cxj.plugin.show-in-explorer": [],
 	"com.cybedefend.jetbrains": [],
@@ -77244,6 +77302,7 @@
 	"com.cztctl.dsl": [],
 	"com.czwei.SvnMavenBuild": [],
 	"com.d1vivek.JksGeneratorPlugin": [],
+	"com.dabkowski.mvnmoduleshortener.maven-module-name-shortener": [],
 	"com.daidi.gitai": [
 		{
 			"author": {
@@ -81465,6 +81524,7 @@
 		}
 	],
 	"com.devtoolkit.scratchpad": [],
+	"com.devuloopers.knet.androidstudio": [],
 	"com.devwook.copy_path_helper": [
 		{
 			"author": {
@@ -81499,6 +81559,7 @@
 			"rating": 5
 		}
 	],
+	"com.devwords.dictionary": [],
 	"com.devworkspace.launcher.idea.bridge": [],
 	"com.devwrapped.jetbrains": [],
 	"com.devxhub.cron-explainer": [],
@@ -82116,6 +82177,7 @@
 	"com.digiverse.caddyfilepro": [],
 	"com.digiverse.jsonnet": [],
 	"com.digiverse.keyatlas": [],
+	"com.digiverse.logrelay": [],
 	"com.digiverse.logstash": [],
 	"com.digoso.jbwindowmanager": [],
 	"com.dilongdann.quickrun": [
@@ -94962,6 +95024,7 @@
 	"com.github.backbone81.golr": [],
 	"com.github.backlogmd.plugin": [],
 	"com.github.badfalcon.backlog": [],
+	"com.github.baileyseye.branchcommitmessage": [],
 	"com.github.balintrudas.avro-random-generator": [
 		{
 			"author": {
@@ -104409,6 +104472,7 @@
 		}
 	],
 	"com.github.golmschenk.intellijdisablepythondebugconsolebydefault": [],
+	"com.github.gomes.externalcommanddatabaseauth": [],
 	"com.github.griffithh.sql1line": [],
 	"com.github.gupeng.ainaming": [],
 	"com.github.gurjot1142.codecricket": [],
@@ -111563,6 +111627,7 @@
 		}
 	],
 	"com.github.lonre.gruvbox-islands-theme": [],
+	"com.github.loopmanuel.liquideye": [],
 	"com.github.loosheng.intellijvitessetheme": [
 		{
 			"author": {
@@ -113992,6 +114057,7 @@
 	],
 	"com.github.nbugash.mdbookviewerplugin": [],
 	"com.github.newnovicechen.zhihureader": [],
+	"com.github.nfzsh.intellijrancherplugin": [],
 	"com.github.nghiatm.robotframeworkplugin": [
 		{
 			"author": {
@@ -118646,6 +118712,7 @@
 			"rating": 5
 		}
 	],
+	"com.github.shehans.rustandroid": [],
 	"com.github.shenweijie.vim-leap": [],
 	"com.github.shifeng0110.dwallpaper": [],
 	"com.github.shiningpluto.claudeusage": [],
@@ -122143,6 +122210,7 @@
 	"com.github.ubaldolp.ansitranscriptcleaner": [],
 	"com.github.unclepomedev.houdinivexassist": [],
 	"com.github.unclepomedev.ronassist": [],
+	"com.github.unclesam-ly.dark-modern-carbon": [],
 	"com.github.unscientificjszhai.geminiclijetbrainsideplugin": [],
 	"com.github.urrestarazualejandro.agentsskillsfinder": [],
 	"com.github.ushiosan23.darktheme": [
@@ -129079,6 +129147,328 @@
 			"rating": 5
 		}
 	],
+	"com.google.idea.bazel.clwb": [
+		{
+			"author": {
+				"id": "78a0c443-27e6-45fc-b814-42d2250f5585",
+				"link": "/author/78a0c443-27e6-45fc-b814-42d2250f5585",
+				"name": "Jamieson Pryor"
+			},
+			"cdate": "1755476669000",
+			"comment": "<p>Love that I can finally do proper native debugging for C++.</p>\n",
+			"id": 123255,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "330028c9-00e5-4de0-8118-7420fa455acd",
+				"link": "/author/330028c9-00e5-4de0-8118-7420fa455acd",
+				"name": "Richard Szabo"
+			},
+			"cdate": "1729321648000",
+			"comment": "<p>I find this plugin not working even for basic hello world c c++ python and swift project,\nUsing apple bazel rules to integrate apple SDK and Xcode based tooling.</p>\n<p>SDK includes are not resolved.</p>\n<p>Basic code navigation does not work.</p>\n<p>Not talking about missing very fundamental features.</p>\n<p>Like passing to the Basel invocation an environment variable.</p>\n<p>Furthermore Basel build is very limited I can not switch between configuration which I specified in Basel either built in ones like</p>\n<p>opt vs dbg or user defined one form .bazelrc</p>\n",
+			"id": 107283,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 1
+		},
+		{
+			"author": {
+				"id": "0e11b9e8-ca9d-4d5b-ae47-ebeaf8083164",
+				"link": "/author/0e11b9e8-ca9d-4d5b-ae47-ebeaf8083164",
+				"name": "Vasili Volosin"
+			},
+			"cdate": "1712145761000",
+			"comment": "<p>Updated from 2024.02.27.0.1 to 2024.03.12.0.1 broke it. Project opens but I see new warning like \"Warning:Issues collecting info from C++ compiler\" and it can not resolve references/links in the file, so basically all the navigation within project is broken. Manually downgraded back to 2024.02.27.0.1 and it works again.</p>\n",
+			"id": 98848,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 2
+		},
+		{
+			"author": {
+				"id": "f95751f3-8b5f-4cb2-b7b9-c71051d558c8",
+				"link": "/author/f95751f3-8b5f-4cb2-b7b9-c71051d558c8",
+				"name": "Shubhendu Sinha"
+			},
+			"cdate": "1671536630000",
+			"comment": "<p>Great plugin. Regular updates. Performance keeps improving.\nWe are still waiting for coverage feature in this plugin though.\nWe can already run it using the options.. but the coverage remains in a separate file..\nUnlike cmake where the coverage is shown per line within clion editor itself.</p>\n",
+			"id": 77025,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "bb9b9541-ba14-49a6-a39d-98babf574e1e",
+				"link": "/author/bb9b9541-ba14-49a6-a39d-98babf574e1e",
+				"name": "Sean Larry"
+			},
+			"cdate": "1649748438000",
+			"comment": "<p>Works like a charm on CLion 2021.3.\nBut CLion 2021.3 does not support docker volume bindings, so I have to change to version 2022.</p>\n<p>Is there a plan to support CLion 2022?</p>\n",
+			"id": 66683,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "ad68ac21-b562-4afe-b96d-dd6941a1cf00",
+				"link": "/author/ad68ac21-b562-4afe-b96d-dd6941a1cf00",
+				"name": "Jean-Luc Raffin"
+			},
+			"cdate": "1644329628000",
+			"comment": "<p>CLion 2021.3 and the Bazel plugin work incredibly better than the previous versions.</p>\n",
+			"id": 64454,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "39aac7e2-0a5e-415e-9c58-838c00d30ebe",
+				"link": "/author/39aac7e2-0a5e-415e-9c58-838c00d30ebe",
+				"name": "Amann Julian"
+			},
+			"cdate": "1642239069000",
+			"comment": "<p>Best available IDE integration for Bazel! I love it!</p>\n",
+			"id": 63646,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "433ce0fc-f19c-43c6-a0f1-6f6704fba5ea",
+				"link": "/author/433ce0fc-f19c-43c6-a0f1-6f6704fba5ea",
+				"name": "Yu Feng"
+			},
+			"cdate": "1640962290000",
+			"comment": "<p>it does not support  m1 mac</p>\n",
+			"id": 63179,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "f8d91e8a-728d-4fda-8a75-add42eac097d",
+				"link": "/author/f8d91e8a-728d-4fda-8a75-add42eac097d",
+				"name": "Wayne"
+			},
+			"cdate": "1640747118000",
+			"comment": "<p>Don't be scared by other comments that said \"It does not support the latest version of CLion\".</p>\n<p>Trust me, it is worth using this plugin with a previous version of CLion.</p>\n",
+			"id": 63097,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "d563c0c7-ca85-488e-9ca5-72735769d608",
+				"link": "/author/d563c0c7-ca85-488e-9ca5-72735769d608",
+				"name": "Benjamin Sternlieb"
+			},
+			"cdate": "1639791310000",
+			"comment": "<p>Really like this plugin.  I use it for Tensorflow, protobufs, etc. on both OSX and Linux.  Linux debugging works well, but OSX debugging breakpoints don't seem to work.  But overall a definite help.</p>\n",
+			"id": 62763,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 4
+		},
+		{
+			"author": {
+				"id": "f0d5169d-3e1a-406a-a4b8-db99b1399163",
+				"link": "/author/f0d5169d-3e1a-406a-a4b8-db99b1399163",
+				"name": "Alexander Gryanko"
+			},
+			"cdate": "1620227350000",
+			"comment": "<p>Please add Clion 2021 support.</p>\n",
+			"id": 53835,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "afe111f9-33d3-4ec4-9abf-6e8f123be4a1",
+				"link": "/author/afe111f9-33d3-4ec4-9abf-6e8f123be4a1",
+				"name": "hitzhangjie"
+			},
+			"cdate": "1615273876000",
+			"comment": "<p>Please build a compatible one with latest CLion</p>\n",
+			"id": 50866,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "aee1e9db-23cf-45be-aa0d-f1656a7d8c4c",
+				"link": "/author/aee1e9db-23cf-45be-aa0d-f1656a7d8c4c",
+				"name": "Oleksiy Grechnyev"
+			},
+			"cdate": "1613578239000",
+			"comment": "<p>Tried it. It does not work. No Bazel menu, no sync options anywhere. Apparently it is incompatible with the current Clion 2020.3.2.</p>\n<p>As JetBrain products auto-upgrade frequently, plugins which require older versions are for all practical purposes useless. There is NO Bazel support in CLion.</p>\n",
+			"id": 50092,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 1
+		},
+		{
+			"author": {
+				"id": "9fe37f8b-5589-4e58-8622-e529d2b9ff34",
+				"link": "/author/9fe37f8b-5589-4e58-8622-e529d2b9ff34",
+				"name": "Wu Xiong"
+			},
+			"cdate": "1609388361000",
+			"comment": "<p>Is there a release plan to support Clion 2020.2.1?</p>\n",
+			"id": 48501,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "72e4bf54-d543-4ccd-b57d-9d00fb9073a3",
+				"link": "/author/72e4bf54-d543-4ccd-b57d-9d00fb9073a3",
+				"name": "Alexei Filippov"
+			},
+			"cdate": "1607894835000",
+			"comment": "<p>Trying to install the latest version of plugin:</p>\n<p>Plugin 'Bazel' (version '2020.12.01.0.1') is not compatible with the current version of the IDE, because it requires build 201.* or older but the current build is CL-203.5981.166</p>\n",
+			"id": 47933,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "3a1b276b-31df-46ca-bada-7631c5a5eacb",
+				"link": "/author/3a1b276b-31df-46ca-bada-7631c5a5eacb",
+				"name": "Huize Shi"
+			},
+			"cdate": "1601273013000",
+			"comment": "<p>Plugin broken for 2019.3.6\nWhen I import my project, the IDE is only opened for the .clwb directory which doesn't contain any of my project code. The IDE also doesn't have the bazel sync button or any of the bazel functions loaded.\nPlease fix.</p>\n",
+			"id": 45363,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 1
+		},
+		{
+			"author": {
+				"id": "4d9f0cef-3526-402f-9be6-93208b781c9f",
+				"link": "/author/4d9f0cef-3526-402f-9be6-93208b781c9f",
+				"name": "Ignas Kaziuk\u0117nas"
+			},
+			"cdate": "1597733400000",
+			"comment": "<p>Always seems to be lagging behind major Goland releases.</p>\n",
+			"id": 44087,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 3
+		},
+		{
+			"author": {
+				"id": "639334d8-9a85-4099-bc8a-c588d2df668a",
+				"link": "/author/639334d8-9a85-4099-bc8a-c588d2df668a",
+				"name": "knight tong"
+			},
+			"cdate": "1594783680000",
+			"comment": "<p>Hi, please support CLION 2020, if possible!</p>\n<p>Thanks and good job!</p>\n",
+			"id": 42918,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "b6d1213a-89cc-427c-9d47-d9d0f80da00e",
+				"link": "/author/b6d1213a-89cc-427c-9d47-d9d0f80da00e",
+				"name": "\u041e\u043b\u0435\u0433 \u0422\u0440\u0438\u0444\u043e\u043d\u043e\u0432"
+			},
+			"cdate": "1593787907000",
+			"comment": "<p>Hey, it is 2020 now. Are there planned any updates?!</p>\n",
+			"id": 42608,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "665effa0-0b74-41d9-9c28-68058a8009f9",
+				"link": "/author/665effa0-0b74-41d9-9c28-68058a8009f9",
+				"name": "Xu Yao"
+			},
+			"cdate": "1575276393000",
+			"comment": "<p>PLEASE UPDATE THIS FOR CLION 2019.3 please? :-)</p>\n",
+			"id": 36644,
+			"plugin": {
+				"id": 9554,
+				"link": "/plugin/9554-bazel-for-clion",
+				"name": "Bazel for CLion"
+			},
+			"rating": 0
+		}
+	],
 	"com.google.idea.bazel.ijwb": [
 		{
 			"author": {
@@ -129959,6 +130349,7 @@
 	"com.gradum.idea": [],
 	"com.gramshift.accessviewer": [],
 	"com.gramshift.agenteyes": [],
+	"com.gramshift.bbreview": [],
 	"com.gramshift.bundleeditor": [],
 	"com.gramshift.copyforai": [],
 	"com.gramshift.dotenvguard": [],
@@ -129967,12 +130358,14 @@
 	"com.gramshift.lostcode": [],
 	"com.gramshift.mdbviewer": [],
 	"com.gramshift.mojibake": [],
+	"com.gramshift.mojo": [],
 	"com.gramshift.mutcheck": [],
 	"com.gramshift.pathleak": [],
 	"com.gramshift.pickleviewer": [],
 	"com.gramshift.runtraffic": [],
 	"com.gramshift.secretscan": [],
 	"com.gramshift.silencedchecks": [],
+	"com.gramshift.spotbugsrunner": [],
 	"com.gramshift.statviewer": [],
 	"com.gramshift.testverdict": [],
 	"com.gramshift.xlsxeditor": [],
@@ -129981,6 +130374,7 @@
 	"com.graphdbplugin": [],
 	"com.graphify.graphify-mcp": [],
 	"com.graphnodesoftware.sast": [],
+	"com.gravicode.rustzor": [],
 	"com.greatwork.loadkiln": [],
 	"com.greatwork.plybrook": [],
 	"com.greengoldlang.greengold": [],
@@ -130691,6 +131085,7 @@
 			"rating": 0
 		}
 	],
+	"com.hamdiwanis.d2": [],
 	"com.hamurcuabi.devprofiler": [
 		{
 			"author": {
@@ -148185,6 +148580,24 @@
 		}
 	],
 	"com.intellij.python.django": [],
+	"com.intellij.python.zuban": [
+		{
+			"author": {
+				"id": "ff428f35-f3f2-4805-961b-7f52e673a526",
+				"link": "/author/ff428f35-f3f2-4805-961b-7f52e673a526",
+				"name": "Ji\u0159\u00ed Kune\u0161"
+			},
+			"cdate": "1796811077000",
+			"comment": "<p>Thank you, it works perfectly.</p>\n",
+			"id": 146579,
+			"plugin": {
+				"id": 36312,
+				"link": "/plugin/36312-zuban",
+				"name": "Zuban"
+			},
+			"rating": 5
+		}
+	],
 	"com.intellij.qt": [],
 	"com.intellij.quarkus": [],
 	"com.intellij.queryComplexity": [
@@ -153166,6 +153579,7 @@
 			"rating": 5
 		}
 	],
+	"com.javageeks.loglight": [],
 	"com.javampire.idea-openscad": [
 		{
 			"author": {
@@ -153387,6 +153801,7 @@
 		}
 	],
 	"com.jawehrung.contextualsearch": [],
+	"com.jazzykid.ile-oyo-theme": [],
 	"com.jbl.pythonprojectgen": [],
 	"com.jbl.sshtterminal": [],
 	"com.jbliao.jblexplorejsonandyaml": [],
@@ -154380,6 +154795,7 @@
 			"rating": 5
 		}
 	],
+	"com.jetbrains.clion.plugins.packageManager": [],
 	"com.jetbrains.codeWithMe": [
 		{
 			"author": {
@@ -162303,6 +162719,7 @@
 	"com.jiec.ghc.github.auth": [],
 	"com.jiec.raise-gh-issue": [],
 	"com.jiec.scm.jumptosource": [],
+	"com.jienow.claude.theme": [],
 	"com.jiezantech.linearpilot": [],
 	"com.jin.translate": [],
 	"com.jincnashen.sky.plugin.id": [],
@@ -164070,6 +164487,7 @@
 		}
 	],
 	"com.judgee.markdownposter": [],
+	"com.jugglegaming.pelican-intellij": [],
 	"com.julienphalip.ideavim.functiontextobj": [
 		{
 			"author": {
@@ -170146,6 +170564,7 @@
 	],
 	"com.learn.plugins": [],
 	"com.learnosity.buildaide": [],
+	"com.ledgerkite.buildkite": [],
 	"com.leeedev.mermaid.preview": [],
 	"com.leesin": [],
 	"com.leiga.agile.leiga_plugin_intellij": [],
@@ -172988,6 +173407,7 @@
 		}
 	],
 	"com.machak.hippo.plugin.id": [],
+	"com.macstab.glassbox": [],
 	"com.madappgang.dingo": [],
 	"com.madesha.emoji.progressbar": [],
 	"com.madfish.ide.readhub": [
@@ -176483,6 +176903,7 @@
 	"com.martinagabrielli.themes.machupicchu": [],
 	"com.martingruner.diffanything": [],
 	"com.masaibar.datastore-inspector": [],
+	"com.maslonka.jira-worklog-tracker": [],
 	"com.master.materialsymbol.MaterialSymbolIcons": [],
 	"com.master.studio.plugin.adb_input": [
 		{
@@ -176583,6 +177004,7 @@
 	"com.mb.mb-plugin": [],
 	"com.mb.training.engine": [],
 	"com.mb.training.karate.pack": [],
+	"com.mbobka.checklist": [],
 	"com.mc1.cmssync": [],
 	"com.mc1.sqlagent": [],
 	"com.mcode.MCode": [],
@@ -176643,6 +177065,7 @@
 	"com.me": [],
 	"com.me.favourite.directory": [],
 	"com.medcompany.ai-code-review-gate": [],
+	"com.mediatourl.jetbrains": [],
 	"com.medmunds.advancedfiletypes": [],
 	"com.medusalabs.aiken": [],
 	"com.melihaksoy.betterlogcat": [
@@ -184956,6 +185379,7 @@
 		}
 	],
 	"com.nordrecharged.themes": [],
+	"com.nosmow.theme": [],
 	"com.nosqlnavigator.mongo": [
 		{
 			"author": {
@@ -185153,6 +185577,7 @@
 	"com.npcoding.mdcrules": [],
 	"com.npcoding.metricqueries": [],
 	"com.npcoding.mkotemplates": [],
+	"com.npcoding.mlirfiles": [],
 	"com.npcoding.policyrules": [],
 	"com.npcoding.pugsupport": [],
 	"com.npcoding.pyxlanguage": [],
@@ -188498,6 +188923,7 @@
 		}
 	],
 	"com.plagiarismcheckerx.plagx-writing-companion": [],
+	"com.plancaliber.imperial-cad": [],
 	"com.planetexpress.go_struct_tag_generator": [
 		{
 			"author": {
@@ -191565,6 +191991,7 @@
 			"rating": 0
 		}
 	],
+	"com.randombackground": [],
 	"com.rankweis": [
 		{
 			"author": {
@@ -191793,6 +192220,7 @@
 	"com.realisticsolutions.ikasanstudio.community": [],
 	"com.reasonix.gui": [],
 	"com.recursionai.pseudo": [],
+	"com.redfox.adbdoctor": [],
 	"com.redhat.devtools.gateway": [],
 	"com.redhat.devtools.intellij.kubernetes": [
 		{
@@ -198534,6 +198962,7 @@
 	"com.sleepyfant.godot-embed-play": [],
 	"com.slicc.plugin": [],
 	"com.slopchop.jetbrains": [],
+	"com.slopsensei": [],
 	"com.smallcloud.codify": [
 		{
 			"author": {
@@ -199286,6 +199715,7 @@
 		}
 	],
 	"com.snagar.easynotes": [],
+	"com.snehakaruturi.owlwatch": [],
 	"com.snip2code.intellij.plugin": [
 		{
 			"author": {
@@ -211523,6 +211953,7 @@
 			"rating": 0
 		}
 	],
+	"com.vaderdev.teal": [],
 	"com.vahid.plugin.SmartDoc": [],
 	"com.vahid.plugin.SmartLens": [],
 	"com.vahitkeskin.commitcounter.commitcounter": [],
@@ -214627,6 +215058,7 @@
 			"rating": 5
 		}
 	],
+	"com.visualpdfdiff.plugin": [],
 	"com.vitaliiboiko.seqmcp": [],
 	"com.vitiquest.peer-review": [],
 	"com.vittoriomattei.ContextFetcher": [],
@@ -217701,6 +218133,7 @@
 	],
 	"com.xeltax.fivemnatives": [],
 	"com.xenoamess.x8l_idea_plugin": [],
+	"com.xetren.artclass": [],
 	"com.xflowpay.canvas": [],
 	"com.xgimi.commit.template": [],
 	"com.xhf.leetcode-runner": [],
@@ -218170,6 +218603,7 @@
 			"rating": 3
 		}
 	],
+	"com.xiaolvpuzi.tool.smartinputpro.chinese": [],
 	"com.xiaomi.activedot": [
 		{
 			"author": {
@@ -219421,6 +219855,7 @@
 			"rating": 0
 		}
 	],
+	"com.yangvis.aicommit": [],
 	"com.yangyongan.mobkit": [],
 	"com.yaniv.formatter": [],
 	"com.yanncebron.m68kplugin": [],
@@ -222617,8 +223052,16 @@
 		}
 	],
 	"com.zydeno.csvdelta": [],
+	"com.zydeno.envlayers": [],
+	"com.zydeno.eolcheck": [],
+	"com.zydeno.ignorewhy": [],
+	"com.zydeno.imagediff": [],
+	"com.zydeno.localedelta": [],
+	"com.zydeno.lockfilecompare": [],
 	"com.zydeno.signmatch": [],
 	"com.zydeno.testdelta": [],
+	"com.zydeno.themes.bronvane": [],
+	"com.zydeno.themes.lithanne": [],
 	"com.zys.http": [
 		{
 			"author": {
@@ -223415,6 +223858,7 @@
 	],
 	"commitlint": [],
 	"common.plugin.extension": [],
+	"community.flock.dsl": [],
 	"community.flock.wirespec.lsp.intellij_plugin": [],
 	"community.omp.idebridge": [],
 	"composer-sync-check": [],
@@ -223563,6 +224007,7 @@
 	"creator.solutions.git-plugin": [],
 	"creator.solutions.jetra": [],
 	"crossplanecontrib.functionhcl": [],
+	"crypto-chart-background": [],
 	"crystal-processes-xml-debugger": [],
 	"csense-idea.csense-kotlin-annotations": [],
 	"csense-idea.java-assistance": [],
@@ -227632,6 +228077,7 @@
 		}
 	],
 	"de.fluxparticle.overview": [],
+	"de.ftpstudio": [],
 	"de.gabimolia.islandscream": [],
 	"de.gebit.plugins.autoconfig": [],
 	"de.halirutan.mathematica": [
@@ -231889,7 +232335,15 @@
 			"rating": 0
 		}
 	],
+	"de.zer0ne.abc": [],
+	"de.zer0ne.afterlaunch": [],
+	"de.zer0ne.autolisp": [],
+	"de.zer0ne.branchesbydate": [],
+	"de.zer0ne.fountain": [],
+	"de.zer0ne.gcode": [],
 	"de.zer0ne.klipper": [],
+	"de.zer0ne.lilypond": [],
+	"de.zer0ne.subtitles": [],
 	"debugToCursor": [],
 	"deno": [
 		{
@@ -232794,6 +233248,7 @@
 	"dev.avenrail.changerail": [],
 	"dev.avenrail.claudesessionautotitle": [],
 	"dev.avh.logconsole": [],
+	"dev.axlers.axle": [],
 	"dev.azn9.plugins.discord": [
 		{
 			"author": {
@@ -233140,6 +233595,24 @@
 		}
 	],
 	"dev.batchsmith": [],
+	"dev.batchsmith.pwsh": [
+		{
+			"author": {
+				"id": "cb5dc720-6f7e-4d21-aed5-56588f8f6e77",
+				"link": "/author/cb5dc720-6f7e-4d21-aed5-56588f8f6e77",
+				"name": "Thomas Anderson"
+			},
+			"cdate": "1796773379000",
+			"comment": "<p>The parameter completion worked well, and the encoding warning saved me from garble foreign language output in Windows Powershell</p>\n",
+			"id": 146543,
+			"plugin": {
+				"id": 37075,
+				"link": "/plugin/37075-batchsmith-powershell",
+				"name": "Batchsmith: PowerShell"
+			},
+			"rating": 0
+		}
+	],
 	"dev.batchsupport.batch-support": [],
 	"dev.begeistert.pymcu": [],
 	"dev.benjaminor.fluentquery": [],
@@ -233640,6 +234113,7 @@
 	"dev.commitloom.idea": [],
 	"dev.containermanager.applecontainer": [],
 	"dev.cool.task.ssh": [],
+	"dev.coolbreeze.vuelite": [],
 	"dev.cranpose.idea": [],
 	"dev.creatorishere.autoCollapseOnOpen": [],
 	"dev.crossemmet.jetbrains": [],
@@ -233730,6 +234204,24 @@
 	"dev.dirjava.settings": [],
 	"dev.dirmaven.settings": [],
 	"dev.diversion.plugin.dvidea": [],
+	"dev.dockside.reactnative": [
+		{
+			"author": {
+				"id": "23b9810a-a4c9-42e3-80a7-b4dfd2b0bdac",
+				"link": "/author/23b9810a-a4c9-42e3-80a7-b4dfd2b0bdac",
+				"name": "Rayen Sbai"
+			},
+			"cdate": "1796501500000",
+			"comment": "<p>insane! that's a great React Native &amp; Expo tool, it does anything out of the box and the best part is all of this for free. exactly what i'm looking for\n5 \u2b50\ufe0f Keep up the good work and if possible bring this to vscode.</p>\n",
+			"id": 146479,
+			"plugin": {
+				"id": 36860,
+				"link": "/plugin/36860-dockside",
+				"name": "Dockside"
+			},
+			"rating": 5
+		}
+	],
 	"dev.dohpaz.php-extras": [],
 	"dev.dong4j.idea.skill.inspector": [],
 	"dev.dong4j.idea.skillsjars.helper": [],
@@ -233840,6 +234332,7 @@
 	"dev.dong4j.zeka.stack.idea.plugin.workflow": [],
 	"dev.dontblameme.selvage": [],
 	"dev.driversseat": [],
+	"dev.dshstudio.jetbrains": [],
 	"dev.dybug.routeros": [
 		{
 			"author": {
@@ -233884,9 +234377,13 @@
 	"dev.eastgate.wallet.metamaskclone": [],
 	"dev.eca.eca-intellij": [],
 	"dev.ediprism.can": [],
+	"dev.ediprism.cda": [],
 	"dev.ediprism.ebcdic": [],
 	"dev.ediprism.jetbrains": [],
+	"dev.ediprism.nodeset": [],
+	"dev.ediprism.odx": [],
 	"dev.ediprism.sbe": [],
+	"dev.ediprism.scl": [],
 	"dev.ediprism.xpt": [],
 	"dev.edminecraft.plugins": [],
 	"dev.edward.kafka-ui-debugger": [],
@@ -234747,6 +235244,7 @@
 	"dev.envpilot": [],
 	"dev.erbsland.elcl": [],
 	"dev.etsys.pijbridge": [],
+	"dev.fandiidnaf.arbeditorintellij": [],
 	"dev.farrun": [],
 	"dev.fatihdogmus.agenticreview": [],
 	"dev.faultline": [],
@@ -235124,6 +235622,7 @@
 	"dev.friday5pm.jb.bun.pro.test": [],
 	"dev.fromnowon.fenix-buddy": [],
 	"dev.frus": [],
+	"dev.fumulabo.csv": [],
 	"dev.fumulabo.har": [],
 	"dev.fvojta.claude-usage-monitor": [],
 	"dev.gabrielchl.intellij-pets": [
@@ -235757,6 +236256,7 @@
 		}
 	],
 	"dev.humalis": [],
+	"dev.hunkweave.jetbrains": [],
 	"dev.husainmukadam.flutteradb": [],
 	"dev.hyunelab.mdlens": [
 		{
@@ -236180,6 +236680,7 @@
 	],
 	"dev.jarvis.tokyonight": [],
 	"dev.jasonsong.aicommitattribution": [],
+	"dev.jasontorres.candy-cane-snowfall": [],
 	"dev.javafmt.idea": [],
 	"dev.jbang.intellij.JBangPlugin": [
 		{
@@ -236410,6 +236911,7 @@
 		}
 	],
 	"dev.jetplugins.pandatheme": [],
+	"dev.jetplugins.roc": [],
 	"dev.jetplugins.rstpro": [
 		{
 			"author": {
@@ -236592,6 +237094,7 @@
 	"dev.kdl": [],
 	"dev.keel.jetbrains": [],
 	"dev.kensa.plugin.intellij-plugin": [],
+	"dev.kerfcss.kerf": [],
 	"dev.kerolos.spring-properties-navigator": [],
 	"dev.ketoy.idea.bundle-inspector": [],
 	"dev.kevinlangleyjr.slatewave": [],
@@ -238885,6 +239388,7 @@
 	"dev.ott.sops-editor-plugin": [],
 	"dev.oxbreeze": [],
 	"dev.oxp.jetbrains": [],
+	"dev.p4deck": [],
 	"dev.pacenote": [],
 	"dev.pacmon.jetbrains": [],
 	"dev.pairflow.jetbrains": [],
@@ -240406,6 +240910,7 @@
 	],
 	"dev.roon.taskqueue": [],
 	"dev.rowcast.plugin": [],
+	"dev.rowcrane": [],
 	"dev.ruipereira.idea.carbonnowsh": [
 		{
 			"author": {
@@ -240427,6 +240932,7 @@
 	"dev.rumdl": [],
 	"dev.runabout": [],
 	"dev.rustdiagnostics.inline": [],
+	"dev.rustwhere.namhoang31": [],
 	"dev.rutvik.flutter_developer_tools": [],
 	"dev.ryanbuu.wktmapviewer": [],
 	"dev.ryanduan.gomodulefinder": [],
@@ -240555,6 +241061,7 @@
 	"dev.sandipchitale.kubernetes-context-namespace": [],
 	"dev.sasha.clauderemarks": [],
 	"dev.schemalock": [],
+	"dev.schweppe.terminal-clean-copy": [],
 	"dev.sebastiano.jewel.tooling": [],
 	"dev.sebastiano.plugins.appleintelligence": [],
 	"dev.sebastiano.plugins.copyforkeynote": [
@@ -240609,6 +241116,7 @@
 	"dev.servicehop": [],
 	"dev.seth.valuelens.csharp": [],
 	"dev.shanflyer.glsl": [],
+	"dev.sheetdiff.plugin": [],
 	"dev.shpe": [],
 	"dev.silverhorn.fca.maven-consistency-enforcer": [],
 	"dev.simplified.simplified-annotations": [],
@@ -240999,6 +241507,7 @@
 	],
 	"dev.tandem": [],
 	"dev.techtheist.engram": [],
+	"dev.terminalflow": [],
 	"dev.testifly.ide": [],
 	"dev.testnimbus.apex": [],
 	"dev.tfstateviewer": [],
@@ -241746,6 +242255,7 @@
 	"dev.vtspp.chatassistantx": [],
 	"dev.wavelang.wave": [],
 	"dev.webbies.dotenvify": [],
+	"dev.websign.sillbeam": [],
 	"dev.weissenba.aerovista": [],
 	"dev.willebrands.intellij.sloppyfocus": [
 		{
@@ -245328,6 +245838,7 @@
 		}
 	],
 	"foundation.tachyon.freemarker": [],
+	"fr.accessibilite.rgaa-helper": [],
 	"fr.adrienbrault.idea.symfony2plugin": [
 		{
 			"author": {
@@ -255296,6 +255807,7 @@
 		}
 	],
 	"io.aldefy.rebound.ide": [],
+	"io.allswap.address-validator": [],
 	"io.almabaw.progressbar": [],
 	"io.altra.tools.aem-intellij-plugin": [],
 	"io.anakin.mcp": [],
@@ -256639,8 +257151,10 @@
 	"io.github.QCute.RecordCompletion": [],
 	"io.github.StellarDeca.lazyime.jetbrains": [],
 	"io.github.aabmets.proof-frog-lang": [],
+	"io.github.aadithyakl.grokmap": [],
 	"io.github.abdelrhmanbassiouny.pyroles": [],
 	"io.github.abhijeetk97.kmpexpectactual": [],
+	"io.github.abhishekkundu25.turtle-lsp": [],
 	"io.github.abpubli.dot-support": [
 		{
 			"author": {
@@ -256736,6 +257250,7 @@
 	],
 	"io.github.alexeyev.morphingbird": [],
 	"io.github.alexeyev.refalcon": [],
+	"io.github.alibi85.bladerunner": [],
 	"io.github.amirisback.custom-notification-sound": [],
 	"io.github.amirisback.signature-stamp": [
 		{
@@ -257894,6 +258409,9 @@
 			"rating": 0
 		}
 	],
+	"io.github.donquixote.codeblockarcs": [],
+	"io.github.donquixote.drupalpsr4": [],
+	"io.github.donquixote.twigtagbackgrounds": [],
 	"io.github.dornol.mcpwslbridge": [],
 	"io.github.drewlakee.plugins.json.openapi": [],
 	"io.github.dsudomoin.hocon": [],
@@ -257953,6 +258471,7 @@
 	"io.github.emindeniz99.flatbuffers": [],
 	"io.github.engineermyoa.gitlocalreview": [],
 	"io.github.eskibear.copilot-cli-jetbrains": [],
+	"io.github.eurror.vscodeblackmodern": [],
 	"io.github.f_breure.splitrouter": [],
 	"io.github.facilityapi": [],
 	"io.github.fangzhengjie.cucumber": [],
@@ -258876,7 +259395,10 @@
 		}
 	],
 	"io.github.goomeui.goome": [],
+	"io.github.grigala.git-config-done-right": [],
+	"io.github.griskzx.chipprobe": [],
 	"io.github.gt-yan.resin": [],
+	"io.github.haoyanbing.agyide": [],
 	"io.github.haradakunihiko.intellij-plugin-php-serialized-object-viewer": [],
 	"io.github.harrylepap.leonidas-neon-light": [],
 	"io.github.hassandomedenea.alias-source-navigator": [],
@@ -259213,6 +259735,7 @@
 	"io.github.intellijnews": [],
 	"io.github.invariantnode.quickquestion": [],
 	"io.github.ioannvs.jinglecode": [],
+	"io.github.iri-dev.iri-theme": [],
 	"io.github.isarg.editordeck": [],
 	"io.github.iustin94.gitdiffgraph": [],
 	"io.github.ivanlutsenko.gft.community": [],
@@ -259796,6 +260319,7 @@
 	"io.github.lagudafuadtosin.callsketch": [],
 	"io.github.lagudafuadtosin.diffsift": [],
 	"io.github.lagudafuadtosin.logtint": [],
+	"io.github.lagudafuadtosin.settingscarry": [],
 	"io.github.larsnoerber.agentsusage": [],
 	"io.github.lawlielt.codex.jetbrains": [],
 	"io.github.layjustdoit.jrebel.mybatisplus": [],
@@ -260421,6 +260945,24 @@
 		}
 	],
 	"io.github.macsimka.lcdsubpixel": [],
+	"io.github.maddouri.intellij.OnlineSearch2": [
+		{
+			"author": {
+				"id": "3b394278-5d98-48ef-9df0-f59c4e3f5ce8",
+				"link": "/author/3b394278-5d98-48ef-9df0-f59c4e3f5ce8",
+				"name": "Peter Joo"
+			},
+			"cdate": "1645803853000",
+			"comment": "<p>Often crashes with recent CLion versions :(</p>\n",
+			"id": 64980,
+			"plugin": {
+				"id": 12678,
+				"link": "/plugin/12678-onlinesearch2",
+				"name": "OnlineSearch2"
+			},
+			"rating": 1
+		}
+	],
 	"io.github.mani-sh-reddy.mariana-light": [],
 	"io.github.marcomaes.mobiletestbench": [
 		{
@@ -260670,6 +261212,8 @@
 		}
 	],
 	"io.github.mishkun.unsafe-wilhelm-scream": [],
+	"io.github.mlehmoine.wrangler": [],
+	"io.github.mmarcinmichal.qmd": [],
 	"io.github.mmhelloworld.idrisintellij": [],
 	"io.github.mnaami.environmentswitcher": [
 		{
@@ -260705,6 +261249,7 @@
 			"rating": 5
 		}
 	],
+	"io.github.mohitgoel188.dbmlstudio": [],
 	"io.github.mouadai.cardmsg": [],
 	"io.github.movebrickschi.Restful-all": [
 		{
@@ -261880,7 +262425,27 @@
 		}
 	],
 	"io.github.qaz4042.camelcasefix": [],
+	"io.github.quyann.quickprojectswitcher": [
+		{
+			"author": {
+				"id": "8859b65e-49c9-48b5-9927-654cc3530b5d",
+				"link": "/author/8859b65e-49c9-48b5-9927-654cc3530b5d",
+				"name": "L\u00ea Q\u00fay An"
+			},
+			"cdate": "1796726922000",
+			"comment": "<p>goof</p>\n",
+			"id": 146520,
+			"plugin": {
+				"id": 36616,
+				"link": "/plugin/36616-quick-project-switcher",
+				"name": "Quick Project Switcher"
+			},
+			"rating": 0
+		}
+	],
 	"io.github.rabobank.monorepoplugin": [],
+	"io.github.radblstr.claudetabs": [],
+	"io.github.ragekitphp.ragekit": [],
 	"io.github.raghavsatyadev.adbidea": [],
 	"io.github.ramanda.tapestry": [],
 	"io.github.rameshnr.flowtracker": [],
@@ -261959,6 +262524,7 @@
 	"io.github.sirmspencer.clj-kondo-fix": [],
 	"io.github.sirmspencer.pgfmt": [],
 	"io.github.sisyphusseeker.readingnotes": [],
+	"io.github.slg1119.rabbitmq-visualizer": [],
 	"io.github.soberw.vcsswitch": [],
 	"io.github.softreigns.consolelogprettify": [],
 	"io.github.somed1.kanagawa.nvim": [],
@@ -261967,6 +262533,7 @@
 	"io.github.spacewaiker.helix-jet": [],
 	"io.github.springconfigguard": [],
 	"io.github.sqlcallsite.console": [],
+	"io.github.srcdbgr.cfc": [],
 	"io.github.srizzo.codebuddy.code-buddy-plugin": [
 		{
 			"author": {
@@ -264375,6 +264942,7 @@
 			"rating": 5
 		}
 	],
+	"io.kestra.jetbrains": [],
 	"io.klikor.bridge": [],
 	"io.kotzilla.koin": [
 		{
@@ -264734,6 +265302,7 @@
 	],
 	"io.laborinto.crudgenerator": [],
 	"io.lcalmsky.github.ghostty-claude": [],
+	"io.lingway.langpack.es": [],
 	"io.lingway.langpack.fr": [],
 	"io.lingway.logside": [],
 	"io.lmscloud.mdlcode": [
@@ -265520,6 +266089,7 @@
 		}
 	],
 	"io.pandev.metrics-plugin": [],
+	"io.paymos.jetbrains": [],
 	"io.pivotal.jasmine": [
 		{
 			"author": {
@@ -270917,6 +271487,7 @@
 	"kotco.packlens": [],
 	"kotco.packprune": [],
 	"kotco.pakscope": [],
+	"kotco.pathlink": [],
 	"kotco.reportly": [],
 	"kotco.scovery": [],
 	"kotco.setupwright": [],
@@ -270926,6 +271497,7 @@
 	"kotco.strata": [],
 	"kotco.tessera": [],
 	"kotco.topiary": [],
+	"kotco.utilhue": [],
 	"kotco.warren": [],
 	"kotest-plugin-intellij": [
 		{
@@ -274045,6 +274617,7 @@
 		}
 	],
 	"local.plantuml.git.diff": [],
+	"local.source.replay": [],
 	"local.suremotoo.protocol.blueprint.light": [],
 	"local.tools.idea-novel-reader": [],
 	"lofcz.tbp": [],
@@ -280415,6 +280988,7 @@
 			"rating": 5
 		}
 	],
+	"moe.fidorial.mcaviewer": [],
 	"moe.syndev.smearcursor": [],
 	"moe.syndev.synx": [],
 	"moe.xing.databindingformatter": [
@@ -282149,6 +282723,10 @@
 	"net.ace.grmw": [],
 	"net.ahwater.watercommit": [],
 	"net.aivory.aimanager": [],
+	"net.aivory.helper.astro": [],
+	"net.aivory.helper.eleventy": [],
+	"net.aivory.helper.hugo": [],
+	"net.aivory.helper.kirby": [],
 	"net.allape.XFTP": [
 		{
 			"author": {
@@ -283694,7 +284272,10 @@
 			"rating": 2
 		}
 	],
+	"net.gmmhub.caddy": [],
 	"net.gmmhub.haproxy": [],
+	"net.gmmhub.nginx": [],
+	"net.gmmhub.traefik": [],
 	"net.hexar.json2pojo": [
 		{
 			"author": {
@@ -293830,6 +294411,7 @@
 	"org.giuantomcat": [],
 	"org.grillmycode.companion": [],
 	"org.gtdb.hexswatch": [],
+	"org.guiverso.sweeticons": [],
 	"org.hai.work.deepseek-ai-test": [
 		{
 			"author": {
@@ -311322,6 +311904,7 @@
 		}
 	],
 	"org.phpcollective.djot": [],
+	"org.phplrt.jetbrains-plugin": [],
 	"org.pilov.skripton": [],
 	"org.plugin.dot.id": [
 		{
@@ -312367,6 +312950,7 @@
 		}
 	],
 	"org.showen.livecoverageplugin": [],
+	"org.silentboy.fileexporter": [],
 	"org.simple.enc": [],
 	"org.simple.web.assist": [
 		{
@@ -314727,6 +315311,7 @@
 		}
 	],
 	"org.vernac": [],
+	"org.vidbg": [],
 	"org.vinhlt16.clean-archt-data-model": [],
 	"org.vito.classfinder": [],
 	"org.vito.mycodetour": [],
@@ -323379,7 +323964,9 @@
 	"senozoid.warm-light-theme": [],
 	"serydaniel.aceactions.AceActions": [],
 	"session-successor": [],
+	"seunggabi.agent-tabs": [],
 	"seunggabi.branch-title": [],
+	"seunggabi.window-tabs": [],
 	"sexualreptilians.dragonprogress": [],
 	"sg.bigo.mobile.android.srouter": [],
 	"sh.bab.plugin": [],
@@ -328119,8 +328706,27 @@
 			"rating": 0
 		}
 	],
+	"top.nierqiaodov.steamwallpaper": [
+		{
+			"author": {
+				"id": "1d26adca-4ea7-42fa-8548-58909e4ac60d",
+				"link": "/author/1d26adca-4ea7-42fa-8548-58909e4ac60d",
+				"name": "Dr-Wonton"
+			},
+			"cdate": "1796802311000",
+			"comment": "<p>very good</p>\n",
+			"id": 146557,
+			"plugin": {
+				"id": 37171,
+				"link": "/plugin/37171-steam-wallpaper-engine",
+				"name": "Steam Wallpaper Engine"
+			},
+			"rating": 5
+		}
+	],
 	"top.nobodycares.quicksearch": [],
 	"top.putop.plugin": [],
+	"top.sanzio.jetbrains.plugin.maven": [],
 	"top.threep.plugin.txtic": [
 		{
 			"author": {
@@ -332180,6 +332786,7 @@
 			"rating": 5
 		}
 	],
+	"zigdym.zig-did-you-mean": [],
 	"zio.bdd": [],
 	"zio.intellij.zio-intellij": [
 		{
@@ -332565,6 +333172,9 @@
 			"rating": 0
 		}
 	],
+	"zovo.ai-usage-meter": [],
+	"zovo.context-drift": [],
+	"zovo.science-data-viewer": [],
 	"zzccctv.Kafkaide": [
 		{
 			"author": {
