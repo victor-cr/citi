@@ -200,11 +200,11 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 paramMax = int(params.get('max', ['0'])[0])
 
                 if paramSearch == '':
+                    print('SRCH', f"Fetching {paramMax} random plugins: {params}")
                     results = random(paramBuild, paramMax)
-                    print('SRCH', f"Picking random {paramMax} plugins: {results}")
                 else:
+                    print('SRCH', f"Searching for '{paramSearch}' (max {paramMax} plugins): {params}")
                     results = search(paramBuild, paramSearch)
-                    print('SRCH', f"Looking for '{paramSearch}': {results}")
 
                 content = json.dumps(results).encode(charset)
 
