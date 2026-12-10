@@ -2173,43 +2173,43 @@
 		"bundled": false,
 		"implementationName": "*.3mf",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.amf",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.mtl",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.obj",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.off",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.scad",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.stl",
 		"pluginId": "app.heckit.ide.scadsphere",
-		"pluginName": "SCAD Sphere for OpenSCAD"
+		"pluginName": "SCAD Sphere"
 	},
 	{
 		"bundled": false,
@@ -20884,13 +20884,13 @@
 		"bundled": false,
 		"implementationName": "*.ged",
 		"pluginId": "domorium.gedcom",
-		"pluginName": "Domorium"
+		"pluginName": "GEDCOM"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.gedcom",
 		"pluginId": "domorium.gedcom",
-		"pluginName": "Domorium"
+		"pluginName": "GEDCOM"
 	},
 	{
 		"bundled": false,
