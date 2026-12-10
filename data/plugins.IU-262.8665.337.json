@@ -26484,10 +26484,10 @@
 		"version": "0.0.3"
 	},
 	{
-		"id": 1221518,
+		"id": 1235298,
 		"pluginId": 25710,
 		"pluginXmlId": "dev.camunda.bpmn-editor",
-		"version": "26.11.2-262"
+		"version": "26.12.0-262"
 	},
 	{
 		"id": 1102381,

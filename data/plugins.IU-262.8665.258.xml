@@ -354090,75 +354090,184 @@ git commit -m "your message"
     <li>Hidden files toggle</li>
     <li>File size display option</li>
     <li>Clipboard and file output support</li>
-</ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="232.0"/><depends>com.intellij.modules.platform</depends><tags>AI</tags><tags>Code Tools</tags></idea-plugin><idea-plugin downloads="31739" size="20477548" date="1794760913000" updatedDate="1794760913000" url=""><name>Penstock</name><id>dev.camunda.bpmn-editor</id><description><![CDATA[<p><strong>Edit, check and deploy BPMN in your IDE.</strong> Penstock is a visual BPMN 2.0, DMN and form editor for Camunda 7, Camunda 8 (Zeebe), Operaton, CIB seven, Flowable and Activiti, with Classic BPMN for plain diagrams. Files with the <code>.bpmn</code>, <code>.bpmn.xml</code>, <code>.bpmn20.xml</code>, <code>.dmn</code> and <code>.form</code> extensions open in a visual modeler built on <a href="https://bpmn.io/toolkit/bpmn-js/">bpmn-js</a>, next to the raw file in the same editor. Diagrams stay in the project and in version control, so process models are reviewed the same way as code.</p>
-<p><em>Formerly "Camunda BPMN Editor". Same plugin, same vendor, new name. It updates in place: nothing to reinstall.</em> Penstock is free, with no time limit; Pro and Team are optional and add what only Penstock does.</p>
+</ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="232.0"/><depends>com.intellij.modules.platform</depends><tags>AI</tags><tags>Code Tools</tags></idea-plugin><idea-plugin downloads="31739" size="19315518" date="1796907464000" updatedDate="1796907464000" url=""><name>Penstock</name><id>dev.camunda.bpmn-editor</id><description><![CDATA[<p>
+    <b>Edit, check and deploy BPMN in your IDE.</b> Penstock is a visual BPMN 2.0, DMN and form editor for
+    Camunda 7, Camunda 8 (Zeebe), Operaton, CIB seven, Flowable and Activiti, with Classic BPMN for plain diagrams. Files with the
+    <code>.bpmn</code>, <code>.bpmn.xml</code>, <code>.bpmn20.xml</code>, <code>.dmn</code> and <code>.form</code>
+    extensions open in a visual modeler built on <a href="https://bpmn.io/toolkit/bpmn-js/">bpmn-js</a>, next to the
+    raw file in the same editor. Diagrams stay in the project and in version control, so process models are reviewed
+    the same way as code.
+</p>
+
+<p>
+    <i>Formerly "Camunda BPMN Editor". Same plugin, same vendor, new name. It updates in place: nothing to
+    reinstall.</i> Penstock is free, with no time limit; Pro and Team are optional and add what only Penstock does.
+</p>
+
 <ul>
-<li><strong>Catch mistakes before the engine does.</strong> bpmnlint with your own <code>.bpmnlintrc</code>, on the diagram, in the Problems tab and in the IDE's own Problems window.</li>
-<li><strong>Deploy and watch it run.</strong> Deploy to Camunda 7 or 8, then follow the running instances, incidents and variables in the Monitor.</li>
-<li><strong>Ask your AI agent, on your terms.</strong> An input at the foot of every editor talks to the agent you already use - Claude Code, Codex, Gemini CLI, OpenCode, any agent of the ACP Registry or your own command - on your own account. The agent reads your project through Penstock, and every change it proposes is shown for you to accept or reject. Penstock includes no AI model. The input is visible to everyone; sending a message needs Pro.</li>
+    <li><b>Catch mistakes before the engine does.</b> bpmnlint with your own <code>.bpmnlintrc</code>, on the diagram, in the Problems tab and in the IDE's own Problems window.</li>
+    <li><b>Deploy and watch it run.</b> Deploy to Camunda 7 or 8, then follow the running instances, incidents and variables in the Monitor.</li>
+    <li><b>Ask your AI agent, on your terms.</b> An input at the foot of every editor talks to the agent you already use - Claude Code, Codex, Gemini CLI, OpenCode, any agent of the ACP Registry or your own command - on your own account. The agent reads your project through Penstock, and every change it proposes is shown for you to accept or reject. Penstock includes no AI model. The input is visible to everyone; sending a message needs Pro.</li>
 </ul>
-<p>Documentation and setup guides: <a href="https://getpenstock.com/">getpenstock.com</a>. Bugs and feature requests: <a href="https://github.com/kern0x1b/penstock-release/issues">GitHub issues</a>.</p>
+
+<p>
+    Documentation and setup guides:
+    <a href="https://getpenstock.com/">getpenstock.com</a>.
+    Bugs and feature requests:
+    <a href="https://github.com/kern0x1b/penstock-release/issues">GitHub issues</a>.
+</p>
+
 <h3>Free, with no time limit</h3>
 <ul>
-<li><strong>Seven modeling profiles</strong> - Classic BPMN, Camunda 7, Camunda 8, Operaton, CIB seven, Flowable and Activiti, selected per project and written to <code>penstock.yaml</code>. Flowable and Activiti diagrams are read, edited and checked, not deployed to.</li>
-<li><strong>Properties panel</strong> - edit element properties, including Camunda extension attributes.</li>
-<li><strong>Comments</strong> - a note on any element, kept in the file so it travels with it through git, with what is still open counted on the element.</li>
-<li><strong>Script editor</strong> - inline Groovy and JavaScript scripts open as regular IDE tabs with syntax highlighting and completion, and are written back into the diagram as you type (Camunda 7).</li>
-<li><strong>Element templates</strong> - load Camunda 8 connector templates from the project, or browse connectors in the templates marketplace, downloaded on demand from GitHub to <code>~/.penstock/connectors</code>.</li>
-<li><strong>Deployment</strong> - deploy the open diagram to Camunda 7 REST or Camunda 8, with basic-auth or OAuth 2.0 credentials stored in the IDE password safe rather than in project files.</li>
-<li><strong>Validation</strong> - bpmnlint runs against your own <code>.bpmnlintrc</code> and reports errors and warnings on the diagram.</li>
-<li><strong>Problems in the IDE</strong> - the check also runs in the background with no diagram open, and its findings are in the IDE's own Problems window and in Code &gt; Inspect Code, as an inspection you can switch off.</li>
-<li><strong>Camunda 7 to Camunda 8</strong> - see what does not carry over, convert a diagram with the visual diff before anything is written, and start job workers from your Java delegates. Analysis and the report are free; converting is Pro.</li>
-<li><strong>Token simulation</strong> - step a token through the process to check the flow.</li>
-<li><strong>Trace paths</strong> - select a step and see every path that runs through it, the steps before and the steps after, with the rest of the diagram dimmed. Follow message flows to cross pools, and trace a decision in a requirements diagram to what it needs and what depends on it.</li>
-<li><strong>DMN</strong> - decision tables, the requirements diagram and literal expressions, in the same editor, with a table you can run against values you type.</li>
-<li><strong>Forms</strong> - a Camunda form on the canvas with a live preview, the JSON it takes and the JSON it submits.</li>
-<li><strong>Monitor</strong> - the instances of the open diagram on your engine, what is waiting at each step, any incident, and an expression run against a real instance's variables.</li>
-<li><strong>Share and import</strong> - one offline HTML file with a viewer for the diagram and its documentation, and draw.io, Visio, Signavio and Bizagi diagrams turned into BPMN 2.0.</li>
-<li><strong>Visual diagram diff</strong> - two versions of a diagram side by side in version control, with what was added, removed and changed picked out.</li>
-<li><strong>Export</strong> - SVG, PNG, and PDF.</li>
-<li><strong>Tool window</strong> - the processes, workers, messages, decisions, forms and element templates of the whole project, with every BPMN file in one tree.</li>
-<li><strong>MCP server</strong> - <code>penstock mcp</code> lets an AI agent list, read and check your diagrams across projects; flow analysis, scenarios, code links and editing need Pro, the same as from the command line. With the command line installed (<code>npm install -g @kern0x1b/penstock-cli</code>), in Claude Code: <code>claude mcp add penstock -- penstock mcp</code>.</li>
-<li><strong>Visual Studio Code</strong> - the same editors, the same <code>penstock.yaml</code> and the same licence as an extension for VS Code, which also registers the MCP server with Copilot.</li>
-<li><strong>Themes</strong> - follow the IDE, or pick Light, Dark or Dracula for the editor, plus an optional hand-drawn diagram style.</li>
+    <li><b>Seven modeling profiles</b> - Classic BPMN, Camunda 7, Camunda 8, Operaton, CIB seven, Flowable and Activiti, selected per project and written to <code>penstock.yaml</code>. Flowable and Activiti diagrams are read, edited and checked, not deployed to.</li>
+    <li><b>Properties panel</b> - edit element properties, including Camunda extension attributes.</li>
+    <li><b>Comments</b> - a note on any element, kept in the file so it travels with it through git, with what is still open counted on the element.</li>
+    <li><b>Script editor</b> - inline Groovy and JavaScript scripts open as regular IDE tabs with
+        syntax highlighting and completion, and are written back into the diagram as you type
+        (Camunda 7).</li>
+    <li><b>Element templates</b> - load Camunda 8 connector templates from the project, or browse
+        connectors in the templates marketplace, downloaded on demand from GitHub to
+        <code>~/.penstock/connectors</code>.</li>
+    <li><b>Deployment</b> - deploy the open diagram to Camunda 7 REST or Camunda 8, with basic-auth or
+        OAuth 2.0 credentials stored in the IDE password safe rather than in project files.</li>
+    <li><b>Validation</b> - bpmnlint runs against your own <code>.bpmnlintrc</code> and reports errors
+        and warnings on the diagram.</li>
+    <li><b>Problems in the IDE</b> - the check also runs in the background with no diagram open,
+        and its findings are in the IDE's own Problems window and in Code &gt; Inspect Code, as an
+        inspection you can switch off.</li>
+    <li><b>Camunda 7 to Camunda 8</b> - see what does not carry over, convert a diagram with the visual diff before anything is written,
+        and start job workers from your Java delegates. Analysis and the report are free; converting is Pro.</li>
+    <li><b>Token simulation</b> - step a token through the process to check the flow.</li>
+    <li><b>Trace paths</b> - select a step and see every path that runs through it, the steps before
+        and the steps after, with the rest of the diagram dimmed. Follow message flows to cross
+        pools, and trace a decision in a requirements diagram to what it needs and what depends on
+        it.</li>
+    <li><b>DMN</b> - decision tables, the requirements diagram and literal expressions, in the same editor, with a table you can run against values you type.</li>
+    <li><b>Forms</b> - a Camunda form on the canvas with a live preview, the JSON it takes and the JSON it submits.</li>
+    <li><b>Monitor</b> - the instances of the open diagram on your engine, what is waiting at each step, any incident, and an expression run against a real instance's variables.</li>
+    <li><b>Share and import</b> - one offline HTML file with a viewer for the diagram and its documentation, and draw.io, Visio, Signavio and Bizagi diagrams turned into BPMN 2.0.</li>
+    <li><b>Visual diagram diff</b> - two versions of a diagram side by side in version control, with what was added, removed and changed picked out.</li>
+    <li><b>Export</b> - SVG, PNG, and PDF.</li>
+    <li><b>Tool window</b> - the processes, workers, messages, decisions, forms and element templates of the whole project, with every BPMN file in one tree.</li>
+    <li><b>MCP server</b> - <code>penstock mcp</code> lets an AI agent list, read and check your
+        diagrams across projects; flow analysis, scenarios, code links and editing need Pro, the same as
+        from the command line. With the command line installed (<code>npm install -g @kern0x1b/penstock-cli</code>), in Claude Code: <code>claude mcp add penstock -- penstock mcp</code>.</li>
+    <li><b>Visual Studio Code</b> - the same editors, the same <code>penstock.yaml</code> and the same licence
+        as an extension for VS Code, which also registers the MCP server with Copilot.</li>
+    <li><b>Themes</b> - follow the IDE, or pick Light, Dark or Dracula for the editor, plus an optional hand-drawn diagram style.</li>
 </ul>
+
 <h3>Penstock Pro: $9 per month or $90 per year</h3>
-<p>Pro adds what only Penstock does, and the AI chat. <strong>Every new machine starts with 30 days of Pro, with no sign-up.</strong> When the trial ends you keep everything above.</p>
+<p>
+    Pro adds what only Penstock does, and the AI chat. <b>Every new machine starts with 30 days of Pro, with no
+    sign-up.</b> When the trial ends you keep everything above.
+</p>
 <ul>
-<li><strong>AI chat</strong> - the input is free to see; sending a message to your agent needs Pro.</li>
-<li><strong>Diagrams linked to the code</strong> - from a step to the worker that runs it and back, usages in code, Code Vision, variables and error codes checked across diagrams and code, tests run and debugged from the diagram, coverage on it, other repositories counted as part of the project, and Check Workers against the engine.</li>
-<li><strong>Flow analysis</strong> - finds deadlocks, branches that run twice, steps that can never run and loops with no way out, and outlines the path that leads there on the diagram.</li>
-<li><strong>Auto layout</strong> - reflows a tangled diagram into a readable left-to-right flow, with a preview before it is applied.</li>
-<li><strong>Scenarios and documentation</strong> - every distinct way through a process with its conditions, and a page per process with its picture, steps, decisions, events and data.</li>
-<li><strong>Test-case runs</strong> - Scenarios on the toolbar runs a process step by step against a local Camunda 7 or 8 engine, with mocks, and shows on the diagram what every step received, sent and changed. Test cases use Camunda Process Test's format and run in the IDE's test runner, and in CI with Team. A process can also be debugged at breakpoints.</li>
-<li><strong>Modelling conventions</strong> from <code>penstock.yaml</code>.</li>
-<li><strong>Camunda 7 to Camunda 8 conversion</strong> with a preview and job worker skeletons.</li>
+    <li><b>AI chat</b> - the input is free to see; sending a message to your agent needs Pro.</li>
+    <li><b>Diagrams linked to the code</b> - from a step to the worker that runs it and back, usages
+        in code, Code Vision, variables and error codes checked across diagrams and code, tests run
+        and debugged from the diagram, coverage on it, other repositories counted as part of the
+        project, and Check Workers against the engine.</li>
+    <li><b>Flow analysis</b> - finds deadlocks, branches that run twice, steps that can never run
+        and loops with no way out, and outlines the path that leads there on the diagram.</li>
+    <li><b>Auto layout</b> - reflows a tangled diagram into a readable left-to-right flow, with a
+        preview before it is applied.</li>
+    <li><b>Scenarios and documentation</b> - every distinct way through a process with its
+        conditions, and a page per process with its picture, steps, decisions, events and data.</li>
+    <li><b>Test-case runs</b> - Scenarios on the toolbar runs a process step by step against a local
+        Camunda 7 or 8 engine, with mocks, and shows on the diagram what every step received, sent
+        and changed. Test cases use Camunda Process Test's format and run in the IDE's test runner,
+        and in CI with Team. A process can also be debugged at breakpoints.</li>
+    <li><b>Modelling conventions</b> from <code>penstock.yaml</code>.</li>
+    <li><b>Camunda 7 to Camunda 8 conversion</b> with a preview and job worker skeletons.</li>
 </ul>
-<p><strong>Team: $29 per seat per month or $290 per seat per year.</strong> Everything in Pro inside a pipeline as well: the review bot for pull and merge requests, pull request reports, baselines and SARIF.</p>
-<p>Students, teachers and open-source maintainers get Pro free: <a href="https://getpenstock.com/education/">how to apply</a>.</p>
-<p>Buying is optional. Buy from <strong>Tools | Penstock licence...</strong>; payment is handled by Polar and the licence arrives in the IDE by itself, with no key to copy. The first payment is refunded in full on request within 30 days; ask at <a href="mailto:hello@getpenstock.com">hello@getpenstock.com</a>.</p>
+<p>
+    <b>Team: $29 per seat per month or $290 per seat per year.</b> Everything in Pro inside a pipeline as well: the
+    review bot for pull and merge requests, pull request reports, baselines and SARIF.
+</p>
+<p>
+    Students, teachers and open-source maintainers get Pro free: <a href="https://getpenstock.com/education/">how to apply</a>.
+</p>
+<p>
+    Buying is optional. Buy from <b>Tools | Penstock licence...</b>; payment is handled by Polar and the licence arrives in the
+    IDE by itself, with no key to copy. The first payment is refunded in full on request within 30 days; ask at <a href="mailto:hello@getpenstock.com">hello@getpenstock.com</a>.
+</p>
+
 <h3>Getting started</h3>
 <ol>
-<li>Open a <code>.bpmn</code>, <code>.dmn</code> or <code>.form</code> file. It opens in its editor; the raw XML or JSON is the tab beside it, in the same editor tab strip.</li>
-<li>The first time a folder is opened, Penstock asks which engine runs it - Camunda 7, Camunda 8, Operaton, CIB seven, Flowable, Activiti or plain Classic BPMN. The answer is written to <code>penstock.yaml</code> in that folder, so it is shared with everyone who clones the project and with the command line. Edit that file, or run <code>penstock init</code>, to change it later.</li>
-<li>For deployment, add a <code>deployment:</code> block to the same <code>penstock.yaml</code> with the engine's URL, and a <code>profiles:</code> block for each other environment. Passwords and client secrets are asked for in the Deploy popover and kept in the IDE password safe, never in the file.</li>
-<li>For Camunda 8 connector templates, list the files and folders in <code>elementTemplates:</code> in that file, or download them from the templates marketplace with <strong>Templates...</strong> in the More menu.</li>
+    <li>Open a <code>.bpmn</code>, <code>.dmn</code> or <code>.form</code> file. It opens in its
+        editor; the raw XML or JSON is the tab beside it, in the same editor tab strip.</li>
+    <li>The first time a folder is opened, Penstock asks which engine runs it - Camunda 7,
+        Camunda 8, Operaton, CIB seven, Flowable, Activiti or plain Classic BPMN. The answer is written to
+        <code>penstock.yaml</code> in that folder, so it is shared with everyone who clones the
+        project and with the command line. Edit that file, or run
+        <code>penstock init</code>, to change it later.</li>
+    <li>For deployment, add a <code>deployment:</code> block to the same
+        <code>penstock.yaml</code> with the engine's URL, and a
+        <code>profiles:</code> block for each other environment. Passwords and client secrets are
+        asked for in the Deploy popover and kept in the IDE password safe, never in the file.</li>
+    <li>For Camunda 8 connector templates, list the files and folders in
+        <code>elementTemplates:</code> in that file, or download them from the templates
+        marketplace with <b>Templates...</b> in the More menu.</li>
 </ol>
+
 <h3>Validation with bpmnlint</h3>
-<p>The check works with no setup: it uses the project's <code>.bpmnlintrc</code>, or <code>bpmnlint:recommended</code> when there is none, and it runs in the background whenever a diagram is open. A minimal <code>.bpmnlintrc</code> in the project root:</p>
-<p>{<br>  "extends": ["bpmnlint:recommended"],<br>  "rules": {<br>    "label-required": "error",<br>    "no-implicit-split": "warn"<br>  }<br>}</p>
-<p>Rules from your own bpmnlint plugin are the one thing the editor cannot read from <code>node_modules</code>, because it is a browser page and not a Node process. Bundle them into a single file with <code>bpmnlint-pack-config</code> and name that file in <code>penstock.yaml</code>:</p>
-<p>lint:<br>  configPath: .bpmnlintrc<br>  clientBundlePath: .bpmnlint/client.bundle.js</p>
-<p>The bundle has to be inside the project, and Penstock only loads it from a project you have trusted. The command line needs none of this: <code>penstock check</code> runs the same rules with the plugins from the project's <code>node_modules</code>. The findings are in the editor's Problems tab, in the floating check card on the canvas, and in the IDE's own Problems window, so nothing has to be open for them to be there.</p>
+<p>
+    The check works with no setup: it uses the project's <code>.bpmnlintrc</code>, or
+    <code>bpmnlint:recommended</code> when there is none, and it runs in the background whenever a
+    diagram is open. A minimal <code>.bpmnlintrc</code> in the project root:
+</p>
+<pre>{
+  "extends": ["bpmnlint:recommended"],
+  "rules": {
+    "label-required": "error",
+    "no-implicit-split": "warn"
+  }
+}</pre>
+<p>
+    Rules from your own bpmnlint plugin are the one thing the editor cannot read from
+    <code>node_modules</code>, because it is a browser page and not a Node process. Bundle them into
+    a single file with <code>bpmnlint-pack-config</code> and name that file in
+    <code>penstock.yaml</code>:
+</p>
+<pre>lint:
+  configPath: .bpmnlintrc
+  clientBundlePath: .bpmnlint/client.bundle.js</pre>
+<p>
+    The bundle has to be inside the project, and Penstock only loads it from a project you have
+    trusted. The command line needs none of this: <code>penstock check</code> runs the same rules
+    with the plugins from the project's <code>node_modules</code>. The findings are in the editor's
+    Problems tab, in the floating check card on the canvas, and in the IDE's own Problems window, so
+    nothing has to be open for them to be there.
+</p>
+
 <h3>Requirements</h3>
-<p>Any JetBrains IDE from 2023.1 with JCEF enabled - the default in the standard distributions.</p>
+<p>
+    Any JetBrains IDE from 2023.1 with JCEF enabled - the default in the standard distributions.
+</p>
+
 <h3>Privacy and support</h3>
-<p>No telemetry. Your diagrams go only to the engine you configure and, if you use the AI chat, to the agent you chose. The same licence covers the plugin, the VS Code extension, the <code>penstock</code> command line and the MCP server. Bugs and requests: <a href="https://github.com/kern0x1b/penstock-release/issues">GitHub issues</a>. Licence, billing and refunds: <a href="mailto:hello@getpenstock.com">hello@getpenstock.com</a>. <a href="https://getpenstock.com/privacy/">Privacy policy</a>.</p>
+<p>
+    No telemetry. Your diagrams go only to the engine you configure and, if you use the AI chat, to the agent you chose.
+    The same licence covers the plugin, the VS Code extension, the <code>penstock</code> command line and the MCP server.
+    Bugs and requests: <a href="https://github.com/kern0x1b/penstock-release/issues">GitHub issues</a>. Licence, billing and refunds: <a href="mailto:hello@getpenstock.com">hello@getpenstock.com</a>. <a href="https://getpenstock.com/privacy/">Privacy policy</a>.
+</p>
+
 <h3>Trademarks</h3>
-<p>Penstock is an independent product. It is not affiliated with, endorsed by, or sponsored by Camunda Services GmbH. "Camunda" and "BPMN" are used only to describe the process engines and the notation the plugin works with. BPMN is a trademark of the Object Management Group; Camunda is a trademark of Camunda Services GmbH.</p>
+<p>
+    Penstock is an independent product. It is not affiliated with, endorsed by, or sponsored by
+    Camunda Services GmbH. "Camunda" and "BPMN" are used only to describe the process engines and
+    the notation the plugin works with. BPMN is a trademark of the Object Management Group;
+    Camunda is a trademark of Camunda Services GmbH.
+</p>
+
 <h3>Open source components</h3>
-<p>This plugin bundles open-source components that remain under their own licenses. The full notices, including a source offer for the LGPL-licensed components, are available in <strong>Settings | Tools | Penstock | About | Open source licenses</strong>, and online at <a href="https://getpenstock.com/notices/">the notices page</a>.</p>
-]]></description><version>26.11.2-262</version><vendor email="oleksandr.havrysh5@gmail.com" url="">kern0x1b</vendor><rating>4.6</rating><change-notes><![CDATA[<b>Fixed</b><ul><li>The IntelliJ plugin no longer fails when a project opens with <code>InstantiationException: Class 'BpmnProjectConfigPersistence' does not define any of supported signatures</code>: the project settings service had its only constructor marked <code>@NonInjectable</code>, so the platform could not create it, and the settings migration at startup stopped.</li></ul><b>Changed</b><ul><li>Dependencies updated within their major versions: bpmnlint 12.1, dmn-js 18.0.3, form-js 2.2, properties-panel 3.59, Electron 45.3, Vite 8.3.8, Puppeteer 25.17, ESLint 10.15, Rolldown 1.3, the Agent Client Protocol SDK 2.7, the IntelliJ Platform Gradle Plugin 2.20.1, OpenAPI Generator 7.27 and Gradle 9.9.1.</li></ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="262.0" until-build="263.*"/><depends>com.intellij.modules.platform</depends><depends>intellij.libraries.jcef</depends><depends>intellij.platform.smRunner</depends><depends>intellij.platform.testRunner</depends><depends>intellij.platform.ui.jcef</depends><depends>intellij.platform.vcs</depends><depends>intellij.xml.parser</depends><depends>intellij.xml.psi</depends><tags>AI</tags><tags>Editor</tags><tags>Modeling and CASE tools</tags><tags>Static Analysis</tags><tags>Testing</tags><tags>XML</tags></idea-plugin><idea-plugin downloads="39667191" size="95667325" date="1795001081000" updatedDate="1795001081000" url=""><name>Junie, the AI coding agent by JetBrains</name><id>org.jetbrains.junie</id><description><![CDATA[<p>This plugin is retiring. Junie now runs in Air, the agent tool window built into JetBrains IDEs.</p>
+<p>
+    This plugin bundles open-source components that remain under their own licenses. The full notices,
+    including a source offer for the LGPL-licensed components, are available in
+    <b>Settings | Tools | Penstock | About | Open source licenses</b>, and online at
+    <a href="https://getpenstock.com/notices/">the notices page</a>.
+</p>]]></description><version>26.12.0-262</version><vendor email="oleksandr.havrysh5@gmail.com" url="">kern0x1b</vendor><rating>4.6</rating><change-notes><![CDATA[<b>Added</b><ul><li><code>penstock license portal</code> opens the Polar customer portal, where the buyer signs in with the e-mail they bought with and copies the licence key. Outside an interactive terminal it only prints the address.</li><li>The bpmnlint rule <code>no-multi-instance-termination</code>, free: a terminate end event inside a multi-instance subprocess ends only the iteration it belongs to while the other iterations keep running. Penstock reports it as an error with that explanation and the fix "move the terminate event outside the subprocess, or end the iteration without terminating", in Check, the Problems tab, <code>penstock check</code>, the SARIF output, the rule pages and all 18 interface languages.</li><li>Penstock now names the file and the id or name of an element template it skips because the template does not pass validation, in a translated warning in all 18 languages, instead of leaving it out silently.</li><li><code>penstock license upgrade</code> now asks why you did not buy when a checkout fails, expires or you stop waiting: pick one of six reasons or skip. Only the reason, the tier and the name of the command line are sent, never your address or machine, and a company-payment answer shows how to tick "I'm purchasing as a business" at checkout so Polar issues an invoice with your VAT id.</li></ul><b>Changed</b><ul><li>A licence is entered only by its key. After a payment, VS Code, JetBrains and the command line ask for the key from the Polar portal, or from the confirmation page, instead of a code sent to the buyer's e-mail. A pipeline takes its Team key from the portal.</li><li>Connector catalogue fetching and connector file reads and writes are one implementation shared by the command line, Web, Desktop, VS Code and the plugin. Connector file content that is not valid base64 is refused in every host; writing a connector never follows a symbolic link and never writes outside <code>~/.penstock/connectors</code>, while reading a connector that is already there through a symbolic link works. One time limit for a connector fetch applies on every host.</li><li>The <code>-231</code> build of the JetBrains plugin now covers IDEs 2023.1 to 2024.1, and there is no <code>-241</code> build: a release ships four builds instead of five. On 2024.1 the settings search no longer finds Penstock's options, as on 2023.x; the settings page under Settings | Tools | Penstock is unchanged.</li><li>Licence clients now send <code>X-Penstock-Client: &lt;tool&gt;/&lt;version&gt;</code> on every licence request, where the tool is <code>jetbrains</code>, <code>vscode</code>, <code>cli</code>, <code>web</code> or <code>desktop</code>. The IntelliJ plugin leaves the header out when it cannot determine its version. The licence service still sees no diagram or file name.</li><li>FEEL regular expressions are now evaluated by RE2JS, a linear-time engine, instead of the old pattern scanner, so a pattern cannot occupy an editor or the CLI for ever. <code>extract</code>, <code>matches</code>, <code>replace</code> and <code>split</code> share the same handling: all four Camunda flags are applied, unknown flags are ignored, with <code>x</code> whitespace and <code>#</code> comments are dropped even inside character classes and a comment ends at any line terminator Java's COMMENTS mode knows, a replacement follows Java's group rules, and <code>extract</code> refuses text over 4096 characters. Without a connected engine, <code>matches</code> and <code>extract</code> now also take their arguments by the names the Camunda engine uses (<code>input</code>, <code>pattern</code>), and a pattern RE2 cannot compile (a backreference or lookaround) evaluates to null, with the reason in the debug log, where the engine itself would still run it.</li><li>FEEL comparisons of zoned dates and times now compare instants, as the Camunda engine does, instead of comparing the local wall-clock fields.</li><li>The product now points at getpenstock.com and licence.getpenstock.com. The old licence host stays in service for released versions, so an older build keeps working.</li><li>Starting a trial is now limited per network as well as per machine and address: at most 50 new trials a day from one IPv4 /24, and one IPv6 /64 counts as one address. A refusal now names the limit it hit, this address, this network or the whole day, instead of always blaming the address.</li><li>A pipeline that asks for tokens for many runners with one confirmed key is no longer refused after a few calls: the licence service serves Polar's answer from a one-minute cache, and a key Polar no longer confirms is refused from that cache for five minutes instead of calling Polar on every runner.</li><li>Auto layout routes connectors that leave the same side of a shape through one shared pin again, and a second pass moves ends that still meet at one point apart, so diagrams keep their previous routes without stacked connector ends. A label that has already drifted off its owner is moved further out until a free place is found instead of being left on top of another shape.</li><li>Settings descriptions and other interface strings that were only in English are now translated into the 17 other languages; the English fragments of bpmnlint's own messages stay as data so that Check still recognises them.</li><li>Dependencies updated: bpmn-js 18.33.1, dmn-js 18.1.0, bpmnlint 12.2.0, @bpmn-io/properties-panel 3.60.2, bpmn-js-properties-panel 5.65.4, camunda-bpmn-js 5.39.0, diagram-js 15.30.1, dmn-migrate 0.8.0 and bpmnlint-plugin-camunda-compat 2.63.1. Penstock Desktop ships Electron 45.4.1, the command line uses pdfkit 0.21.0 and docx 9.16.0 for its PDF and Word output, and the Agent Client Protocol SDK and the language-server types are 2.9.1 and 3.18.6.</li></ul><b>Removed</b><ul><li>Signing in with an e-mail address and a code is removed everywhere: the command line's <code>penstock license login</code> and <code>penstock license key</code>, VS Code's <code>Penstock: Sign in</code> and its "Copy key for CI" action. Polar replaced the sign-in these used with one behind a browser check, and they stopped working on 30 October 2026. The licence is entered with its key, as before.</li></ul><b>Fixed</b><ul><li>VS Code: when a part of the editor fails to load as it starts, the editor now loads itself once more and writes a warning to the Penstock output. Only if that fails too does it say it could not start, and Retry there now starts the editor.</li><li>VS Code: in the command palette, the command that turns field suggestions on names the same thing as the one that turns them off, in every language.</li><li>A suggestion drawn in a properties field no longer disappears for a moment when an unrelated setting is saved, so Tab adds it instead of moving to the next control.</li><li>JetBrains: the names of Penstock's five inspections and their group in Settings | Editor | Inspections follow the IDE's language, as the rest of the plugin does; before, the English names kept them in English.</li><li>A dialog takes the keyboard as soon as it is on screen: on a busy machine, Escape pressed right after it opened was lost and the focus stayed behind it.</li><li>JetBrains: engine names in <code>penstock.yaml</code> are now read the same way as on the command line, so every name the command line accepts is accepted in the plugin as well.</li><li>FEEL without a connected engine now evaluates the built-ins the Camunda engine runs, with the same values: <code>assert</code>, <code>trim</code>, <code>uuid</code>, <code>random number</code>, <code>from json</code>, <code>to json</code>, <code>is blank</code>, <code>is defined</code>, <code>is empty</code>, <code>duplicate values</code>, <code>partition</code>, <code>extract</code>, <code>to base64</code>, <code>from base64</code>, <code>last day of month</code>, <code>get or else</code>, the DMN range functions <code>during</code>, <code>starts</code>, <code>started by</code>, <code>finishes</code>, <code>finished by</code>, <code>coincides</code>, <code>overlaps before</code> and <code>overlaps after</code>, and <code>years and months duration</code>, which returned days before. A failing <code>assert()</code> fails the evaluation. The completion no longer offers <code>is</code> and <code>list replace</code>, which the Camunda engine does not run; <code>fromAi</code> is offered as the catalogue documents it. A shared parity fixture checks the local path and the IntelliJ engine against each other.</li><li>Completion of FEEL built-in functions now offers the whole Camunda FEEL catalogue in every host: script tasks in Penstock Web, Desktop and VS Code, and the FEEL completion of the language server. Thirty-seven functions were missing before, among them <code>sum</code>, <code>min</code>, <code>max</code>, <code>mean</code>, <code>median</code>, <code>mode</code>, <code>stddev</code>, <code>product</code>, <code>trim</code>, <code>uuid</code>, <code>random number</code>, <code>union</code>, <code>partition</code>, <code>extract</code>, <code>assert</code>, <code>get or else</code>, <code>to json</code>, <code>from json</code>, <code>is empty</code>, <code>is defined</code>, <code>is blank</code>, <code>last day of month</code>, <code>during</code>, <code>starts</code> and <code>finishes</code>. Each completion shows the signature the documentation gives.</li><li>The IntelliJ plugin now completes a multi-word FEEL built-in from its first word, so typing <code>get or</code> offers <code>get or else()</code> instead of inserting <code>get get or else()</code>. It also reads multi-word built-in names as one name when colouring FEEL and completing it.</li><li>A chat failure in the IntelliJ plugin with no message now shows a generic reason in every language instead of an empty notice, and a rename whose references Penstock cannot find is refused with the reason instead of changing part of the project.</li><li>An interrupted agent request in the IntelliJ plugin is now answered as the agent hub being lost instead of as an empty successful answer; the poll that waits for an event still answers "nothing happened".</li><li>A failed licence read is no longer hidden: the VS Code status item stays visible with a retry state and writes the reason to the output channel, the web editor toasts the failure and keeps the licence it had, and the command line refuses to sell a tier it could not read. A policy pack that cannot be read now has its own screen with a hint, and an unreadable template set is carried into the template diagnosis.</li><li>Sharing as HTML no longer writes an empty page when a form is not JSON or a diagram cannot be drawn; it keeps the designed answer and reports the reason in the debug log.</li><li>Environment findings in the Connections map now carry the file and line of the definition that lacks a secret or key, and size messages keep bpmnlint's own wording when a number is missing instead of showing an invented number. Migration of a Camunda 7 task with form data but no element id no longer invents a form id; the element is left alone and reported.</li><li>Opening a scenario that cannot be read now says "Could not open &lt;name&gt;: &lt;reason&gt;" in every language, and a licence file path that is a folder is read as no licence instead of failing the read.</li><li>Project variables that the index finds after a diagram opens now reach FEEL completion in the properties panel at once when the panel has the focus but no field is being edited; before, they arrived only after the focus left the panel. While a field is being edited or a pop-up is open the panel still waits.</li><li>In the IntelliJ plugin, turning the AI chat off and on again now forgets an agent start that failed, so the chats list tries to start the agent again by itself instead of showing the old failure until you act on a chat.</li><li>Completions in a FEEL field of the form editor, such as the condition of a field, stay offered after a short pause; before, the list closed about a quarter of a second after it appeared, when the form saved the pause. A FEEL field no longer offers the name being typed as a completion of itself.</li><li>An activation that Polar answers with 404 now reports the licence service as unavailable and logs the status, instead of telling every customer that the key has no free seats.</li><li>Enter pressed the moment the completion list of a FEEL field in the form editor opens, or comes back after the form saved the field, is no longer lost: the highlighted entry is accepted as soon as the list is there.</li><li>In Penstock Web and Penstock Desktop, an action of the project tree asked for while another one was still running was dropped without a word, so a second file double-clicked right after the first did not open. Such an action now runs when its turn comes.</li><li>The VS Code extension works again on VS Code 1.88, the oldest version it supports: the file search of that version refused the pattern Penstock looks for connection files with, so the project tree stayed empty and the checks that need the project reported nothing.</li><li>Penstock Desktop no longer leaves its background server running when the app is killed or crashes. The built command line had lost the watch that ends <code>penstock web</code> once the program that started it is gone, so the server stayed and held its port.</li><li>Installing an AI agent that fails in npm or in tar now always shows the tool's own reason. On a busy machine the reason could come out empty.</li><li>An AI agent that stops by itself now always shows the last line it wrote before stopping. On a busy machine the chat could show only its exit code.</li><li>Reading a file whose absence is ordinary, such as the test cases beside a decision table, no longer writes a 404 error to the developer console of Penstock Web, Penstock Desktop and the JetBrains editor.</li><li>A compatibility finding that names no extension element no longer writes an <code>i18n.dynamic.missing</code> warning to the console.</li></ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="262.0" until-build="263.*"/><depends>com.intellij.modules.platform</depends><depends>intellij.libraries.jcef</depends><depends>intellij.platform.smRunner</depends><depends>intellij.platform.testRunner</depends><depends>intellij.platform.ui.jcef</depends><depends>intellij.platform.vcs</depends><depends>intellij.testRunner.plugin</depends><depends>intellij.xml.parser</depends><depends>intellij.xml.psi</depends><tags>AI</tags><tags>Editor</tags><tags>Modeling and CASE tools</tags><tags>Static Analysis</tags><tags>Testing</tags><tags>XML</tags></idea-plugin><idea-plugin downloads="39667191" size="95667325" date="1795001081000" updatedDate="1795001081000" url=""><name>Junie, the AI coding agent by JetBrains</name><id>org.jetbrains.junie</id><description><![CDATA[<p>This plugin is retiring. Junie now runs in Air, the agent tool window built into JetBrains IDEs.</p>
 <p>On IDE versions 2026.3 and 2026.2, the Junie Legacy plugin will stop working on January 7, 2027.</p>
 <p>Junie itself isn’t going anywhere. Same agent, new home.</p>
 <h2>How to move</h2>
