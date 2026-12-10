@@ -142,18 +142,22 @@ class ProxyHandler(BaseHTTPRequestHandler):
     def write_json(self, result):
         content = json.dumps(result).encode(charset)
 
+        ## 'Content-Type': 'application/json', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive'
+
         if 'gzip' in self.headers.get('Accept-Encoding', ''):
             compressed_content = gzip.compress(content)
 
             self.send_response(200)
-            self.send_header('Content-Type', 'application/graphql+json')
+            self.send_header('Connection', 'keep-alive')
+            self.send_header('Content-Type', 'application/json')
             self.send_header('Content-Encoding', 'gzip')
             self.send_header('Content-Length', len(compressed_content))
             self.end_headers()
             self.wfile.write(compressed_content)
         else:
             self.send_response(200)
-            self.send_header('Content-Type', 'application/graphql+json')
+            self.send_header('Connection', 'keep-alive')
+            self.send_header('Content-Type', 'application/json')
             self.send_header('Content-Length', len(content))
             self.end_headers()
             self.wfile.write(content)
