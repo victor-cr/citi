@@ -1,3 +1,4 @@
+import gzip
 import regex
 import sys
 import json
@@ -138,6 +139,25 @@ class ProxyHandler(BaseHTTPRequestHandler):
 
         print(prefix, 'Forward to', location)
 
+    def write_json(self, result):
+        content = json.dumps(results).encode(charset)
+
+        if 'gzip' in self.headers.get('Accept-Encoding', ''):
+            compressed_content = gzip.compress(content)
+
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/graphql+json')
+            self.send_header('Content-Encoding', 'gzip')
+            self.send_header('Content-Length', len(compressed_content))
+            self.end_headers()
+            self.wfile.write(compressed_content)
+        else:
+            self.send_response(200)
+            self.send_header('Content-Type', 'application/graphql+json')
+            self.send_header('Content-Length', len(content))
+            self.end_headers()
+            self.wfile.write(content)
+
     def do_POST(self):
         try:
             print('UKWN', 'POST', self.path)
@@ -208,13 +228,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                     print('SRCH', f"Searching for '{paramSearch}' (max {paramMax} plugins): {params}")
                     results = search(paramBuild, paramSearch)
 
-                content = json.dumps(results).encode(charset)
-
-                self.send_response(200)
-                self.send_header('Content-Type', 'application/graphql+json')
-                self.send_header('Content-Length', len(content))
-                self.end_headers()
-                self.wfile.write(content)
+                self.write_json(results)
 
                 print('SRCH', f"Found {len(results)} plugins")
             elif self.path.startswith('/api/search/aggregation'):
@@ -239,13 +253,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                         results = {'total': 0, 'aggregations': {}}
                         print('AGGR', f"Not mapped {url.path}")
 
-                    content = json.dumps(results).encode(charset)
-
-                    self.send_response(200)
-                    self.send_header('Content-Type', 'application/graphql+json')
-                    self.send_header('Content-Length', len(content))
-                    self.end_headers()
-                    self.wfile.write(content)
+                    self.write_json(results)
             elif self.path.startswith('/api/search/updates/compatible'):
                 print('UPDT', 'Searching', self.path)
                 url = urlparse(self.path)
@@ -262,13 +270,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 else:
                     items = lookup(paramBuild, paramXmlIds)
 
-                    content = json.dumps(items).encode(charset)
-
-                    self.send_response(200)
-                    self.send_header('Content-Type', 'application/graphql+json')
-                    self.send_header('Content-Length', len(content))
-                    self.end_headers()
-                    self.wfile.write(content)
+                    self.write_json(items)
 
                     if len(items) == 0:
                         print('UPDT', 'Not found...')
@@ -290,12 +292,8 @@ class ProxyHandler(BaseHTTPRequestHandler):
                 else:
                     result = []
 
-                content = json.dumps(result).encode(charset)
-                self.send_response(200)
-                self.send_header('Content-Type', f"application/json; charset={charset}")
-                self.send_header('Content-Length', len(content))
-                self.end_headers()
-                self.wfile.write(content)
+                self.write_json(result)
+
                 print('CMNT', len(result), 'comments')
             elif self.path.startswith('/feature/getImplementations?featureType='):
                 print('IMPL', 'Fetching', self.path)
@@ -308,13 +306,9 @@ class ProxyHandler(BaseHTTPRequestHandler):
                     ft = config['common']['featureTypes'][feature_type]
 
                     impl_file = common.to_path(targetDir, ft)
+                    result = common.load_json(f"Feature type {feature_type}", targetDir, ft, charset)
 
-                    self.send_response(200)
-                    self.send_header('Content-Type', f"application/json; charset={charset}")
-                    self.send_header('Content-Type', impl_file.stat().st_size)
-                    self.end_headers()
-                    with impl_file.open(mode='rb') as f:
-                        self.wfile.write(f.read())
+                    self.write_json(result)
 
                     print('IMPL', 'Fetched', impl_file)
                 else:
