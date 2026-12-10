@@ -140,7 +140,7 @@ class ProxyHandler(BaseHTTPRequestHandler):
         print(prefix, 'Forward to', location)
 
     def write_json(self, result):
-        content = json.dumps(results).encode(charset)
+        content = json.dumps(result).encode(charset)
 
         if 'gzip' in self.headers.get('Accept-Encoding', ''):
             compressed_content = gzip.compress(content)

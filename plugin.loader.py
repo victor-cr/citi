@@ -1,4 +1,3 @@
-import gzip
 import requests
 import regex
 import yaml
