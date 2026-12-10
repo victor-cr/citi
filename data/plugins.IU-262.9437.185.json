@@ -55656,10 +55656,10 @@
 		"version": "0.2.1"
 	},
 	{
-		"id": 1234413,
+		"id": 1235259,
 		"pluginId": 34926,
 		"pluginXmlId": "com.codequest",
-		"version": "2.0.1"
+		"version": "2.1.0"
 	},
 	{
 		"id": 1226101,
@@ -61192,12 +61192,6 @@
 		"pluginId": 36179,
 		"pluginXmlId": "in.puzaricloud.sqlclient",
 		"version": "1.0.0"
-	},
-	{
-		"id": 1234793,
-		"pluginId": 36180,
-		"pluginXmlId": "copy-log-summary-workflow-tool",
-		"version": "1.1.91"
 	},
 	{
 		"id": 1230732,

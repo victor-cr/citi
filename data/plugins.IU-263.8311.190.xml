@@ -96820,7 +96820,7 @@ generates rule syntax appropriate to each.</p>]]></description><version>2026.2.2
     <li>Integrated Ruby profiler</li>
   </ul>
 </ul>
-<p>The plugin is only available in the Ultimate edition of IntelliJ IDEA.</p>
+<p>The plugin is only available with the Ultimate subscription.</p>
 <p> Resources:</p>
 <ul>
   <li>
@@ -266643,22 +266643,7 @@ Jira and YouTrack. More server types may get the same detailed handling in the f
   <li>Added persistent single and recurring meeting-to-Jira ticket mapping with one-click meeting worklog submission.</li>
   <li>Added automatic task timer pause during colliding meetings and automatic resumption when the meeting ends.</li>
   <li>Expanded compatibility across IntelliJ IDEA 2024.2 through 2026.x+.</li>
-</ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="242.0"/><depends>Git4Idea</depends><depends>com.intellij.modules.platform</depends><tags>Productivity</tags><tags>Time Management</tags></idea-plugin><idea-plugin downloads="189" size="1716520" date="1796824377000" updatedDate="1796824377000" url=""><name>Copy Log Summary</name><id>copy-log-summary-workflow-tool</id><description><![CDATA[Reads the last console output, compresses junk, keeps important references, and copies
-        a summary to clipboard. Bound to <b>Shift+Alt+E</b>.]]></description><version>1.1.91</version><vendor email="allahhakaban@proton.me" url="">allahhakaban-ahmadi</vendor><rating>4.0</rating><change-notes><![CDATA[<h3>Added</h3>
-
-<ul><li>Add operator function for resource bundle key access in <code>MyBundle</code></li></ul>
-
-<h3>Changed</h3>
-
-<ul><li>Upgrade Gradle Wrapper to <code>9.5.0</code></li><li>Dependencies - upgrade <code>org.jetbrains.intellij.platform</code> to <code>2.16.0</code></li><li>Dependencies - upgrade IntelliJ IDEA to <code>2025.2.6.2</code></li><li>Dependencies (GitHub Actions) - upgrade <code>actions/upload-artifact</code> to <code>v7</code></li><li>Dependencies (GitHub Actions) - upgrade <code>gradle/actions/setup-gradle</code> to <code>v6</code></li><li>GitHub Actions - simplify plugin artifact upload in GitHub Actions workflow</li></ul>
-
-<h3>Removed</h3>
-
-<ul><li>Remove changelog configuration from <code>build.gradle.kts</code> as it is preconfigured now in the IntelliJ Platform Gradle Plugin</li><li>Remove <code>intellijPlatform.pluginConfiguration.description</code> default configuration from <code>build.gradle.kts</code>.</li><li>Remove <code>run-ui-tests.yml</code> workflow for outdated UI testing setup</li></ul>
-
-<h3>Fixed</h3>
-
-<ul><li>Update Run Plugin configuration to fix sandbox log file path</li><li>Remove <code>settings.gradle.kts</code> for cleanup of unused project configuration.</li></ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="261.0"/><depends>com.intellij.modules.execution</depends><depends>com.intellij.modules.platform</depends><depends>org.jetbrains.plugins.terminal</depends><tags>Productivity</tags><tags>Time Management</tags></idea-plugin><idea-plugin downloads="22" size="18858620" date="1794886623000" updatedDate="1794886623000" url=""><name>Nunc Labora</name><id>world.diligiteiustitiam.nunclabora</id><description><![CDATA[<p><strong>Nunc Labora</strong> records how long you actually work on each project, without a start/stop ritual.</p>
+</ul>]]></change-notes><idea-version min="n/a" max="n/a" since-build="242.0"/><depends>Git4Idea</depends><depends>com.intellij.modules.platform</depends><tags>Productivity</tags><tags>Time Management</tags></idea-plugin><idea-plugin downloads="22" size="18858620" date="1794886623000" updatedDate="1794886623000" url=""><name>Nunc Labora</name><id>world.diligiteiustitiam.nunclabora</id><description><![CDATA[<p><strong>Nunc Labora</strong> records how long you actually work on each project, without a start/stop ritual.</p>
 
 <p>It watches ordinary IDE activity — typing, caret moves, scrolling, window focus — and turns it into
 timed records attributed to the project, the Git branch, and the ticket id it can read from that
