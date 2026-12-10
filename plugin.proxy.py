@@ -201,8 +201,10 @@ class ProxyHandler(BaseHTTPRequestHandler):
 
                 if paramSearch == '':
                     results = random(paramBuild, paramMax)
+                    print('SRCH', f"Picking random {paramMax} plugins: {results}")
                 else:
                     results = search(paramBuild, paramSearch)
+                    print('SRCH', f"Looking for '{paramSearch}': {results}")
 
                 content = json.dumps(results).encode(charset)
 
@@ -434,7 +436,7 @@ def random(version, cnt):
     result = []
 
     for key, value in plugins.items():
-        if (cnt > 0):
+        if cnt > 0:
             result.append(value.to_json())
             cnt -= 1
         else:
