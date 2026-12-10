@@ -17,10 +17,12 @@ def to_path(directory: Path, name: str):
 
 
 def fetch(session, url, name, build, accept):
-    return session.get(url, headers={
+    response = session.get(url, headers={
         'User-Agent': f"{name}/{build}",
         'Accept': accept
     })
+    print(response.headers)
+    return response
 
 
 def load_config(directory: Path):

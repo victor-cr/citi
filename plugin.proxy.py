@@ -188,8 +188,6 @@ class ProxyHandler(BaseHTTPRequestHandler):
 
     def do_GET(self):
         try:
-            print('HEAD', self.headers)
-
             for pattern in replacements:
                 match = pattern.fullmatch(self.path)
                 if match is not None:
