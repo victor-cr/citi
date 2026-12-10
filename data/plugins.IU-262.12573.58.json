@@ -4650,10 +4650,10 @@
 		"version": "1.0"
 	},
 	{
-		"id": 1231936,
+		"id": 1235439,
 		"pluginId": 10253,
 		"pluginXmlId": "com.illuminatedcloud2.intellij",
-		"version": "2.4.3.6"
+		"version": "2.4.3.7"
 	},
 	{
 		"id": 1227512,
@@ -6540,10 +6540,10 @@
 		"version": "1.24"
 	},
 	{
-		"id": 1224265,
+		"id": 1235413,
 		"pluginId": 11349,
 		"pluginXmlId": "aws.toolkit",
-		"version": "4.10.262"
+		"version": "4.11.262"
 	},
 	{
 		"id": 54127,
@@ -17688,10 +17688,10 @@
 		"version": "0.21.4"
 	},
 	{
-		"id": 1234469,
+		"id": 1235409,
 		"pluginId": 18813,
 		"pluginXmlId": "de.php_perfect.intellij.ddev",
-		"version": "1.3.0+261"
+		"version": "1.3.1+261"
 	},
 	{
 		"id": 165319,
@@ -19458,10 +19458,10 @@
 		"version": "3.0"
 	},
 	{
-		"id": 1205527,
+		"id": 1235442,
 		"pluginId": 20198,
 		"pluginXmlId": "lermitage.intellij.ilovedevtoys",
-		"version": "1.15.0"
+		"version": "1.15.1"
 	},
 	{
 		"id": 1171923,
@@ -23562,10 +23562,10 @@
 		"version": "2026.11.11"
 	},
 	{
-		"id": 1234738,
+		"id": 1235433,
 		"pluginId": 23556,
 		"pluginXmlId": "com.ilscipio.magnolia-integration",
-		"version": "2026.2.15"
+		"version": "2026.2.16"
 	},
 	{
 		"id": 607329,
@@ -27750,10 +27750,10 @@
 		"version": "0.2.1"
 	},
 	{
-		"id": 1231662,
+		"id": 1235302,
 		"pluginId": 26457,
 		"pluginXmlId": "net.optionfactory.jetbrains.ansivault",
-		"version": "0.0.17"
+		"version": "0.0.18"
 	},
 	{
 		"id": 675986,
@@ -33756,10 +33756,10 @@
 		"version": "0.2.0"
 	},
 	{
-		"id": 1234892,
+		"id": 1235329,
 		"pluginId": 29174,
 		"pluginXmlId": "com.github.hechtcarmel.jetbrainsindexmcpplugin",
-		"version": "5.20.12"
+		"version": "5.20.13"
 	},
 	{
 		"id": 903721,
@@ -36750,10 +36750,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1222309,
+		"id": 1235443,
 		"pluginId": 30172,
 		"pluginXmlId": "io.github.setheclark.flocon_plugin",
-		"version": "0.4.0"
+		"version": "0.5.0"
 	},
 	{
 		"id": 993022,
@@ -37590,10 +37590,10 @@
 		"version": "1.0.14"
 	},
 	{
-		"id": 1233368,
+		"id": 1235401,
 		"pluginId": 30415,
 		"pluginXmlId": "com.github.catatafishen.ideagentforcopilot",
-		"version": "2.15.1"
+		"version": "2.15.4"
 	},
 	{
 		"id": 971436,
@@ -40306,6 +40306,12 @@
 		"pluginId": 31200,
 		"pluginXmlId": "com.github.restfulapisearch",
 		"version": "1.1.7"
+	},
+	{
+		"id": 1235402,
+		"pluginId": 31202,
+		"pluginXmlId": "org.xtclang.idea",
+		"version": "0.5.0"
 	},
 	{
 		"id": 1030252,
@@ -43374,10 +43380,10 @@
 		"version": "2.7.6"
 	},
 	{
-		"id": 1234965,
+		"id": 1235368,
 		"pluginId": 32047,
 		"pluginXmlId": "dev.lid",
-		"version": "0.4.0"
+		"version": "0.4.1"
 	},
 	{
 		"id": 1229704,
@@ -45186,10 +45192,10 @@
 		"version": "0.3.1"
 	},
 	{
-		"id": 1232318,
+		"id": 1235316,
 		"pluginId": 32514,
 		"pluginXmlId": "de.darkatra.bfme2.bfme2-idea-plugin",
-		"version": "1.0.4"
+		"version": "1.0.5"
 	},
 	{
 		"id": 1164043,
@@ -45546,10 +45552,10 @@
 		"version": "1.3.1"
 	},
 	{
-		"id": 1190360,
+		"id": 1235330,
 		"pluginId": 32603,
 		"pluginXmlId": "io.github.archunitlens",
-		"version": "0.3.2"
+		"version": "0.3.3"
 	},
 	{
 		"id": 1199376,
@@ -48402,10 +48408,10 @@
 		"version": "0.11.0"
 	},
 	{
-		"id": 1232225,
+		"id": 1235322,
 		"pluginId": 33314,
 		"pluginXmlId": "com.intellij.air",
-		"version": "262.8665.568-windows-x86_64"
+		"version": "262.8665.574-windows-x86_64"
 	},
 	{
 		"id": 1185152,
@@ -48606,10 +48612,10 @@
 		"version": "1.1.2"
 	},
 	{
-		"id": 1232619,
+		"id": 1234589,
 		"pluginId": 33354,
 		"pluginXmlId": "private-ai-plugin",
-		"version": "1.3.1"
+		"version": "1.3.2"
 	},
 	{
 		"id": 1201051,
@@ -52290,10 +52296,10 @@
 		"version": "0.3.0"
 	},
 	{
-		"id": 1234489,
+		"id": 1235441,
 		"pluginId": 34204,
 		"pluginXmlId": "dev.koltyakov.varro-openjet",
-		"version": "0.14.12"
+		"version": "0.14.14"
 	},
 	{
 		"id": 1169089,
@@ -53082,10 +53088,10 @@
 		"version": "0.1.0"
 	},
 	{
-		"id": 1234884,
+		"id": 1235438,
 		"pluginId": 34384,
 		"pluginXmlId": "io.mateu.ijp.plugin",
-		"version": "3.0.23"
+		"version": "3.0.24"
 	},
 	{
 		"id": 1220835,
@@ -53772,10 +53778,10 @@
 		"version": "26.10.1204"
 	},
 	{
-		"id": 1231801,
+		"id": 1235406,
 		"pluginId": 34540,
 		"pluginXmlId": "us.nimbusxr.axx.idea",
-		"version": "0.8.2026120301"
+		"version": "0.8.2026121001"
 	},
 	{
 		"id": 1190332,
@@ -57324,10 +57330,10 @@
 		"version": "0.5.0"
 	},
 	{
-		"id": 1234894,
+		"id": 1235412,
 		"pluginId": 35273,
 		"pluginXmlId": "net.gmmhub.haproxy",
-		"version": "0.6.2"
+		"version": "0.7.0"
 	},
 	{
 		"id": 1201655,
@@ -58710,10 +58716,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1234712,
+		"id": 1235445,
 		"pluginId": 35585,
 		"pluginXmlId": "bondevn.claudestrator",
-		"version": "0.25.1"
+		"version": "0.27.0"
 	},
 	{
 		"id": 1212146,
@@ -60918,10 +60924,10 @@
 		"version": "1.16.1"
 	},
 	{
-		"id": 1228516,
+		"id": 1235429,
 		"pluginId": 36099,
 		"pluginXmlId": "pandacub.games.pandacub-dracula",
-		"version": "1.2.2"
+		"version": "1.2.3"
 	},
 	{
 		"id": 1219473,
@@ -61254,10 +61260,10 @@
 		"version": "1.0.0"
 	},
 	{
-		"id": 1232476,
+		"id": 1235437,
 		"pluginId": 36165,
 		"pluginXmlId": "com.borisovcode.gitflow.navigator",
-		"version": "1.4.0"
+		"version": "1.4.1"
 	},
 	{
 		"id": 1221555,
@@ -62502,10 +62508,10 @@
 		"version": "1.1.0"
 	},
 	{
-		"id": 1228424,
+		"id": 1235331,
 		"pluginId": 36466,
 		"pluginXmlId": "ru.avicorp.sensitivedata.studio",
-		"version": "0.1.11"
+		"version": "0.1.14"
 	},
 	{
 		"id": 1233794,
@@ -62748,10 +62754,10 @@
 		"version": "2026.2.8"
 	},
 	{
-		"id": 1231757,
+		"id": 1235444,
 		"pluginId": 36528,
 		"pluginXmlId": "io.github.roby84.encrypted-topic-viewer",
-		"version": "1.1.1"
+		"version": "1.1.4"
 	},
 	{
 		"id": 1229332,
@@ -63624,16 +63630,16 @@
 		"version": "0.2.19"
 	},
 	{
-		"id": 1234662,
+		"id": 1235418,
 		"pluginId": 37039,
 		"pluginXmlId": "com.devuloopers.knet.androidstudio",
-		"version": "0.2.4"
+		"version": "0.2.5"
 	},
 	{
-		"id": 1235105,
+		"id": 1235428,
 		"pluginId": 37042,
 		"pluginXmlId": "zigdym.zig-did-you-mean",
-		"version": "0.15.3"
+		"version": "0.15.5"
 	},
 	{
 		"id": 1232691,
@@ -63780,10 +63786,10 @@
 		"version": "1.0.1"
 	},
 	{
-		"id": 1234901,
+		"id": 1235334,
 		"pluginId": 37070,
 		"pluginXmlId": "net.gmmhub.traefik",
-		"version": "0.2.2"
+		"version": "0.3.0"
 	},
 	{
 		"id": 1234371,
