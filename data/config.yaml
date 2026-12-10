@@ -31,8 +31,11 @@ common:
         - https://data.services.jetbrains.com/products?code=IIU&release.type=eap%2Crc%2Crelease&fields=distributions%2Clink%2Cname%2Creleases
       builds:
         # Latest 2026.3 with security fix
-        - build: 263.7307.353
+        - build: 263.8311.190
           enabled: true
+          version: '2026.3.1'
+        - build: 263.7307.353
+          enabled: false
           version: '2026.3.0.1'
         # Latest 2026.2 with security fix
         - build: 262.12573.58
