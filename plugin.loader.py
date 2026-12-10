@@ -1,3 +1,4 @@
+import gzip
 import requests
 import regex
 import yaml
@@ -28,6 +29,10 @@ mappings = config['common']['mapping']
 locationFile = targetDir / config['common']['plugins']['location']
 startedAt = datetime.now()
 
+accept_all = '*/*'
+accept_xml = f"application/xml; charset={charset}"
+accept_json = f"application/json; charset={charset}"
+
 print("Started at", startedAt)
 
 replacements = {}
@@ -53,7 +58,11 @@ for mapping in mappings:
 with requests.Session() as session:
     session.headers.update({
         'Accept-Encoding': config['common']['http']['acceptEncoding'],
-        'User-Agent': config['common']['http']['userAgent']
+        'User-Agent': config['common']['http']['userAgent'],
+        'Cache-Control': 'no-cache',
+        'Pragma': 'no-cache',
+        'Connection': 'keep-alive',
+        'Accept': accept_all
     })
 
     for ft in config['common']['featureTypes']:
@@ -84,11 +93,15 @@ with requests.Session() as session:
     )
 
     for appConfig in config['common']['applications']:
+        ua_name = appConfig['name']
+
         for info in appConfig['builds']:
             if info.get('enabled', False):
                 appBuild = appConfig['code'] + '-' + info['build']
                 appName = appConfig['name'] + ' ' + info['version']
-                response = session.get(f"{sourceUrl}/plugins/list/?build={appBuild}")
+                ua_build = info['build']
+
+                response = common.fetch(session,f"{sourceUrl}/plugins/list/?build={appBuild}", ua_build, ua_name, accept_xml)
 
                 if response.status_code == 200:
                     xmlFile = f"plugins.{appBuild}.xml"
@@ -139,7 +152,7 @@ with requests.Session() as session:
 
                             request = f"{sourceUrl}/api/search/updates/compatible?{urlencode(params, True)}"
 
-                            jsonResponse = session.get(request)
+                            jsonResponse = common.fetch(session, request, ua_name, ua_build, accept_json)
 
                             if jsonResponse.status_code == 200:
                                 data = jsonResponse.json()
@@ -181,7 +194,8 @@ with requests.Session() as session:
     for k in comments:
         i += 1
         if arg2 is not None or comments[k] is None:
-            r = session.get(f"{sourceUrl}/api/products/intellij/plugins/{quote(k, safe='')}/comments")
+            r = common.fetch(session, f"{sourceUrl}/api/products/intellij/plugins/{quote(k, safe='')}/comments", ua_name, ua_build, accept_json)
+
             if jsonResponse.status_code == 200:
                 try:
                     comment = r.json()

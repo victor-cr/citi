@@ -13,7 +13,14 @@ def to_dir(directory: str):
 
 
 def to_path(directory: Path, name: str):
-    return directory /name
+    return directory / name
+
+
+def fetch(session, url, name, build, accept):
+    return session.get(url, headers={
+        'User-Agent': f"{name}/{build}",
+        'Accept': accept
+    })
 
 
 def load_config(directory: Path):

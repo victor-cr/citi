@@ -25380,10 +25380,10 @@
 		"version": "1.5"
 	},
 	{
-		"id": 1110760,
+		"id": 1235452,
 		"pluginId": 24850,
 		"pluginXmlId": "de.achimonline.quickjinja",
-		"version": "1.9.0"
+		"version": "1.10.0"
 	},
 	{
 		"id": 1225647,
@@ -41586,10 +41586,10 @@
 		"version": "0.6.0"
 	},
 	{
-		"id": 1233283,
+		"id": 1235447,
 		"pluginId": 31581,
 		"pluginXmlId": "com.tradeskillmaster.wowlua-ls",
-		"version": "0.40.3"
+		"version": "0.41.0"
 	},
 	{
 		"id": 1048907,
@@ -44430,10 +44430,10 @@
 		"version": "1.0.8"
 	},
 	{
-		"id": 1081947,
+		"id": 1235448,
 		"pluginId": 32334,
 		"pluginXmlId": "com.github.valentincre.intellijpluginjsonfinder",
-		"version": "1.0.0"
+		"version": "1.1.0"
 	},
 	{
 		"id": 1186158,
@@ -63384,10 +63384,10 @@
 		"version": "0.2.19"
 	},
 	{
-		"id": 1235418,
+		"id": 1235450,
 		"pluginId": 37039,
 		"pluginXmlId": "com.devuloopers.knet.androidstudio",
-		"version": "0.2.5"
+		"version": "0.2.6"
 	},
 	{
 		"id": 1235428,
@@ -63732,10 +63732,10 @@
 		"version": "0.1.1"
 	},
 	{
-		"id": 1233730,
+		"id": 1235451,
 		"pluginId": 37148,
 		"pluginXmlId": "com.github.loopmanuel.liquideye",
-		"version": "1.0.0"
+		"version": "1.0.3"
 	},
 	{
 		"id": 1234470,
