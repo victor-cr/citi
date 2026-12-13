@@ -32713,6 +32713,7 @@
 	],
 	"ai.codesetu.codesetu": [],
 	"ai.coralos.coralcode": [],
+	"ai.coverops.ide": [],
 	"ai.deepdraw.jetbrains": [],
 	"ai.deepseek.harness.ide-plugin": [],
 	"ai.dev.tools.cobol": [],
@@ -33534,6 +33535,7 @@
 	"ai.sanakan.fugu.idea": [],
 	"ai.specdd.idea": [],
 	"ai.specstream": [],
+	"ai.testingops.ide": [],
 	"ai.trackaboo.jetbrains": [],
 	"ai.unifiedprocess.tools.ij": [],
 	"ai.vegaduta.ide": [],
@@ -34950,6 +34952,7 @@
 			"rating": 0
 		}
 	],
+	"api-my-ide": [],
 	"apicopilot": [],
 	"app.aicommit.plugin": [
 		{
@@ -35585,6 +35588,7 @@
 		}
 	],
 	"app.factoryline": [],
+	"app.farcall.jetbrains": [],
 	"app.firebridge": [],
 	"app.gotempest.remote": [],
 	"app.heckit.ide.aihandoff": [],
@@ -42259,6 +42263,7 @@
 	"ch.raffael.meldioc": [],
 	"ch.repolevedavaj.projectenv.intellijplugin": [],
 	"ch.ristin.icontract_hypothesis_pycharm.icontract-hypothesis-pycharm": [],
+	"ch.samuelgiss.islands-dark-muted": [],
 	"ch.sonensei.canopy": [],
 	"ch.wellernet.intellij.plugins.xraycucumber": [
 		{
@@ -46059,6 +46064,24 @@
 	"cn.tinyue.commentnavigation": [],
 	"cn.today-tech.infra-assistant": [],
 	"cn.torna.torna": [],
+	"cn.treedeep.md2other": [
+		{
+			"author": {
+				"id": "5f3ce3c9-9421-4552-b2a5-5b2c9888ded1",
+				"link": "/author/5f3ce3c9-9421-4552-b2a5-5b2c9888ded1",
+				"name": "Treedeep Zhou"
+			},
+			"cdate": "1797046407000",
+			"comment": "<p>good</p>\n",
+			"id": 146660,
+			"plugin": {
+				"id": 37229,
+				"link": "/plugin/37229-markdown-export",
+				"name": "Markdown Export"
+			},
+			"rating": 0
+		}
+	],
 	"cn.varsa.idea.eclipse.pde.partial": [
 		{
 			"author": {
@@ -50192,6 +50215,7 @@
 			"rating": 5
 		}
 	],
+	"codex.batch.inline.review": [],
 	"codiumai.codiumai": [
 		{
 			"author": {
@@ -54630,6 +54654,7 @@
 	"com.aidimag.plugin": [],
 	"com.aifbd.arms": [],
 	"com.aigit": [],
+	"com.aigitmuse.plugin": [],
 	"com.air.cursor.opener": [],
 	"com.aireview.plugin": [],
 	"com.airmour.markmap": [],
@@ -65765,6 +65790,7 @@
 	"com.bracketbow": [],
 	"com.brain.intelligent.SerializationCoder": [],
 	"com.braingrain.keystoreview": [],
+	"com.braingrain.xlsxeditor": [],
 	"com.branchfuse": [],
 	"com.branchmapping.plugin": [],
 	"com.branchpeek": [],
@@ -88852,6 +88878,7 @@
 		}
 	],
 	"com.fighting.study.daily_newspaper_generator": [],
+	"com.filamentdev.filament": [],
 	"com.filippochinni.settings-ides--color-theme": [],
 	"com.filippochinni.settings-ides--keymap": [],
 	"com.fin.openmodel.preview": [],
@@ -103838,6 +103865,7 @@
 		}
 	],
 	"com.github.flounder4130.duplicatefinderidea": [],
+	"com.github.flowfan.eventbus": [],
 	"com.github.fmueller.jarvis": [],
 	"com.github.fnunezkanut.bbcloud": [
 		{
@@ -130348,12 +130376,14 @@
 	],
 	"com.gradum.idea": [],
 	"com.gramshift.accessviewer": [],
+	"com.gramshift.adoreview": [],
 	"com.gramshift.agenteyes": [],
 	"com.gramshift.bbreview": [],
 	"com.gramshift.bundleeditor": [],
 	"com.gramshift.copyforai": [],
 	"com.gramshift.dotenvguard": [],
 	"com.gramshift.giteapr": [],
+	"com.gramshift.glreview": [],
 	"com.gramshift.leftover": [],
 	"com.gramshift.lostcode": [],
 	"com.gramshift.mdbviewer": [],
@@ -131680,6 +131710,7 @@
 	"com.harmonyaidraw.deveco": [],
 	"com.harmonybot.ide.deveco": [],
 	"com.harshalkudale.knobdeck.companion": [],
+	"com.hasbati.hijri-date": [],
 	"com.hasintech.intellij.angularTemplates": [
 		{
 			"author": {
@@ -132829,6 +132860,7 @@
 	"com.herreromarcos.idea.hivemindplugin": [],
 	"com.herreromarcos.idea.tapestry4plugin": [],
 	"com.herrlegno.dracula-void": [],
+	"com.hexreviewer.hexeditor": [],
 	"com.heyangli.www.translation": [],
 	"com.heytea.plugin.ccg": [
 		{
@@ -151564,6 +151596,88 @@
 			"rating": 3
 		}
 	],
+	"com.intellij.zh-tw": [
+		{
+			"author": {
+				"id": "b6a3fe17-4344-4700-a038-cbf4bb659cc7",
+				"link": "/author/b6a3fe17-4344-4700-a038-cbf4bb659cc7",
+				"name": "\u5433\u7949\u8ed2"
+			},
+			"cdate": "1682045022000",
+			"comment": "<p>\u8acb\u554f\u5718\u968a\u6709MAC\u7248\u672c\u55ce</p>\n",
+			"id": 82718,
+			"plugin": {
+				"id": 18365,
+				"link": "/plugin/18365-chinese-traditional-language-pack-----",
+				"name": "Chinese (Traditional) Language Pack / \u7e41\u9ad4\u4e2d\u6587\u8a9e\u8a00\u5305"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "104477a1-905b-448e-b540-11590cd163c9",
+				"link": "/author/104477a1-905b-448e-b540-11590cd163c9",
+				"name": "JiaYu Sun"
+			},
+			"cdate": "1672842481000",
+			"comment": "<p>\u611f\u8b1d\u958b\u767c\u5718\u968a</p>\n",
+			"id": 77677,
+			"plugin": {
+				"id": 18365,
+				"link": "/plugin/18365-chinese-traditional-language-pack-----",
+				"name": "Chinese (Traditional) Language Pack / \u7e41\u9ad4\u4e2d\u6587\u8a9e\u8a00\u5305"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "0fd5c209-a616-4fab-8240-68ad738fa6cf",
+				"link": "/author/0fd5c209-a616-4fab-8240-68ad738fa6cf",
+				"name": "Luke Chang"
+			},
+			"cdate": "1664679468000",
+			"comment": "<p>\u96e3\u5f97\u6709\u4eba\u9858\u610f\u82b1\u5fc3\u529b\u505a\u7e41\u4e2d\u5316\uff01\u5982\u679c\u6709\u6a5f\u6703\u4e5f\u5e0c\u671b\u80fd\u51fa\u4e00\u9ede\u5fc3\u529b</p>\n",
+			"id": 72421,
+			"plugin": {
+				"id": 18365,
+				"link": "/plugin/18365-chinese-traditional-language-pack-----",
+				"name": "Chinese (Traditional) Language Pack / \u7e41\u9ad4\u4e2d\u6587\u8a9e\u8a00\u5305"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "39efc800-8b2a-4ea9-bb87-fa47a92436b1",
+				"link": "/author/39efc800-8b2a-4ea9-bb87-fa47a92436b1",
+				"name": "Li Li"
+			},
+			"cdate": "1646410770000",
+			"comment": "<p>\u4e0d\u652f\u63f4\u6700\u65b0\u7684\u7248\u672c</p>\n",
+			"id": 65146,
+			"plugin": {
+				"id": 18365,
+				"link": "/plugin/18365-chinese-traditional-language-pack-----",
+				"name": "Chinese (Traditional) Language Pack / \u7e41\u9ad4\u4e2d\u6587\u8a9e\u8a00\u5305"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "67e96bc2-ecc7-458a-a6fd-c99fef4a38cb",
+				"link": "/author/67e96bc2-ecc7-458a-a6fd-c99fef4a38cb",
+				"name": "s wu"
+			},
+			"cdate": "1642697814000",
+			"comment": "<p>\u7528\u8a5e\u4e0d\u5920\u6e96\u78ba\uff0c\u5e0c\u671b\u80fd\u5920\u76e1\u5feb\u66f4\u65b0</p>\n",
+			"id": 63809,
+			"plugin": {
+				"id": 18365,
+				"link": "/plugin/18365-chinese-traditional-language-pack-----",
+				"name": "Chinese (Traditional) Language Pack / \u7e41\u9ad4\u4e2d\u6587\u8a9e\u8a00\u5305"
+			},
+			"rating": 0
+		}
+	],
 	"com.intellj.plugin.SpringBootBannerPlugin": [
 		{
 			"author": {
@@ -153513,6 +153627,7 @@
 			"rating": 1
 		}
 	],
+	"com.jasyptview.JasyptView": [],
 	"com.java256.typingCat": [
 		{
 			"author": {
@@ -163604,6 +163719,7 @@
 		}
 	],
 	"com.joh.easy-mql": [],
+	"com.johnazer.georaster": [],
 	"com.johnlindquist.plugins.DownloadSelection": [],
 	"com.johnnyblabs.openspec": [
 		{
@@ -166134,6 +166250,7 @@
 	"com.keepdev.PyCharmBrowserExtension": [],
 	"com.keeper7.dotvvm": [],
 	"com.keepersecurity.jetbrains": [],
+	"com.keltrel.testgap": [],
 	"com.ken.savebackup": [
 		{
 			"author": {
@@ -177008,6 +177125,7 @@
 	"com.mc1.cmssync": [],
 	"com.mc1.sqlagent": [],
 	"com.mcode.MCode": [],
+	"com.mcpez.confighelper": [],
 	"com.mcst.easyfk.generator.idea": [
 		{
 			"author": {
@@ -180117,6 +180235,24 @@
 	],
 	"com.moyu.fishbrowser": [],
 	"com.moyu.panel": [],
+	"com.moyu.zhihu.native.reader": [
+		{
+			"author": {
+				"id": "f2a235ad-59d8-4590-aa0e-d5ec40e9ffd7",
+				"link": "/author/f2a235ad-59d8-4590-aa0e-d5ec40e9ffd7",
+				"name": "\u8d75\u521a"
+			},
+			"cdate": "1796977080000",
+			"comment": "<p>\u611f\u89c9\u7528\u7740\u8fd8\u4e0d\u9519\u7684\u8bdd\uff0c\u9ebb\u70e6\u7559\u4e0b\u4e00\u6761\u8bc4\u4ef7\u5427\ud83d\ude0a\nIf you find it helpful, please leave a review\ud83d\ude0a</p>\n",
+			"id": 146638,
+			"plugin": {
+				"id": 37232,
+				"link": "/plugin/37232-zhihu-reader-native-document-view-",
+				"name": "Zhihu Reader (Native Document View)"
+			},
+			"rating": 0
+		}
+	],
 	"com.mozt.plugins.restful": [
 		{
 			"author": {
@@ -188451,6 +188587,7 @@
 	],
 	"com.piekill.transmitter": [],
 	"com.pika.ideaControlMcp": [],
+	"com.pimtegelaar.robloxmeshviewer": [],
 	"com.pine.fast.plugin": [],
 	"com.pingfangx.plugin.RenameFileX": [
 		{
@@ -191712,6 +191849,8 @@
 	"com.queukat.advsqlinjection": [],
 	"com.queukat.livy-new": [],
 	"com.quickcommands": [],
+	"com.quickdrawlabs.healthcareedifhirlens": [],
+	"com.quickdrawlabs.structured-log-financial-viewer": [],
 	"com.quickmanual.ftc.assistant": [],
 	"com.quicknote.plugin": [],
 	"com.quickref.intellij-plugin": [],
@@ -193494,6 +193633,7 @@
 	],
 	"com.risingmind.promptmate": [],
 	"com.ritacsullag.reviewer-plugin": [],
+	"com.ritenoar.aloudrite": [],
 	"com.riven.unique.plugin.id": [],
 	"com.rmondjone.commit_plugin": [
 		{
@@ -194909,6 +195049,7 @@
 	"com.sagiadinos.garlic.widgets.jetbrains": [],
 	"com.sahil0.debugmcp": [],
 	"com.sahiljaroli.composeoptimizer": [],
+	"com.sailingg.tfstateguard": [],
 	"com.saket.commentcontinuation": [
 		{
 			"author": {
@@ -196180,6 +196321,7 @@
 	],
 	"com.scireum.sirius-startup-notify": [],
 	"com.scopelantern.plugin": [],
+	"com.scopelens.idea": [],
 	"com.scopelock.ai": [],
 	"com.scottmcmullan.nord-islands-theme": [
 		{
@@ -204933,6 +205075,7 @@
 	"com.syrobin.java.code.generate": [],
 	"com.sysid.bkmr": [],
 	"com.system32dev.ImageBoard": [],
+	"com.sysware.packcommit": [],
 	"com.szlaokai.icongenerator": [],
 	"com.tabbyml.intellij-tabby": [
 		{
@@ -214275,6 +214418,7 @@
 			"rating": 5
 		}
 	],
+	"com.vhausler.sorter": [],
 	"com.viacheslavkudinov.doppler": [],
 	"com.vico.theme.dark.v15": [],
 	"com.victoragudo.nova.theme": [],
@@ -223051,17 +223195,23 @@
 			"rating": 0
 		}
 	],
+	"com.zydeno.authortag": [],
 	"com.zydeno.csvdelta": [],
 	"com.zydeno.envlayers": [],
 	"com.zydeno.eolcheck": [],
 	"com.zydeno.ignorewhy": [],
 	"com.zydeno.imagediff": [],
+	"com.zydeno.kelzavik.findexport": [],
 	"com.zydeno.localedelta": [],
 	"com.zydeno.lockfilecompare": [],
+	"com.zydeno.nerivak": [],
+	"com.zydeno.recentprojects": [],
 	"com.zydeno.signmatch": [],
+	"com.zydeno.stoptracking": [],
 	"com.zydeno.testdelta": [],
 	"com.zydeno.themes.bronvane": [],
 	"com.zydeno.themes.lithanne": [],
+	"com.zydeno.trelviku": [],
 	"com.zys.http": [
 		{
 			"author": {
@@ -233117,6 +233267,7 @@
 			"rating": 5
 		}
 	],
+	"dev.arahet.codewalk": [],
 	"dev.ardakazanci.droidprogress": [],
 	"dev.arfran.MavenSearcher": [
 		{
@@ -233237,6 +233388,7 @@
 			"rating": 1
 		}
 	],
+	"dev.arvtek.pairshare": [],
 	"dev.ashenarx.classic.toolbars.toggle": [],
 	"dev.ashenarx.git.master": [],
 	"dev.ashenarx.project-switcher": [],
@@ -233249,6 +233401,7 @@
 	"dev.avenrail.claudesessionautotitle": [],
 	"dev.avh.logconsole": [],
 	"dev.axlers.axle": [],
+	"dev.ayahwaqfa.androidstudio": [],
 	"dev.azn9.plugins.discord": [
 		{
 			"author": {
@@ -234039,6 +234192,7 @@
 	],
 	"dev.cempw.cem": [],
 	"dev.changelogpilot.local": [],
+	"dev.changetreestats": [],
 	"dev.chocobo.progress": [],
 	"dev.chosengeneration.lightcode": [],
 	"dev.ckb.jetbrains": [],
@@ -234111,6 +234265,7 @@
 	"dev.codetime.codetime-jetbrains": [],
 	"dev.codex.apple-music-controls": [],
 	"dev.commitloom.idea": [],
+	"dev.commitproof": [],
 	"dev.containermanager.applecontainer": [],
 	"dev.cool.task.ssh": [],
 	"dev.coolbreeze.vuelite": [],
@@ -236363,6 +236518,7 @@
 		}
 	],
 	"dev.imanity.godot.uidnesting": [],
+	"dev.imeshift": [],
 	"dev.isira.jaspring": [],
 	"dev.ispa.grammar": [],
 	"dev.issuetoolwindow.github": [],
@@ -236772,6 +236928,7 @@
 		}
 	],
 	"dev.jetplugins.blulocodarktheme": [],
+	"dev.jetplugins.christmasislands": [],
 	"dev.jetplugins.cloudflare": [],
 	"dev.jetplugins.dbml": [],
 	"dev.jetplugins.duckdb": [],
@@ -237046,6 +237203,7 @@
 			"rating": 0
 		}
 	],
+	"dev.joaoqueiroz.macrokeybind": [],
 	"dev.jolta": [],
 	"dev.jordond.compose-resources-kit": [
 		{
@@ -237153,6 +237311,7 @@
 		}
 	],
 	"dev.knthmn.herdr-session-manager": [],
+	"dev.kolektyv.ide": [],
 	"dev.koltyakov.varro-openjet": [
 		{
 			"author": {
@@ -237778,6 +237937,7 @@
 	"dev.livingcode.theme": [],
 	"dev.local.notebook-image-manager": [],
 	"dev.localebreeze.jetbrains": [],
+	"dev.logstream.plugin": [],
 	"dev.logwren": [],
 	"dev.loji.notes": [],
 	"dev.lonami.uniffi-dl": [
@@ -239279,6 +239439,7 @@
 	"dev.nz3x.deplens": [],
 	"dev.oauthlint": [],
 	"dev.omnicode.agent": [],
+	"dev.omniroute.jetbrains": [],
 	"dev.onewindow": [],
 	"dev.onlyonce.testonlymethods": [],
 	"dev.opencollab": [],
@@ -239427,6 +239588,7 @@
 			"rating": 5
 		}
 	],
+	"dev.parquetdiff.plugin": [],
 	"dev.past.jetbrains": [
 		{
 			"author": {
@@ -240731,6 +240893,7 @@
 	"dev.pyprotocolgutter": [],
 	"dev.qcoding.aichangeradar": [],
 	"dev.qlang.jetbrains": [],
+	"dev.quartz.file-icons": [],
 	"dev.rajkavadia.flutter-debug-run": [],
 	"dev.red.apiscope": [],
 	"dev.red.yaml2props": [],
@@ -241359,6 +241522,7 @@
 	"dev.springapi.workbench": [],
 	"dev.springfoundry.plugin": [],
 	"dev.sproto.language": [],
+	"dev.sqlitediff.plugin": [],
 	"dev.squeeze.imagesqueeze": [],
 	"dev.steelesh.sotto": [],
 	"dev.steelesh.sotto.icons": [],
@@ -242796,6 +242960,7 @@
 		}
 	],
 	"dk.erikzielke.gitblit": [],
+	"dk.ingi.pyreflypycharm": [],
 	"dk.lost_world.Dictionary": [
 		{
 			"author": {
@@ -257836,10 +258001,12 @@
 	],
 	"io.github.biezhi.plugins.gitmoji-unicode": [],
 	"io.github.bitshiftdev.mavendetective": [],
+	"io.github.black1552.multilanguage": [],
 	"io.github.blenminer.purrlang": [],
 	"io.github.blenminer.tide": [],
 	"io.github.boge-mvp.commit.ai": [],
 	"io.github.braams.kamailio": [],
+	"io.github.bric3.java-native-navigator": [],
 	"io.github.bric3.rectangle": [],
 	"io.github.cag11.go-language-helper": [],
 	"io.github.canjiemo.mydict": [],
@@ -258497,6 +258664,7 @@
 	"io.github.feelhappy.cc-ai-toolkit": [],
 	"io.github.fer0m.foldertextcolor": [],
 	"io.github.fncontroloption.zj": [],
+	"io.github.forch363652.anchorednotes": [],
 	"io.github.forstjiri.aiterminaltool": [],
 	"io.github.found404.grepapi": [
 		{
@@ -263096,6 +263264,8 @@
 	"io.github.veyronsakai.githubmcptools": [],
 	"io.github.vihanmy.ideaplugin.VGitTool": [],
 	"io.github.ville6000.estorm": [],
+	"io.github.vulturetone.omarchy": [],
+	"io.github.waellahbib1994.kubernetes.cronjob-trigger": [],
 	"io.github.wangzhengsi.method.invoker": [
 		{
 			"author": {
@@ -263224,6 +263394,7 @@
 			"rating": 5
 		}
 	],
+	"io.github.xdfaaa.excelmerge": [],
 	"io.github.xiaopihai7256": [
 		{
 			"author": {
@@ -266258,6 +266429,7 @@
 	"io.prismio": [],
 	"io.prismtabs": [],
 	"io.pulsar.theme": [],
+	"io.quassar.java-sdk": [],
 	"io.recordrelay.plugin": [
 		{
 			"author": {
@@ -282725,7 +282897,10 @@
 	"net.aivory.aimanager": [],
 	"net.aivory.helper.astro": [],
 	"net.aivory.helper.eleventy": [],
+	"net.aivory.helper.gatsby": [],
+	"net.aivory.helper.hexo": [],
 	"net.aivory.helper.hugo": [],
+	"net.aivory.helper.jekyll": [],
 	"net.aivory.helper.kirby": [],
 	"net.allape.XFTP": [
 		{
@@ -284276,6 +284451,7 @@
 	"net.gmmhub.haproxy": [],
 	"net.gmmhub.nginx": [],
 	"net.gmmhub.traefik": [],
+	"net.gmmhub.vcl": [],
 	"net.hexar.json2pojo": [
 		{
 			"author": {
@@ -310710,6 +310886,7 @@
 	],
 	"org.migrax.ide": [],
 	"org.millipixel.portulan": [],
+	"org.miniburp.httprequestmaker": [],
 	"org.mirah.idea.plugin": [],
 	"org.misaka.plugins.webstorm-keymap": [],
 	"org.mmmhaha85.code-assistant": [],
@@ -318746,6 +318923,7 @@
 		}
 	],
 	"pl.szymonprz.idea-cheatsh-plugin": [],
+	"pl.t-code.pl.intellij-plugin-wtr": [],
 	"pl.thedeem.dql": [
 		{
 			"author": {
@@ -328088,6 +328266,7 @@
 			"rating": 0
 		}
 	],
+	"tech.neckrez.cloud": [],
 	"tech.pantheon.yanginator": [
 		{
 			"author": {
