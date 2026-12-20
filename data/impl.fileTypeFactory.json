@@ -3397,49 +3397,49 @@
 		"bundled": false,
 		"implementationName": "*.cer",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.crt",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.der",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.jceks",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.jks",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.p12",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.pem",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.pfx",
 		"pluginId": "com.architect.certviewer",
-		"pluginName": "CertView X.509"
+		"pluginName": "CertView Certificate Keystore"
 	},
 	{
 		"bundled": false,
@@ -16357,6 +16357,24 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.tfstate",
+		"pluginId": "com.sailingg.tfstateguard",
+		"pluginName": "TFState Guard"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.tfstate.*.backup",
+		"pluginId": "com.sailingg.tfstateguard",
+		"pluginName": "TFState Guard"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.tfstate.backup",
+		"pluginId": "com.sailingg.tfstateguard",
+		"pluginName": "TFState Guard"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.xinq",
 		"pluginId": "com.sajjadalipour.xinq",
 		"pluginName": "Xinq"
@@ -17355,19 +17373,19 @@
 		"bundled": false,
 		"implementationName": "*.hprof",
 		"pluginId": "com.twilightventures.heapdumplens",
-		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump & GC Log Viewer"
+		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump, & GC Log Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.hprof.gz",
 		"pluginId": "com.twilightventures.heapdumplens",
-		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump & GC Log Viewer"
+		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump, & GC Log Viewer"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.tdump",
 		"pluginId": "com.twilightventures.heapdumplens",
-		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump & GC Log Viewer"
+		"pluginName": "Heap Dump Lens: JVM Heap Dump, Thread Dump, & GC Log Viewer"
 	},
 	{
 		"bundled": false,
@@ -17437,6 +17455,24 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.h5",
+		"pluginId": "com.twilightventures.parquetlens",
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.hdf5",
+		"pluginId": "com.twilightventures.parquetlens",
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.he5",
+		"pluginId": "com.twilightventures.parquetlens",
+		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.ipc",
 		"pluginId": "com.twilightventures.parquetlens",
 		"pluginName": "Parquet Lens: Parquet, Avro, TFRecord, Arrow, & Feather Viewer"
@@ -17497,6 +17533,12 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.anki2",
+		"pluginId": "com.twilightventures.sqlitelens",
+		"pluginName": "SQLite Lens: SQLite Database File Viewer"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.db3",
 		"pluginId": "com.twilightventures.sqlitelens",
 		"pluginName": "SQLite Lens: SQLite Database File Viewer"
@@ -17504,6 +17546,12 @@
 	{
 		"bundled": false,
 		"implementationName": "*.fossil",
+		"pluginId": "com.twilightventures.sqlitelens",
+		"pluginName": "SQLite Lens: SQLite Database File Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.geodatabase",
 		"pluginId": "com.twilightventures.sqlitelens",
 		"pluginName": "SQLite Lens: SQLite Database File Viewer"
 	},
@@ -17560,6 +17608,12 @@
 		"implementationName": "*.sqlitedb",
 		"pluginId": "com.twilightventures.sqlitelens",
 		"pluginName": "SQLite Lens: SQLite Database File Viewer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.xlam",
+		"pluginId": "com.twilightventures.xlsxlens",
+		"pluginName": "XLSX Lens: Excel XLSX Spreadsheet Viewer"
 	},
 	{
 		"bundled": false,
