@@ -15673,6 +15673,18 @@
 	},
 	{
 		"bundled": false,
+		"implementationName": "*.har",
+		"pluginId": "com.paretoarc.harveil",
+		"pluginName": "HARVeil - Offline HAR Waterfall & Deep Secret Sanitizer"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.sanitized.har",
+		"pluginId": "com.paretoarc.harveil",
+		"pluginName": "HARVeil - Offline HAR Waterfall & Deep Secret Sanitizer"
+	},
+	{
+		"bundled": false,
 		"implementationName": "*.nlt",
 		"pluginId": "com.paulmanoni.nexus",
 		"pluginName": "Nexus Framework"
@@ -16354,6 +16366,24 @@
 		"implementationName": "*.jasm",
 		"pluginId": "com.roscopeco.jasm.intellij",
 		"pluginName": "Jasm"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.edi",
+		"pluginId": "com.sailingg.edinotepad",
+		"pluginName": "EDI Notepad Offline"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.edifact",
+		"pluginId": "com.sailingg.edinotepad",
+		"pluginName": "EDI Notepad Offline"
+	},
+	{
+		"bundled": false,
+		"implementationName": "*.x12",
+		"pluginId": "com.sailingg.edinotepad",
+		"pluginName": "EDI Notepad Offline"
 	},
 	{
 		"bundled": false,
@@ -23782,19 +23812,19 @@
 		"bundled": false,
 		"implementationName": "*.cangjie_builtins",
 		"pluginId": "linqingying.cangjie",
-		"pluginName": "CangJie"
+		"pluginName": "CangJie (Blocked)"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.cj",
 		"pluginId": "linqingying.cangjie",
-		"pluginName": "CangJie"
+		"pluginName": "CangJie (Blocked)"
 	},
 	{
 		"bundled": false,
 		"implementationName": "*.cjd",
 		"pluginId": "linqingying.cangjie",
-		"pluginName": "CangJie"
+		"pluginName": "CangJie (Blocked)"
 	},
 	{
 		"bundled": false,
@@ -24599,12 +24629,6 @@
 		"implementationName": "*.feature",
 		"pluginId": "net.reqnroll.idesupport",
 		"pluginName": "Reqnroll Extension (Preview)"
-	},
-	{
-		"bundled": false,
-		"implementationName": "*.gscript",
-		"pluginId": "net.rusrusme.glaze",
-		"pluginName": "GlazeScript"
 	},
 	{
 		"bundled": false,

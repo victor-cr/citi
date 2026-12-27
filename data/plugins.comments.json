@@ -2353,6 +2353,137 @@
 			"rating": 3
 		}
 	],
+	"CHelper": [
+		{
+			"author": {
+				"id": "1c1713c7-d83d-4c97-89c2-ab119ab773ce",
+				"link": "/author/1c1713c7-d83d-4c97-89c2-ab119ab773ce",
+				"name": "przemeksgames"
+			},
+			"cdate": "1720634244000",
+			"comment": "<p>This was great, but it is not working. Hope you will fix it.</p>\n",
+			"id": 102818,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "1576ba0f-e045-4805-b987-44755f8e91b1",
+				"link": "/author/1576ba0f-e045-4805-b987-44755f8e91b1",
+				"name": "Shikhor Kumer Roy"
+			},
+			"cdate": "1659063055000",
+			"comment": "<p>Not working with the latest version!</p>\n",
+			"id": 70267,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "d3c71275-61e0-4248-b204-6cbb8788411b",
+				"link": "/author/d3c71275-61e0-4248-b204-6cbb8788411b",
+				"name": "qinyu meng"
+			},
+			"cdate": "1548398853000",
+			"comment": "Please make a CLion's version!!",
+			"id": 30738,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "8aba0b74-deb4-44c8-a6d2-ca5b328b1632",
+				"link": "/author/8aba0b74-deb4-44c8-a6d2-ca5b328b1632",
+				"name": "tashin ahmed"
+			},
+			"cdate": "1532192073000",
+			"comment": "anything for CLion ?",
+			"id": 28047,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "2b149f59-6019-49ac-af66-838e71fe0d7c",
+				"link": "/author/2b149f59-6019-49ac-af66-838e71fe0d7c",
+				"name": "Prakhar Jain"
+			},
+			"cdate": "1530362325000",
+			"comment": "Thanks so much!\nI found one issue. Please let me know if it has been fixed in some release.\nFor multiple nested classes like _1000E.Bridges.edge, the code in output file transforms to _1000E.edge.Bridges, which leads to compilation error.",
+			"id": 27833,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "5a7954ac-e1f5-4ed8-a2e4-43f3650a5e82",
+				"link": "/author/5a7954ac-e1f5-4ed8-a2e4-43f3650a5e82",
+				"name": "Rinor Maloku"
+			},
+			"cdate": "1476758182000",
+			"comment": "great plugin!",
+			"id": 21001,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 5
+		},
+		{
+			"cdate": "1377847433000",
+			"comment": "Its wonderful plugin for code competitions and testing framework. Thanks much Egor.",
+			"id": 15191,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 0
+		},
+		{
+			"cdate": "1351088808000",
+			"comment": "superb plugin for online coding contests",
+			"id": 13738,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 0
+		},
+		{
+			"cdate": "1348530603000",
+			"comment": "Awesome plugin .. Helps me a lot. Thank you Egor",
+			"id": 13655,
+			"plugin": {
+				"id": 7091,
+				"link": "/plugin/7091-chelper",
+				"name": "CHelper"
+			},
+			"rating": 0
+		}
+	],
 	"CMD Support": [
 		{
 			"author": {
@@ -6467,6 +6598,24 @@
 				"name": "FileSync"
 			},
 			"rating": 5
+		}
+	],
+	"FishTime": [
+		{
+			"author": {
+				"id": "82134a17-932b-4a56-b4b0-75b9ac66a6ba",
+				"link": "/author/82134a17-932b-4a56-b4b0-75b9ac66a6ba",
+				"name": "1044456845"
+			},
+			"cdate": "1751353762000",
+			"comment": "<p>\u6211\u8fd9\u600e\u4e48\u6ca1\u53cd\u5e94\u5462</p>\n",
+			"id": 120383,
+			"plugin": {
+				"id": 27727,
+				"link": "/plugin/27727-fishtime",
+				"name": "FishTime"
+			},
+			"rating": 0
 		}
 	],
 	"FitNesse": [
@@ -32150,6 +32299,7 @@
 			"rating": 0
 		}
 	],
+	"abnf-language-support": [],
 	"aborotto.sqlfolio": [],
 	"abyss-theme-for-jetbrains": [],
 	"academy.nexfield.contrast": [],
@@ -32719,6 +32869,8 @@
 	"ai.deepseek.harness.ide-plugin": [],
 	"ai.dev.tools.cobol": [],
 	"ai.dev.tools.codeQL.codeQL": [],
+	"ai.dev.tools.prompty": [],
+	"ai.dev.tools.rattle.rattle": [],
 	"ai.dev.tools.recap.recap2": [
 		{
 			"author": {
@@ -33950,6 +34102,7 @@
 		}
 	],
 	"al.aoli.intellijdirenv": [],
+	"albiummid.pkg-guard": [],
 	"align-carets": [
 		{
 			"author": {
@@ -35595,6 +35748,7 @@
 	"app.firebridge": [],
 	"app.gotempest.remote": [],
 	"app.heckit.ide.aihandoff": [],
+	"app.heckit.ide.homesphere": [],
 	"app.heckit.ide.latherit": [],
 	"app.heckit.ide.mailview": [],
 	"app.heckit.ide.missionpassed": [],
@@ -35619,6 +35773,7 @@
 	"app.heckit.ide.scadsphere": [],
 	"app.heckit.ide.t3toolkit": [],
 	"app.loremaster.jetbrains": [],
+	"app.markmono.editor": [],
 	"app.meot.boj-helper": [],
 	"app.netlify.joaovanzuita/": [],
 	"app.oreshkov.delva": [],
@@ -39072,6 +39227,7 @@
 	],
 	"br.com.zup.beagle-intellij-plugin": [],
 	"br.com.zup.beagle-template-intellij-plugin": [],
+	"br.loglimpo": [],
 	"br.roriz.generator.GeneratorUML": [],
 	"brig.concord.intellij": [],
 	"brq.intellij.plugins.confrunner": [
@@ -43939,6 +44095,7 @@
 	"cn.elasticj.optionalchaining": [],
 	"cn.eli.dimens": [],
 	"cn.elytra.no_infer": [],
+	"cn.enaium.hexpat": [],
 	"cn.enaium.jimmer.buddy": [
 		{
 			"author": {
@@ -52366,6 +52523,7 @@
 		}
 	],
 	"com.GEN.LastEdited.v1": [],
+	"com.GaryDS.embeddedbrowser": [],
 	"com.GroupedTabs": [],
 	"com.HUAWEI.CBU.EI.MA": [
 		{
@@ -53771,8 +53929,11 @@
 			"rating": 5
 		}
 	],
+	"com.afkmesh.bootperflens": [],
 	"com.afkmesh.bundleimpactlens": [],
 	"com.afkmesh.cishardplanner": [],
+	"com.afkmesh.classpath.collision.doctor": [],
+	"com.afkmesh.containerdelta": [],
 	"com.afkmesh.contextuploadbudget": [],
 	"com.afkmesh.contractwatch": [],
 	"com.afkmesh.designtokenguard": [],
@@ -53781,6 +53942,7 @@
 	"com.afkmesh.flagsweeper": [],
 	"com.afkmesh.githubactions.guard": [],
 	"com.afkmesh.i18nmatrix": [],
+	"com.afkmesh.java.dependency.upgrade.impact": [],
 	"com.afkmesh.javaarchitectureguard": [],
 	"com.afkmesh.kubernetes.releaseguard": [],
 	"com.afkmesh.labelfixturelab": [],
@@ -53795,6 +53957,8 @@
 	"com.afkmesh.pipelinedoctor": [],
 	"com.afkmesh.playwrightfailurediff": [],
 	"com.afkmesh.promptregressionstudio": [],
+	"com.afkmesh.schemaevolutionguard": [],
+	"com.afkmesh.snapshotreviewstudio": [],
 	"com.afkmesh.spring-boot-production-guard": [],
 	"com.afkmesh.sqldialectbridge": [],
 	"com.afkmesh.sqlmigrationguard": [],
@@ -53826,6 +53990,7 @@
 	"com.agentfiles": [],
 	"com.agentgraph.inspector": [],
 	"com.agenthun.intellij-astock-plugin": [],
+	"com.agentledger.plugin": [],
 	"com.agentport.jetbrains-acp": [],
 	"com.agentprobe.plugin": [],
 	"com.agileagent.plugin": [],
@@ -60908,6 +61073,8 @@
 	"com.atagon.cryptography.toolbox": [],
 	"com.atalgaba.jbwebosstudio": [],
 	"com.atatusoft.ppphp": [],
+	"com.atelierlab.centralsearch": [],
+	"com.atelierlab.flywaymigrationguard": [],
 	"com.atlaskaisar.atlas-ragnarok": [],
 	"com.atlassian.bitbucket.references": [
 		{
@@ -62255,6 +62422,7 @@
 	"com.backkoms": [],
 	"com.badahori.creatures.plugins.intellij.agenteering": [],
 	"com.badcompanydevz.AnalyticsViewer": [],
+	"com.bahizi.oss.jb.database-sql-projects": [],
 	"com.baidu.comate": [
 		{
 			"author": {
@@ -64238,6 +64406,7 @@
 		}
 	],
 	"com.biedin.markdown.commenter": [],
+	"com.bigfish.stockview": [],
 	"com.bigmy": [
 		{
 			"author": {
@@ -71734,6 +71903,7 @@
 	],
 	"com.claren.Hochleuchter": [],
 	"com.classmap": [],
+	"com.classwriter.plugin": [],
 	"com.claude.code.plugin": [],
 	"com.claudeProjectFiles.claude.integration": [],
 	"com.claudecode.notifications": [
@@ -73294,6 +73464,7 @@
 			"rating": 1
 		}
 	],
+	"com.codeatlas.plugin": [],
 	"com.codebasenotes.jetbrains": [],
 	"com.codebay.intellij-plugin": [],
 	"com.codebecause.jetbrains": [],
@@ -75393,6 +75564,7 @@
 	"com.congroof.xidl": [],
 	"com.consoleemulationtoggle.pycharm-console-emulation-toggle": [],
 	"com.contenta.ai.analysis": [],
+	"com.contractguard.jetbrains": [],
 	"com.converter.be-water-converter": [
 		{
 			"author": {
@@ -75820,6 +75992,7 @@
 			"rating": 5
 		}
 	],
+	"com.craftcamp.stripeguard": [],
 	"com.craftzdog.solarizedosaka": [],
 	"com.cral.JSONKeyFinder": [
 		{
@@ -77806,6 +77979,7 @@
 		}
 	],
 	"com.danielverse.creator-template-packs": [],
+	"com.danielverse.idiomcheck": [],
 	"com.danielvratil.inlinecalc": [],
 	"com.danielwgarcia.FreeColorflowBrackets": [
 		{
@@ -78919,6 +79093,7 @@
 			"rating": 5
 		}
 	],
+	"com.datagridpro.editor": [],
 	"com.datapreprocessor.plugin": [
 		{
 			"author": {
@@ -79899,6 +80074,7 @@
 	"com.deepseek.copilot": [],
 	"com.deepseek.dsh.ide": [],
 	"com.deepseek.dshstudio": [],
+	"com.deepseek.everywhere": [],
 	"com.deepseek.fim.plugin": [],
 	"com.deepseek.harness.idea": [
 		{
@@ -81055,6 +81231,7 @@
 	],
 	"com.derkan.sqlfmt": [],
 	"com.dertoo.jsonmock": [],
+	"com.desheelabs.androidtoolkit": [],
 	"com.dessert.test-generator": [],
 	"com.dethlex.numberconverter": [
 		{
@@ -81545,6 +81722,7 @@
 		}
 	],
 	"com.devrhythm.devrhythm": [],
+	"com.devstdio.plist": [],
 	"com.devthoughtdispatch.jsonviewer": [
 		{
 			"author": {
@@ -81579,6 +81757,7 @@
 			"rating": 5
 		}
 	],
+	"com.devtool.orm-to-pydantic-dto": [],
 	"com.devtoolkit.scratchpad": [],
 	"com.devuloopers.knet.androidstudio": [],
 	"com.devwook.copy_path_helper": [
@@ -85780,6 +85959,7 @@
 			"rating": 5
 		}
 	],
+	"com.emrahokic.configswap": [],
 	"com.enesreport": [],
 	"com.enhe.enhe-endpoint": [],
 	"com.enokdev.spring-api-generator": [],
@@ -88486,6 +88666,7 @@
 	],
 	"com.fenghlkevin.databridge": [],
 	"com.fengjianliang.restful.toolkit": [],
+	"com.fennereduardo.gherkin-ai": [],
 	"com.fernandojimenez.mattecarbon.theme": [
 		{
 			"author": {
@@ -88952,6 +89133,7 @@
 		}
 	],
 	"com.firebasebuilduploader.android": [],
+	"com.firestoreworkbench.idea": [],
 	"com.firsttimeinforever.intellij.pdf.viewer.intellij-pdf-viewer": [
 		{
 			"author": {
@@ -92517,6 +92699,58 @@
 	"com.getrollupapps.trinoathena": [],
 	"com.gfh.apimate": [],
 	"com.gg.plugins.clipboardtoselectiondiff": [],
+	"com.gg.plugins.commitguardrails": [],
+	"com.gg.plugins.direnv": [],
+	"com.gg.plugins.json": [
+		{
+			"author": {
+				"id": "36652e74-d83e-44a8-88db-63f9ae6ab550",
+				"link": "/author/36652e74-d83e-44a8-88db-63f9ae6ab550",
+				"name": "Mato Matusko"
+			},
+			"cdate": "1728217734000",
+			"comment": "<p>Comparing doesn't work.\nHigh price for these features and code quality.</p>\n",
+			"id": 106738,
+			"plugin": {
+				"id": 20013,
+				"link": "/plugin/20013-json-browser",
+				"name": "JSON Browser"
+			},
+			"rating": 0
+		},
+		{
+			"author": {
+				"id": "341ac040-2e36-4a48-8398-eb797be2467d",
+				"link": "/author/341ac040-2e36-4a48-8398-eb797be2467d",
+				"name": "Matej Bystricky"
+			},
+			"cdate": "1712706029000",
+			"comment": "<p>The only plugin I could find that can display JSON as a table</p>\n",
+			"id": 99208,
+			"plugin": {
+				"id": 20013,
+				"link": "/plugin/20013-json-browser",
+				"name": "JSON Browser"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "efff3227-6c36-4928-b234-9a5ea51431ba",
+				"link": "/author/efff3227-6c36-4928-b234-9a5ea51431ba",
+				"name": "raveren"
+			},
+			"cdate": "1708630199000",
+			"comment": "<p>Well it works if you don't use it :)</p>\n<p>it throws exceptions on any malformed json, the search does not open the found key</p>\n",
+			"id": 96888,
+			"plugin": {
+				"id": 20013,
+				"link": "/plugin/20013-json-browser",
+				"name": "JSON Browser"
+			},
+			"rating": 2
+		}
+	],
 	"com.gg.plugins.smartignoregenerator": [],
 	"com.gg.plugins.ultimateprogressbar": [],
 	"com.gha-workflow-plugins.run-syntax-support": [
@@ -107232,6 +107466,7 @@
 		}
 	],
 	"com.github.issaloubani.omori.progress.bar": [],
+	"com.github.issaloubani.retrobreak": [],
 	"com.github.ivanlarios.clean-architecture-plugin": [
 		{
 			"author": {
@@ -108820,6 +109055,7 @@
 	],
 	"com.github.kairaedsch.intellijpyinvoke": [],
 	"com.github.kaktushose.jda-commands-inspection": [],
+	"com.github.kalaninja.kaalang": [],
 	"com.github.kanicream.foldertabs": [
 		{
 			"author": {
@@ -113698,6 +113934,7 @@
 			"rating": 0
 		}
 	],
+	"com.github.moritzhayden.deepseekstatus": [],
 	"com.github.moshangca.dsh": [],
 	"com.github.mostbean.codingswitch": [
 		{
@@ -114181,6 +114418,7 @@
 	"com.github.nadiatarashkevich.settingpageaction": [],
 	"com.github.nadlejs.nadle": [],
 	"com.github.naoyukik.copyprettygitlog": [],
+	"com.github.naoyukik.idecontrolmcp": [],
 	"com.github.naoyukik.ijtabmanagerex": [],
 	"com.github.naoyukik.intellijplugingithubnotifications": [],
 	"com.github.naoyukik.intellijplugininlinereviewnotesforai": [],
@@ -114727,6 +114965,7 @@
 		}
 	],
 	"com.github.nonoxys.kmpmodulegenerator": [],
+	"com.github.nordcoderd.ijrex": [],
 	"com.github.novotnyr.consul-intellij-plugin": [
 		{
 			"author": {
@@ -119688,6 +119927,7 @@
 			"rating": 0
 		}
 	],
+	"com.github.shuryak.changelistbehavior": [],
 	"com.github.si9ma.codetimejetbrains": [
 		{
 			"author": {
@@ -122396,6 +122636,7 @@
 			"rating": 5
 		}
 	],
+	"com.github.vaderdev.todov": [],
 	"com.github.vadimkhristenko.hatsunemikutheme": [],
 	"com.github.valentincre.intellijpluginjsonfinder": [],
 	"com.github.valich.FleetKeymap": [
@@ -122765,6 +123006,7 @@
 			"rating": 5
 		}
 	],
+	"com.github.vvjfan.foxberry.jetbrains": [],
 	"com.github.wa.theme": [
 		{
 			"author": {
@@ -131137,6 +131379,7 @@
 			"rating": 0
 		}
 	],
+	"com.hagalistudio.migralint": [],
 	"com.haifasoft.haifassh": [
 		{
 			"author": {
@@ -133400,6 +133643,7 @@
 		}
 	],
 	"com.hibouhq.hibou": [],
+	"com.highcora.zigberg": [],
 	"com.highlighter.text-highlighter": [
 		{
 			"author": {
@@ -134336,6 +134580,7 @@
 	"com.holdings.rdl": [],
 	"com.homebattles.AICommitMessages": [],
 	"com.homebattles.SwitchIDE": [],
+	"com.homeruntech.boundary": [],
 	"com.honghao.mermaidcanvas": [],
 	"com.hoppscotch.sync": [],
 	"com.horizonloop.idea.plugin.datastoreexplorer": [
@@ -151844,11 +152089,13 @@
 			"rating": 2
 		}
 	],
+	"com.intendedjs.intended": [],
 	"com.internal.appsscript.env": [],
 	"com.intersoft.cfml": [],
 	"com.intlimit.grsplugin": [],
 	"com.iolo.gitprefix": [],
 	"com.ionutbanu.scopetracer.plugin": [],
+	"com.iprwise.toolkit": [],
 	"com.irulast.cloudnativepg": [],
 	"com.itangcent.idea.plugin.easy-api": [
 		{
@@ -163803,6 +164050,7 @@
 	"com.jnart.cursor.intellij-cursor-plugin": [],
 	"com.jnart.opencode.intellij-opencode-plugin": [],
 	"com.joaomateusreg.jmtheme": [],
+	"com.joelromanpr.matrix": [],
 	"com.joer.TalkBackPlugin": [
 		{
 			"author": {
@@ -163882,7 +164130,9 @@
 	"com.jonathan.ticketguard.commitprefix": [],
 	"com.jonathonstaff.androidaccessors": [],
 	"com.jonathonstaff.ideaascii": [],
+	"com.jonnyzzz.blood": [],
 	"com.jonnyzzz.mcp-steroid": [],
+	"com.jonnyzzz.rattle": [],
 	"com.jooas.themes": [],
 	"com.joptimize.guard": [],
 	"com.jorgsowa.php-lsp": [
@@ -165046,6 +165296,7 @@
 	],
 	"com.k.pmpstudy.revealdeletedfilelocation": [],
 	"com.k1ngjulien.ng-gruvbox-theme": [],
+	"com.k6studio.jetbrains": [],
 	"com.kDg.xamlStyleDiagram": [],
 	"com.kablemonck.idea.plugins.ChangeListPopup": [],
 	"com.kablemonck.idea.plugins.GitTagFromCommitDialog": [
@@ -166281,6 +166532,7 @@
 	"com.karelialabs.queryscope": [],
 	"com.karelialabs.referenceflow": [],
 	"com.karelialabs.retro": [],
+	"com.karelialabs.skies": [],
 	"com.karlpu.trackingcode": [],
 	"com.karo.smartduck": [],
 	"com.karsta26.VBScript": [
@@ -166493,6 +166745,7 @@
 	],
 	"com.kensington.plugin": [],
 	"com.kentonlabs.pairpilot": [],
+	"com.kestreldevtools.logdeck": [],
 	"com.kevin.JsonConvert": [],
 	"com.kevinlinxp.sublimeSnippetsSupport": [],
 	"com.kevinshu.retrofit2.plugins": [],
@@ -168947,6 +169200,7 @@
 			"rating": 5
 		}
 	],
+	"com.langheroes.rocq": [],
 	"com.langheroes.svelte": [],
 	"com.langheroes.templ": [],
 	"com.langheroes.thrift": [],
@@ -171305,6 +171559,7 @@
 		}
 	],
 	"com.lewisisworking.chevronlists": [],
+	"com.lexun.lexun-plugin-version2": [],
 	"com.leyongleshi.idea.plugin.pasteimageintomarkdown": [],
 	"com.lfrobeen.intellij-datalog": [
 		{
@@ -171477,6 +171732,13 @@
 			"rating": 5
 		}
 	],
+	"com.liebreich.bfsg": [],
+	"com.liebreich.bfsg.lite": [],
+	"com.liebreich.nis2dora": [],
+	"com.liebreich.xrechnung": [],
+	"com.liebreich.xrechnung.lite": [],
+	"com.liebreichsoftware.zeroleak": [],
+	"com.liebreichsoftware.zeroleak.lite": [],
 	"com.lifebuddy.smartcopy": [],
 	"com.lifecosys.file-truck": [],
 	"com.liferay.devcon.theme.devcon2026": [],
@@ -172962,6 +173224,7 @@
 			"rating": 0
 		}
 	],
+	"com.lomemstudios.markdown": [],
 	"com.lomo.idea-remind": [],
 	"com.lomovtsev.xit-support": [
 		{
@@ -173050,6 +173313,8 @@
 		}
 	],
 	"com.longlong.bookmark": [],
+	"com.loomworks.colorhighlighter": [],
+	"com.loomworks.excalidraw": [],
 	"com.loongc.plugin": [],
 	"com.looper.plugin.id": [
 		{
@@ -173073,6 +173338,7 @@
 	"com.loremigliore.bonsai": [],
 	"com.lostintimedev.java.idea.ThinCaret": [],
 	"com.lottiepreview.plugin": [],
+	"com.loubalab.loukey": [],
 	"com.loudyo.wherewasi": [],
 	"com.lovoio.investment.pervasive": [],
 	"com.lovro.comprehension": [],
@@ -177258,8 +177524,10 @@
 			"rating": 5
 		}
 	],
+	"com.maximusatlas.vapt": [],
 	"com.mayasender": [],
 	"com.mayreh.tlaplus-intellij-plugin": [],
+	"com.mazlusek.freepascal": [],
 	"com.mb.mb-plugin": [],
 	"com.mb.training.engine": [],
 	"com.mb.training.karate.pack": [],
@@ -177403,7 +177671,11 @@
 	"com.mercari.psi.mcp": [],
 	"com.meredith.intellij.plugins.openinclude": [],
 	"com.mergesense.testcasegenerator": [],
+	"com.meriadol.apispecguard": [],
+	"com.meriadol.composeguard": [],
+	"com.meriadol.configdrift": [],
 	"com.meriadol.envguard": [],
+	"com.meriadol.sqlguard": [],
 	"com.meryl.dtk": [],
 	"com.meshgraph.jetbrains": [],
 	"com.meshinfra.jetbrains": [],
@@ -178188,6 +178460,7 @@
 			"rating": 5
 		}
 	],
+	"com.methodmesh": [],
 	"com.mfarag.fluorescent": [
 		{
 			"author": {
@@ -178727,6 +179000,7 @@
 			"rating": 0
 		}
 	],
+	"com.migraguard.plugin": [],
 	"com.migrationguard": [],
 	"com.migu.sapi2md": [],
 	"com.mikedg.StickID": [
@@ -183824,6 +184098,7 @@
 		}
 	],
 	"com.nerflabs.intellijdoom": [],
+	"com.nestjs.observe": [],
 	"com.netcetera.trema.trema-intellij": [],
 	"com.netease.NEJ": [],
 	"com.netease.cc.build.plugin.id": [],
@@ -184959,6 +185234,7 @@
 		}
 	],
 	"com.ninebot.ai-review": [],
+	"com.ningning.opencode-tab": [],
 	"com.ninja.json-to-objects": [
 		{
 			"author": {
@@ -185824,7 +186100,9 @@
 		}
 	],
 	"com.npcoding.a2lcalibration": [],
+	"com.npcoding.adafiles": [],
 	"com.npcoding.arxmlfiles": [],
+	"com.npcoding.asmsources": [],
 	"com.npcoding.asn1support": [],
 	"com.npcoding.candatabaseai": [],
 	"com.npcoding.candatabases": [],
@@ -185858,16 +186136,22 @@
 	"com.npcoding.langpack.uk": [],
 	"com.npcoding.langpack.vi": [],
 	"com.npcoding.ldifsupport": [],
+	"com.npcoding.lefdeffiles": [],
 	"com.npcoding.lindescriptionfiles": [],
 	"com.npcoding.mdcrules": [],
 	"com.npcoding.metricqueries": [],
+	"com.npcoding.mibfiles": [],
 	"com.npcoding.mkotemplates": [],
 	"com.npcoding.mlirfiles": [],
+	"com.npcoding.msixmlfiles": [],
+	"com.npcoding.nimsources": [],
 	"com.npcoding.policyrules": [],
+	"com.npcoding.ptxfiles": [],
 	"com.npcoding.pugsupport": [],
 	"com.npcoding.pyxlanguage": [],
 	"com.npcoding.rdfturtle": [],
 	"com.npcoding.registryfiles": [],
+	"com.npcoding.roadscenariofiles": [],
 	"com.npcoding.robotdescription": [],
 	"com.npcoding.robotinterfaces": [],
 	"com.npcoding.rpgcl": [],
@@ -186678,6 +186962,9 @@
 	"com.oguzhanaslann.roomer": [],
 	"com.ogzkesk.exceptionguard": [],
 	"com.ohmytoken": [],
+	"com.ohtoson.contextpack": [],
+	"com.ohtoson.envlens": [],
+	"com.ohtoson.secretguard": [],
 	"com.okaymisba.commit-craft": [],
 	"com.okolelov.nats-toolbox": [
 		{
@@ -186954,6 +187241,9 @@
 	"com.optona.servicestream": [],
 	"com.optona.staticvalues": [],
 	"com.oracle.ocidbtest": [],
+	"com.orbitech.certvault": [],
+	"com.orbitech.schemasight": [],
+	"com.orbitech.sheetcraft": [],
 	"com.orbitmines.Ether": [],
 	"com.oreoft.githubactionscontroller": [],
 	"com.oreoft.restfulcontroller": [],
@@ -187638,6 +187928,7 @@
 		}
 	],
 	"com.paprikaapps.i18n-locale-lens": [],
+	"com.paretoarc.harveil": [],
 	"com.parser.cp.mind-sport": [],
 	"com.pastemd.plugin": [
 		{
@@ -189152,6 +189443,8 @@
 			"rating": 0
 		}
 	],
+	"com.pixelframe.k6tswsl": [],
+	"com.pixelframe.xsdmultifile": [],
 	"com.pixellens.pixellens": [],
 	"com.piyushseth.errordebugger": [],
 	"com.pjialin.green-lite-theme": [
@@ -191249,6 +191542,7 @@
 			"rating": 5
 		}
 	],
+	"com.pullpilot.vcs": [],
 	"com.puredown.markdown": [],
 	"com.purringlabs.gitworktree.git-worktree-manager": [],
 	"com.pushkin.plugin": [],
@@ -192006,8 +192300,10 @@
 	"com.quantumleapprojects.jetpilot": [],
 	"com.quantumtemplates": [],
 	"com.quantumvm.qasm": [],
+	"com.querymeter.guard": [],
 	"com.quetwo.IntelliLucee": [],
 	"com.quetzalfir.contentcollector": [],
+	"com.queueguard.ide": [],
 	"com.queukat.advsqlinjection": [],
 	"com.queukat.livy-new": [],
 	"com.quickcommands": [],
@@ -192528,6 +192824,7 @@
 	"com.readystack.theme.readystack-warm-dark": [],
 	"com.realisticsolutions.ikasanstudio.community": [],
 	"com.reasonix.gui": [],
+	"com.receiptedit.jetbrains": [],
 	"com.recursionai.pseudo": [],
 	"com.redfox.adbdoctor": [],
 	"com.redhat.devtools.gateway": [],
@@ -193723,6 +194020,8 @@
 			"rating": 4
 		}
 	],
+	"com.revclamp.certlens.ide": [],
+	"com.revclamp.cordonkey.ide": [],
 	"com.revenuecat.plugin": [],
 	"com.reviewhub.jetbrains": [],
 	"com.reviewmark.plugin": [],
@@ -195220,6 +195519,7 @@
 	"com.sagiadinos.garlic.widgets.jetbrains": [],
 	"com.sahil0.debugmcp": [],
 	"com.sahiljaroli.composeoptimizer": [],
+	"com.sailingg.edinotepad": [],
 	"com.sailingg.tfstateguard": [],
 	"com.saket.commentcontinuation": [
 		{
@@ -196494,6 +196794,7 @@
 	"com.scopelantern.plugin": [],
 	"com.scopelens.idea": [],
 	"com.scopelock.ai": [],
+	"com.scottbarrett.lfg": [],
 	"com.scottmcmullan.nord-islands-theme": [
 		{
 			"author": {
@@ -197800,7 +198101,9 @@
 	],
 	"com.sharker.IDEExpansion": [],
 	"com.sharon.cleanbloc.plugin": [],
+	"com.shashidharyadala.mobileautomationagent": [],
 	"com.shayanhashmi.android-device-gps-location-mocker": [],
+	"com.sheetstudio.jetbrains": [],
 	"com.sheldon.idea.plugin.asynctest-caller": [],
 	"com.shen.plugin.element": [
 		{
@@ -198125,6 +198428,7 @@
 	"com.shouzhuan.kuikly.kit": [],
 	"com.showyourwork.show_your_work": [],
 	"com.shubham0707.androidbuildbooster": [],
+	"com.shumohai.quanshumo.codegenerator": [],
 	"com.shumyk": [],
 	"com.shuntian.plugin.DiffToolSetPro": [
 		{
@@ -199019,6 +199323,7 @@
 		}
 	],
 	"com.sk.ng": [],
+	"com.skanavi.bloodlines": [],
 	"com.skazizul.springbootgenerator": [],
 	"com.skiftio.intellij.lightpaper": [],
 	"com.skl.java.code.generate.plugin.id": [],
@@ -199599,6 +199904,7 @@
 			"rating": 4
 		}
 	],
+	"com.smalllee.adbtoolkit": [],
 	"com.smallzhuge.worktree-sync": [],
 	"com.smartbear.swaggerhub.intellij.plugin": [
 		{
@@ -200067,6 +200373,7 @@
 	"com.sniphive.plugin": [],
 	"com.snippetveil": [],
 	"com.snow.plugin": [],
+	"com.socialscrapers.logviewer": [],
 	"com.sofast.cloud.plugin.feignSdkGen": [],
 	"com.softsense.dartdatadas": [],
 	"com.softwareco.intellij.plugin": [
@@ -200571,6 +200878,7 @@
 		}
 	],
 	"com.songwh.bos-project-init": [],
+	"com.sopranoworks.CodebookIntelliJ": [],
 	"com.soproniuk.speedbump": [],
 	"com.sopsie.jetbrains": [],
 	"com.sothis-baka.IDontHaveAPersonalPage.plugin.1": [],
@@ -201276,6 +201584,7 @@
 		}
 	],
 	"com.sphior.code": [],
+	"com.spicelang.intellij-spice": [],
 	"com.spmisha134.skillops": [],
 	"com.spotify.scio-idea": [],
 	"com.sprigbyte.canopy": [],
@@ -204388,9 +204697,14 @@
 			"rating": 5
 		}
 	],
+	"com.superioractors.databricks": [],
+	"com.superioractors.flink": [],
 	"com.superioractors.geomap": [],
 	"com.superioractors.graphviz": [],
+	"com.superioractors.kconfig": [],
 	"com.superioractors.nasm": [],
+	"com.superioractors.snowflake": [],
+	"com.superioractors.spark": [],
 	"com.supermuscleman.record2gstter": [],
 	"com.supporter.prj.expGitFilePrj": [
 		{
@@ -204735,6 +205049,7 @@
 			"rating": 5
 		}
 	],
+	"com.suva.jetbrains.theme.ggd": [],
 	"com.svnmerge.helper": [],
 	"com.swissas.tala.swissas": [
 		{
@@ -207206,6 +207521,7 @@
 			"rating": 0
 		}
 	],
+	"com.temporalguard.ide": [],
 	"com.tencent.TCA": [
 		{
 			"author": {
@@ -209242,6 +209558,7 @@
 	"com.tinypng.plugin": [],
 	"com.tiobe.plugins.intellij": [],
 	"com.tipandtale.bloodsweatandcode": [],
+	"com.tipandtale.bt21pets": [],
 	"com.tips.androidtip": [
 		{
 			"author": {
@@ -210516,6 +210833,7 @@
 		}
 	],
 	"com.trophyapps.languagepack.uk": [],
+	"com.trophyapps.languagepack.uk.menus": [],
 	"com.trophyapps.languagepack.vi": [],
 	"com.troyanovsky.idea.CodeHelper": [
 		{
@@ -214457,6 +214775,7 @@
 		}
 	],
 	"com.versionlens.jetbrains": [],
+	"com.vervegrid.verveguard": [],
 	"com.veryation.afterlaunch": [],
 	"com.veryation.gitflow": [],
 	"com.veryation.loglens": [],
@@ -214616,6 +214935,7 @@
 	"com.vhausler.sorter": [],
 	"com.viacheslavkudinov.doppler": [],
 	"com.vico.theme.dark.v15": [],
+	"com.vicont.mdx": [],
 	"com.victoragudo.nova.theme": [],
 	"com.videogameaholic.intellij.starcoder": [
 		{
@@ -216409,6 +216729,7 @@
 	],
 	"com.wappkit.excel.lite": [],
 	"com.wappkit.firestore.gui": [],
+	"com.wappkit.kafka.workbench": [],
 	"com.warm-burnout.theme": [
 		{
 			"author": {
@@ -216637,6 +216958,7 @@
 			"rating": 0
 		}
 	],
+	"com.web3coverage.crypto": [],
 	"com.webfont.ideaplugin": [
 		{
 			"author": {
@@ -218364,6 +218686,7 @@
 			"rating": 1
 		}
 	],
+	"com.x2mr.jetbrains.tr": [],
 	"com.x3rt.betterprojectgroups": [],
 	"com.xavier.idea.plugin.XavierPojoGenerator": [
 		{
@@ -220753,6 +221076,7 @@
 	"com.ylplugin.eastmoney7x24": [],
 	"com.ymkang.gitcryptexplorer": [],
 	"com.ynet.android.plugin.id": [],
+	"com.yohannzhang.aigit": [],
 	"com.yoheimuta.intellij.plugin.protolint": [
 		{
 			"author": {
@@ -221638,6 +221962,7 @@
 	"com.yunke.middleman": [],
 	"com.yunyoucloud.tool": [],
 	"com.yurani.arbeditor": [],
+	"com.yuraw.chatgptdesktop": [],
 	"com.yuraw.claudecode": [],
 	"com.yuraw.claudedesktop": [],
 	"com.yuri.android.stringmover": [],
@@ -222818,6 +223143,24 @@
 		}
 	],
 	"com.zj.case-switcher": [],
+	"com.zj.gyl.windyplugin": [
+		{
+			"author": {
+				"id": "ce3058c8-18a7-4b94-b0de-f09065bc53c6",
+				"link": "/author/ce3058c8-18a7-4b94-b0de-f09065bc53c6",
+				"name": "lan guyue"
+			},
+			"cdate": "1728626617000",
+			"comment": "<p>\u4f7f\u7528windy\u63d2\u4ef6\u53ef\u4ee5\u5728\u672c\u5730\u7ba1\u7406\u9700\u6c42\u4e0e\u7f3a\u9677\u72b6\u6001\uff0c\u65e0\u9700\u5207\u6362\u6d4f\u89c8\u5668\u5b8c\u6210\u8fed\u4ee3\u7684\u72b6\u6001\u8c03\u6574\uff0c\u4f7f\u5f00\u53d1\u73af\u5883\u66f4\u4fbf\u6377\u3002\u5e76\u4e14\u652f\u6301\u672c\u5730\u521b\u5efa\u5de5\u4f5c\u4efb\u52a1\uff0c\u63d0\u4f9b\u6c89\u6d78\u5f0f\u7684\u5f00\u53d1\u4f53\u9a8c\u3002</p>\n",
+			"id": 106928,
+			"plugin": {
+				"id": 25539,
+				"link": "/plugin/25539-windy",
+				"name": "windy"
+			},
+			"rating": 0
+		}
+	],
 	"com.zj.jsonsql.JsonSql": [],
 	"com.zj.runtime-test-ui": [
 		{
@@ -223408,12 +223751,14 @@
 	"com.zydeno.nalqevu": [],
 	"com.zydeno.nerivak": [],
 	"com.zydeno.recentprojects": [],
+	"com.zydeno.regexfold": [],
 	"com.zydeno.signmatch": [],
 	"com.zydeno.stoptracking": [],
 	"com.zydeno.testdelta": [],
 	"com.zydeno.themes.bronvane": [],
 	"com.zydeno.themes.lithanne": [],
 	"com.zydeno.trelviku": [],
+	"com.zydeno.ulvareqi": [],
 	"com.zydeno.varnetiku": [],
 	"com.zys.http": [
 		{
@@ -228627,6 +228972,7 @@
 			"rating": 4
 		}
 	],
+	"de.javamark.agent-sandbox": [],
 	"de.javosoft.plugin.inputremapper": [],
 	"de.joergdev.remotebuildtrigger": [],
 	"de.jonaseckstein.KubeSeal": [],
@@ -232114,6 +232460,7 @@
 	"de.soptim.opencgmes.cimnotebook": [],
 	"de.sparkteams.kasama": [],
 	"de.splatgames.aether.weaver": [],
+	"de.splatgames.aether.xini": [],
 	"de.spotlessformatplugin.SpotlessFormatPlugin": [],
 	"de.suprexdev.subwaycoders": [],
 	"de.terletzkiy.ansibility": [],
@@ -233416,6 +233763,7 @@
 	"dev.andy.pi-ide-context": [],
 	"dev.angularsignals.inspection": [],
 	"dev.antcruz.localpushmock": [],
+	"dev.antlercode.stag": [],
 	"dev.anton.pulsing": [],
 	"dev.anvas.orbitrack.idea": [],
 	"dev.anyprogressbar": [],
@@ -233970,6 +234318,7 @@
 		}
 	],
 	"dev.batchsupport.batch-support": [],
+	"dev.batu.commit.extensions": [],
 	"dev.begeistert.pymcu": [],
 	"dev.benjaminor.fluentquery": [],
 	"dev.bettergit": [],
@@ -234466,12 +234815,14 @@
 		}
 	],
 	"dev.codelanes": [],
+	"dev.codemap": [],
 	"dev.codepeek": [],
 	"dev.codepet.prototype": [],
 	"dev.codetime.codetime-jetbrains": [],
 	"dev.codetour": [],
 	"dev.codex.apple-music-controls": [],
 	"dev.commitloom.idea": [],
+	"dev.commitnews": [],
 	"dev.commitproof": [],
 	"dev.containermanager.applecontainer": [],
 	"dev.cool.task.ssh": [],
@@ -234584,6 +234935,7 @@
 			"rating": 5
 		}
 	],
+	"dev.doclens": [],
 	"dev.dohpaz.php-extras": [],
 	"dev.dong4j.idea.skill.inspector": [],
 	"dev.dong4j.idea.skillsjars.helper": [],
@@ -235606,6 +235958,8 @@
 	"dev.envpilot": [],
 	"dev.erbsland.elcl": [],
 	"dev.etsys.pijbridge": [],
+	"dev.eventpeek": [],
+	"dev.ewt.embedded-windows-terminal": [],
 	"dev.fandiidnaf.arbeditorintellij": [],
 	"dev.farrun": [],
 	"dev.fatihdogmus.agenticreview": [],
@@ -235980,6 +236334,7 @@
 			"rating": 0
 		}
 	],
+	"dev.fluxicon.studio.preview": [],
 	"dev.francescopacifico.envcontract": [],
 	"dev.friday5pm.jb.bun.pro.test": [],
 	"dev.fromnowon.fenix-buddy": [],
@@ -236494,6 +236849,7 @@
 	"dev.glasberg.marcelosdartplugin": [],
 	"dev.gomoku.inlay": [],
 	"dev.gopherglide.gg-plugin": [],
+	"dev.graphwalk": [],
 	"dev.greeny.kmr": [],
 	"dev.grid.flowchart": [],
 	"dev.gtnh.development": [],
@@ -236577,6 +236933,7 @@
 	"dev.hikari.ai-session-opener": [],
 	"dev.hitools.plugin.android.template": [],
 	"dev.hmd.whippy": [],
+	"dev.hoapham.drizzlelens": [],
 	"dev.hollyviolet.ebnf": [],
 	"dev.honkanen.htmxpro": [
 		{
@@ -236727,6 +237084,8 @@
 	"dev.imanity.godot.uidnesting": [],
 	"dev.imeshift": [],
 	"dev.industrial.graphite": [],
+	"dev.inkstone.markdown": [],
+	"dev.internal.eloquent-kompact": [],
 	"dev.isira.jaspring": [],
 	"dev.ispa.grammar": [],
 	"dev.issuetoolwindow.github": [],
@@ -237360,7 +237719,9 @@
 	"dev.jimapps.gremlin": [],
 	"dev.jimapps.influxdb": [],
 	"dev.jimapps.neo4j": [],
+	"dev.jimapps.prometheus": [],
 	"dev.jimapps.solr": [],
+	"dev.jimapps.timeseries": [],
 	"dev.jkamsker.forgejo": [
 		{
 			"author": {
@@ -237432,6 +237793,7 @@
 			"rating": 5
 		}
 	],
+	"dev.joshue.darkorion": [],
 	"dev.jota.gitlabcockpit": [
 		{
 			"author": {
@@ -237522,6 +237884,7 @@
 		}
 	],
 	"dev.knthmn.herdr-session-manager": [],
+	"dev.kobachi.jetbrains.spannercg-mcp-bridge": [],
 	"dev.kolektyv.ide": [],
 	"dev.koltyakov.varro-openjet": [
 		{
@@ -238148,7 +238511,9 @@
 	"dev.livewatcher": [],
 	"dev.livingcode.theme": [],
 	"dev.local.notebook-image-manager": [],
+	"dev.localai.autocomplete": [],
 	"dev.localebreeze.jetbrains": [],
+	"dev.logsmith": [],
 	"dev.logstream.plugin": [],
 	"dev.logwren": [],
 	"dev.loji.notes": [],
@@ -238172,6 +238537,7 @@
 	],
 	"dev.lp4.HytaleModdingTool": [],
 	"dev.lspsenior": [],
+	"dev.luasnapshot.debugger": [],
 	"dev.lumenfx.candela": [],
 	"dev.lumenfx.lumen": [],
 	"dev.lune.neovide-cursor": [],
@@ -238230,6 +238596,7 @@
 			"rating": 5
 		}
 	],
+	"dev.manifestlens": [],
 	"dev.marginalis.plugin": [],
 	"dev.marko.safe-paste": [
 		{
@@ -238626,12 +238993,31 @@
 			"rating": 0
 		}
 	],
+	"dev.mhartington.blood": [
+		{
+			"author": {
+				"id": "ccab5a80-cc57-463d-a143-ff3b0bf068db",
+				"link": "/author/ccab5a80-cc57-463d-a143-ff3b0bf068db",
+				"name": "Jason Torres"
+			},
+			"cdate": "1798076510000",
+			"comment": "<p>Great stuff</p>\n",
+			"id": 146876,
+			"plugin": {
+				"id": 37683,
+				"link": "/plugin/37683-blood",
+				"name": "Blood"
+			},
+			"rating": 0
+		}
+	],
 	"dev.michaelbergmann.dsfintellij": [],
 	"dev.micheleserafini.runtimeobjecttojson": [],
 	"dev.mikify.gqlqueryloader": [],
 	"dev.mina.ViewMD": [],
 	"dev.mirailabs.logglass": [],
 	"dev.mixinmcp": [],
+	"dev.mizar.tools": [],
 	"dev.modelinspector": [],
 	"dev.monogon.cuelang": [
 		{
@@ -239759,6 +240145,7 @@
 	],
 	"dev.oraisz.chicken": [],
 	"dev.oraisz.plugins.graphql-unused": [],
+	"dev.orbitech.gigalogpro": [],
 	"dev.oreo.ow": [],
 	"dev.oszoou.aura-theme": [],
 	"dev.otelery.otelcol": [],
@@ -240043,6 +240430,7 @@
 			"rating": 5
 		}
 	],
+	"dev.picklepeek": [],
 	"dev.pinboard.agent": [],
 	"dev.pipedeck": [],
 	"dev.piwitests.piwi": [],
@@ -241321,6 +241709,7 @@
 	"dev.rustdiagnostics.inline": [],
 	"dev.rustwhere.namhoang31": [],
 	"dev.rutvik.flutter_developer_tools": [],
+	"dev.rworkbench": [],
 	"dev.ryanbuu.wktmapviewer": [],
 	"dev.ryanduan.gomodulefinder": [],
 	"dev.sadonsergey.dumpie": [
@@ -241486,6 +241875,7 @@
 		}
 	],
 	"dev.sebastiano.rebaser": [],
+	"dev.secureflow.jetbrains": [],
 	"dev.sellerkit.awslogs": [],
 	"dev.sellerkit.azblob": [],
 	"dev.sellerkit.cfnwatch": [],
@@ -241748,6 +242138,7 @@
 	"dev.sproto.language": [],
 	"dev.sqlitediff.plugin": [],
 	"dev.squeeze.imagesqueeze": [],
+	"dev.statpeek": [],
 	"dev.steelesh.sotto": [],
 	"dev.steelesh.sotto.icons": [],
 	"dev.stianl.pxpeek": [
@@ -241777,6 +242168,7 @@
 	"dev.supatoolkit": [],
 	"dev.switchyard.ide": [],
 	"dev.tachilabs.infinitint": [],
+	"dev.tachilabs.infinitint.lifetime": [],
 	"dev.tachilabs.mermaidstudio": [
 		{
 			"author": {
@@ -243188,6 +243580,7 @@
 			"rating": 5
 		}
 	],
+	"dk.dren.inline-jte": [],
 	"dk.erikzielke.gitblit": [],
 	"dk.ingi.pyreflypycharm": [],
 	"dk.lost_world.Dictionary": [
@@ -247047,6 +247440,7 @@
 	"fr.mathbou.mayarecharm": [],
 	"fr.moussax.lotus-islands-theme": [],
 	"fr.nouvelle-techno.share-on-sharemycode-io": [],
+	"fr.odzalasapp.stratum.ecm": [],
 	"fr.phpierre.axelordevtools": [
 		{
 			"author": {
@@ -251613,6 +252007,7 @@
 			"rating": 0
 		}
 	],
+	"ie.sumoward.worldclock": [],
 	"ignaciotcrespo.github.com.android-gradle-switches": [
 		{
 			"author": {
@@ -256103,6 +256498,7 @@
 	],
 	"intheweb.commit_task_links": [],
 	"intheweb.magento_1_support": [],
+	"io.acadus": [],
 	"io.aesy.yamllint": [
 		{
 			"author": {
@@ -257779,6 +258175,7 @@
 		}
 	],
 	"io.github.aowubulao.simple-ai-reviewer": [],
+	"io.github.apiworkbench": [],
 	"io.github.archunitlens": [],
 	"io.github.armanayvazyan.propsy": [
 		{
@@ -258245,6 +258642,7 @@
 	"io.github.blenminer.purrlang": [],
 	"io.github.blenminer.tide": [],
 	"io.github.boge-mvp.commit.ai": [],
+	"io.github.book-of-time.lombok-builder-helper-plus": [],
 	"io.github.braams.kamailio": [],
 	"io.github.bric3.java-native-navigator": [],
 	"io.github.bric3.rectangle": [],
@@ -258593,6 +258991,10 @@
 	"io.github.daranna.sqlitebrowser": [],
 	"io.github.darkryh.katalyst.idea": [],
 	"io.github.darleywey.hono-endpoints": [],
+	"io.github.datadocklabs.apicontractguard": [],
+	"io.github.datadocklabs.certinspector": [],
+	"io.github.datadocklabs.crasbomauditor": [],
+	"io.github.datadocklabs.sqlguard": [],
 	"io.github.dbmldiagram": [],
 	"io.github.dbudyak.yamlviewer": [
 		{
@@ -258827,6 +259229,7 @@
 	"io.github.dsudomoin.hocon": [],
 	"io.github.dsudomoin.kora-plugin": [],
 	"io.github.dutu.send2terminal": [],
+	"io.github.dykyi-roman.layerfence": [],
 	"io.github.easy.tools": [
 		{
 			"author": {
@@ -258907,6 +259310,7 @@
 	"io.github.fdietze.sabuni": [],
 	"io.github.feelhappy.cc-ai-toolkit": [],
 	"io.github.fer0m.foldertextcolor": [],
+	"io.github.firmlens.memorymap": [],
 	"io.github.fncontroloption.zj": [],
 	"io.github.forch363652.anchorednotes": [],
 	"io.github.forgeflow.ForgeFlow": [],
@@ -259317,6 +259721,7 @@
 			"rating": 2
 		}
 	],
+	"io.github.furkankayam.mcp-request": [],
 	"io.github.furkankayam.test-context-weaver": [
 		{
 			"author": {
@@ -259564,6 +259969,7 @@
 			"rating": 0
 		}
 	],
+	"io.github.gitlinestats": [],
 	"io.github.godfather1103.alibaba.p3c": [
 		{
 			"author": {
@@ -260162,7 +260568,9 @@
 	"io.github.huongstienstra.modulefocus": [],
 	"io.github.iceholic.noctis": [],
 	"io.github.ideaenvswitcher": [],
+	"io.github.ilhamelmujib.suraes": [],
 	"io.github.ilyaslabs.evl": [],
+	"io.github.ingaleniranjan365.prodproxy": [],
 	"io.github.ingrowthly.icons": [],
 	"io.github.intellijnews": [],
 	"io.github.invariantnode.quickquestion": [],
@@ -260365,6 +260773,7 @@
 	],
 	"io.github.khorkovenko.keymapviewer": [],
 	"io.github.khubaibkhan4.kmpdevicehub": [],
+	"io.github.khubaibkhan4.kmpswiftlens": [],
 	"io.github.khubaibkhan4.kmptranslationshub": [
 		{
 			"author": {
@@ -260710,6 +261119,7 @@
 	"io.github.kmphub.idea": [],
 	"io.github.kmscheuer.claude-review": [],
 	"io.github.kmz.maude": [],
+	"io.github.knurl-theme.jetbrains": [],
 	"io.github.kojoo112.laughing-cat-sound": [
 		{
 			"author": {
@@ -260753,6 +261163,7 @@
 	"io.github.lagudafuadtosin.diffsift": [],
 	"io.github.lagudafuadtosin.logtint": [],
 	"io.github.lagudafuadtosin.settingscarry": [],
+	"io.github.largefileworkbench": [],
 	"io.github.larsnoerber.agentsusage": [],
 	"io.github.lawlielt.codex.jetbrains": [],
 	"io.github.layjustdoit.jrebel.mybatisplus": [],
@@ -261416,6 +261827,7 @@
 		}
 	],
 	"io.github.marioaimrl.aidebugassistant": [],
+	"io.github.mariozaizar.email": [],
 	"io.github.marksosman.dddcontextmapper": [],
 	"io.github.markusaugust.streamlord": [],
 	"io.github.markusmo3.BetterMnemonics": [
@@ -261475,6 +261887,7 @@
 	],
 	"io.github.md2conf.idea-markdown-copy-as-plugin": [],
 	"io.github.memory2314.mavendependencyassistant": [],
+	"io.github.messagingworkbench": [],
 	"io.github.meteulken.commithelper": [
 		{
 			"author": {
@@ -261527,6 +261940,7 @@
 			"rating": 0
 		}
 	],
+	"io.github.mgalbis.mdtranslator": [],
 	"io.github.michaelalexeevweb.octopusmerge": [],
 	"io.github.mingovvv.endpoint-lens": [
 		{
@@ -261683,6 +262097,8 @@
 		}
 	],
 	"io.github.mohitgoel188.dbmlstudio": [],
+	"io.github.mohitgoel188.epubstudio": [],
+	"io.github.mohitgoel188.sessioncompass": [],
 	"io.github.mouadai.cardmsg": [],
 	"io.github.movebrickschi.Restful-all": [
 		{
@@ -261702,6 +262118,7 @@
 			"rating": 3
 		}
 	],
+	"io.github.mrjimin.redstone": [],
 	"io.github.mrkekovich.ktor-ddd-generator": [],
 	"io.github.mrodrigue14.kraken-rules": [],
 	"io.github.mschieder.openjpa-idea-plugin": [],
@@ -261747,6 +262164,7 @@
 	"io.github.myangprint.motionflow": [],
 	"io.github.mybatisbridge": [],
 	"io.github.nahuel92.pit4u": [],
+	"io.github.naruhin.daedalyze": [],
 	"io.github.naveen171.smartdocs": [],
 	"io.github.nchaugen.tabletest": [],
 	"io.github.ndungujan23.vplug": [],
@@ -262885,6 +263303,7 @@
 	"io.github.ramanda.tapestry": [],
 	"io.github.rameshnr.flowtracker": [],
 	"io.github.rastislavpapp.logxy": [],
+	"io.github.ravivarmachaluvadi.reviewbuddy": [],
 	"io.github.raxakk.ticketstamp": [],
 	"io.github.rejeb.gcp-dataform-plugin": [],
 	"io.github.rejeb.tilingblue": [],
@@ -262953,13 +263372,17 @@
 	"io.github.shaxzodbe.env-datasources": [],
 	"io.github.shbhmrzd.agentbridge": [],
 	"io.github.shchusia.commithike": [],
+	"io.github.shegare.islandsnightteal": [],
+	"io.github.shegare.review-filter": [],
 	"io.github.shizzhang0.mavensettingstemplates": [],
+	"io.github.sibmaks.jjtemplate.idea": [],
 	"io.github.siddharthjaswal.logpose": [],
 	"io.github.simon-cek.voiceprompt": [],
 	"io.github.sirmspencer.clj-kondo-fix": [],
 	"io.github.sirmspencer.pgfmt": [],
 	"io.github.sisyphusseeker.readingnotes": [],
 	"io.github.slg1119.rabbitmq-visualizer": [],
+	"io.github.sndiger.locationtester": [],
 	"io.github.soberw.vcsswitch": [],
 	"io.github.softreigns.consolelogprettify": [],
 	"io.github.somed1.kanagawa.nvim": [],
@@ -263136,6 +263559,7 @@
 	"io.github.svincio.gitflow": [],
 	"io.github.sweetpark.mybatis-sql-tuner-ai": [],
 	"io.github.syllr.vimimeswitch": [],
+	"io.github.syntaxwright.logstash": [],
 	"io.github.takahirom.roborazzi": [],
 	"io.github.takc923.better-sticky-selection": [
 		{
@@ -263529,6 +263953,7 @@
 	"io.github.vadimtoptunov.testability-linter": [],
 	"io.github.vadimtoptunov.uuid-toolkit": [],
 	"io.github.valerii-synenko.gruvbox-typed": [],
+	"io.github.valeriisynenko.claudestat": [],
 	"io.github.vatsarishabh22.reviewlens": [],
 	"io.github.veyronsakai.githubmcptools": [],
 	"io.github.vihanmy.ideaplugin.VGitTool": [],
@@ -263667,6 +264092,7 @@
 		}
 	],
 	"io.github.xdfaaa.excelmerge": [],
+	"io.github.xefise.golsp": [],
 	"io.github.xiaopihai7256": [
 		{
 			"author": {
@@ -263833,6 +264259,7 @@
 	"io.github.yungyu16.markdown-image-paster": [],
 	"io.github.yunkuilu.copy-reference": [],
 	"io.github.yushman.literate": [],
+	"io.github.yuxbao.lagoon-reverie": [],
 	"io.github.zangles.logsight": [],
 	"io.github.zangles.scratchfavorites": [],
 	"io.github.zangles.sendero": [],
@@ -266707,7 +267134,10 @@
 	"io.prismio": [],
 	"io.prismtabs": [],
 	"io.pulsar.theme": [],
+	"io.quallens.arkui.quality": [],
 	"io.quassar.java-sdk": [],
+	"io.quietstack.sb4loomguard": [],
+	"io.reactjava.reactjava-lang": [],
 	"io.recordrelay.plugin": [
 		{
 			"author": {
@@ -266877,6 +267307,40 @@
 				"id": 29504,
 				"link": "/plugin/29504-shamash",
 				"name": "Shamash"
+			},
+			"rating": 5
+		}
+	],
+	"io.shardlens.console": [
+		{
+			"author": {
+				"id": "0ab6e0a7-4277-4b02-82af-af5211c4af91",
+				"link": "/author/0ab6e0a7-4277-4b02-82af-af5211c4af91",
+				"name": "Faizan Siddique"
+			},
+			"cdate": "1798034556000",
+			"comment": "<p><strong>A Must-Have Elasticsearch Plugin for JetBrains IDEs!</strong></p>\n<p>ShardLens makes working with Elasticsearch much easier and more efficient. Instead of constantly switching between different tools, you can manage your clusters, explore indices, edit documents, and execute queries directly within your JetBrains IDE.</p>\n<p>One of the things I like most is the range of features it offers, including cluster monitoring, Search Doctor, query analysis, and cluster comparison. These tools are especially helpful when debugging issues, analyzing search performance, and managing multiple Elasticsearch environments.</p>\n<p>Another big advantage is its compatibility with Elasticsearch versions 6.x through 9.x, which makes it a great choice for teams working with different versions or planning upgrades.</p>\n<p>Overall, ShardLens is a well-designed and practical plugin that streamlines everyday Elasticsearch workflows. Definitely worth trying if Elasticsearch is part of your development stack!</p>\n",
+			"id": 146868,
+			"plugin": {
+				"id": 37662,
+				"link": "/plugin/37662-shardlens-for-elasticsearch",
+				"name": "ShardLens for Elasticsearch"
+			},
+			"rating": 5
+		},
+		{
+			"author": {
+				"id": "14312761-ed7d-4c5f-8cc0-eab4721e6756",
+				"link": "/author/14312761-ed7d-4c5f-8cc0-eab4721e6756",
+				"name": "Naresh Kumar"
+			},
+			"cdate": "1798034225000",
+			"comment": "<p><strong>Excellent Elasticsearch Plugin for JetBrains IDEs!</strong></p>\n<p>ShardLens is a really useful and powerful plugin for working with Elasticsearch. It provides everything needed to manage Elasticsearch clusters directly from the IDE without switching between multiple tools.</p>\n<p>The interface is clean and easy to use, and features like index management, document editing, query preview, cluster monitoring, Search Doctor, and cluster comparison make daily development and troubleshooting much easier.</p>\n<p>I especially appreciate its support for multiple Elasticsearch versions (6.x to 9.x), making it extremely helpful when working with different environments and handling Elasticsearch upgrades and migrations.</p>\n<p>Overall, a great tool that saves time, improves productivity, and makes Elasticsearch management much more convenient. Highly recommended for developers working with Elasticsearch!</p>\n",
+			"id": 146867,
+			"plugin": {
+				"id": 37662,
+				"link": "/plugin/37662-shardlens-for-elasticsearch",
+				"name": "ShardLens for Elasticsearch"
 			},
 			"rating": 5
 		}
@@ -272050,6 +272514,8 @@
 	],
 	"kotlintest-plugin-intellij": [],
 	"kr.co.webinstudio.agentshield": [],
+	"kr.co.webinstudio.sheetforge": [],
+	"kr.co.webinstudio.tracelens": [],
 	"kr.co.wincom.sjc.SimpleJsonCompare": [
 		{
 			"author": {
@@ -275053,6 +275519,7 @@
 	"local.androidstudio.codexchat": [],
 	"local.codex.commitmessage": [],
 	"local.codexusage.daily": [],
+	"local.csvgrid": [],
 	"local.errorindicator": [
 		{
 			"author": {
@@ -280591,6 +281058,7 @@
 			"rating": 5
 		}
 	],
+	"me.yuge.nm4ij": [],
 	"metallij": [
 		{
 			"author": {
@@ -284696,6 +285164,7 @@
 			"rating": 5
 		}
 	],
+	"net.filtastisch.plugins.pairlink": [],
 	"net.firebits.odoo": [
 		{
 			"author": {
@@ -284835,6 +285304,8 @@
 		}
 	],
 	"net.howyi.intellij-chicken-theme": [],
+	"net.imzala.ictihat": [],
+	"net.imzala.musavir": [],
 	"net.inthemoon.yamlover": [],
 	"net.ishchenko.idea.nginx": [],
 	"net.isyundong.YunDongTools-Capsules": [],
@@ -288244,6 +288715,7 @@
 	],
 	"nl.fwest98.jetbrains.approvaltests": [],
 	"nl.hicts.mph.plugin": [],
+	"nl.jayantadeb.ayuthaya.theme": [],
 	"nl.jolanrensen.kodex": [],
 	"nl.jusx.pycharm.lineprofiler": [
 		{
@@ -289233,6 +289705,7 @@
 			"rating": 5
 		}
 	],
+	"omangki.bug-smash": [],
 	"one-dark-sitects": [],
 	"one.bitby.retroblock": [
 		{
@@ -294785,6 +295258,7 @@
 	"org.freeone.javabean.tsinterface": [],
 	"org.fulib.fulibFeedback.intellij": [],
 	"org.gala.lang": [],
+	"org.gbif.texttree": [],
 	"org.gilde.checkoutandbuild": [],
 	"org.github.erikzielke.gotoproject": [
 		{
@@ -311457,6 +311931,7 @@
 		}
 	],
 	"org.mvnsearch.rest-editor-client-contrib": [],
+	"org.mybatis.openhelper": [],
 	"org.nanoya.terminal-manager": [
 		{
 			"author": {
@@ -313186,6 +313661,7 @@
 			"rating": 1
 		}
 	],
+	"org.roc.community.intellij-roc": [],
 	"org.rookie.plugins.BeanMappingKey": [
 		{
 			"author": {
@@ -315778,6 +316254,7 @@
 		}
 	],
 	"org.vernac": [],
+	"org.vexlang.jetbrains": [],
 	"org.vidbg": [],
 	"org.vinhlt16.clean-archt-data-model": [],
 	"org.vito.classfinder": [],
@@ -326802,19 +327279,31 @@
 	"studio.caddyfile.atlas": [],
 	"studio.converter.ide": [],
 	"studio.datatable.pro": [],
+	"studio.facet.themes": [],
 	"studio.freewinds.dockerizer": [],
 	"studio.illegal.nordlight": [],
 	"studio.isluxvillage.collection.islands.pro": [],
 	"studio.isluxvillage.terrapastel.islands.pro": [],
 	"studio.milda.jetbrains": [],
+	"studio.nightglass.themes": [],
 	"studio.ormlog.pro": [],
 	"studio.playbookpro.checker": [],
 	"studio.sifty.viv": [],
 	"studio.sonneblom.branchdesk": [],
+	"studio.sonneblom.branchstash": [],
+	"studio.sonneblom.commithook": [],
 	"studio.sonneblom.consolesift": [],
 	"studio.sonneblom.debugsnapshots": [],
+	"studio.sonneblom.excludeall": [],
+	"studio.sonneblom.gitidentity": [],
 	"studio.sonneblom.historyvault": [],
+	"studio.sonneblom.linesendingsguard": [],
 	"studio.sonneblom.problemsweep": [],
+	"studio.sonneblom.runchain": [],
+	"studio.sonneblom.safeamend": [],
+	"studio.sonneblom.safemerge": [],
+	"studio.sonneblom.terminalhistory": [],
+	"studio.woodbetween.epochLens": [],
 	"su.gov.Header": [
 		{
 			"author": {
@@ -329063,6 +329552,8 @@
 			"rating": 5
 		}
 	],
+	"tools.testbench.hexsrec": [],
+	"tools.testbench.titlebarbranch": [],
 	"top.apolleonce.webpane": [],
 	"top.breezes.javabean2ddl.java-bean-2-ddl-idea-plugin": [
 		{
@@ -331618,6 +332109,7 @@
 	"woainikk.kotlinizing-statistics": [],
 	"wolfcode.screenshot.code": [],
 	"woowacourse-java-format": [],
+	"work.codeonym.envcharter": [],
 	"work.daqian.plugin.Idea-WebSocket-Plus": [],
 	"work.ezura.intellij-plugin-translator": [],
 	"works.szabope.mypy": [
@@ -332300,8 +332792,13 @@
 	],
 	"xyz.demorgan.converter-navigator": [],
 	"xyz.devglobe.plugin": [],
+	"xyz.io99.devtools.cert.studio": [],
 	"xyz.io99.devtools.excel.studio": [],
+	"xyz.io99.devtools.har.studio": [],
 	"xyz.io99.devtools.jsonl.studio": [],
+	"xyz.io99.devtools.mermaid.studio": [],
+	"xyz.io99.devtools.parquet.studio": [],
+	"xyz.io99.devtools.pcap.studio": [],
 	"xyz.io99.devtools.sqlite.studio": [],
 	"xyz.kwin.yapi": [],
 	"xyz.morecraft.dev.jetbrains.intellij.plugin.lang.yscript": [],
